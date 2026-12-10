@@ -125,7 +125,7 @@ h1 span+span{color:var(--rose)}
 .mf .b span{display:block;position:relative}
 .mf .b canvas{position:absolute;left:0;top:100%;width:100%;height:72px;pointer-events:none}
 #cg{display:none}
-@media(prefers-reduced-motion:no-preference) and (min-height:560px){
+@media(prefers-reduced-motion:no-preference) and (min-width:1024px) and (min-height:560px){
   .js .mf{height:275vh;height:275svh;padding:0}
   .js .mf .mpin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;padding-top:56px}
   .js .mf .x{width:100%;z-index:2}
@@ -164,7 +164,7 @@ h1 span+span{color:var(--rose)}
 
 /* ===== 5. KINH NGHIỆM & DỰ ÁN ===== */
 .cp{position:relative;height:245vh;height:245svh}
-.cp .st{position:sticky;top:0;height:100vh;height:100svh;min-height:740px;display:flex;flex-direction:column;justify-content:center;padding-top:60px}
+.cp .st{position:sticky;top:0;height:100vh;height:100svh;min-height:740px;display:flex;flex-direction:column;justify-content:center;padding-top:60px;overflow:hidden}
 .cp .g{display:grid;grid-template-columns:682px minmax(0,1fr);gap:16px;align-items:center}
 .cp h2{font-weight:500;font-size:14px;line-height:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
 .cp ul{border-left:2px solid var(--ink)}
@@ -322,63 +322,67 @@ h1 span+span{color:var(--rose)}
   .bg{display:flex}
   .hd-bar{justify-content:space-between}
   .hero{height:auto;min-height:0;max-height:none;padding:0 20px 28px}
-  #cw{position:relative;inset:auto;height:286px;display:block}
-  .sc{position:relative;right:auto;top:auto;margin:-18px auto 0;width:332px;height:332px}
-  .ht{position:static;width:auto;margin-top:6px}
-  h1{font-size:36px;line-height:42px}
+  #cw{position:relative;inset:auto;height:230px;display:block}
+  .sc{position:relative;right:auto;top:auto;margin:-14px auto 0;width:min(310px,calc(100vw - 48px));height:min(310px,calc(100vw - 48px))}
+  .ht{position:static;width:auto;margin-top:10px}
+  .ht-tag{font-size:11px;letter-spacing:.04em;padding:5px 11px 5px 7px;line-height:1.4;max-width:100%}
+  h1{font-size:35px;line-height:41px}
   .ht>p:last-child{margin-top:10px;font-size:15px;line-height:23px;max-width:none}
-  .hc{position:relative;left:0;bottom:auto;width:auto;height:146px;margin-top:26px}
-  .pl{gap:12px}
-  .pl button{font-size:15.5px;line-height:30px}
-  .hc .d{margin-top:4px;font-size:14.5px;max-width:none}
+  .hc{position:relative;left:0;bottom:auto;width:auto;height:auto;margin-top:22px}
+  .pl{gap:6px 14px;flex-wrap:wrap;white-space:normal}
+  .pl button{font-size:15.5px;line-height:28px}
+  .hc .d{margin-top:8px;font-size:14.5px;line-height:22.5px;max-width:none}
+  .hp{position:static;margin-top:16px;flex-wrap:wrap}
   .hp button.s{width:26px}
-  .mf{padding:84px 0 96px}
+  .hp .s:nth-of-type(3),.hp .s:nth-of-type(5){margin-left:10px}
+  .mf{padding:72px 0 80px}
   .mf .a{font-size:24px;line-height:36px;max-width:600px}
-  .mf .b{font-size:30px;line-height:39px;margin-top:22px}
+  .mf .b{font-size:30px;line-height:39px;margin-top:26px}
   .mf .b canvas{height:56px}
-  .wy{padding:88px 0 64px}
+  .wy{padding:80px 0 64px}
   .wy ul{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:24px}
   .wy li{padding:20px 20px 24px}
   .wy canvas{height:178px}
   .wy h3{font-size:20px;margin-top:10px}
   .wy li p{font-size:15.5px;line-height:25px}
   .mp{height:auto}
-  .mp .st{position:relative;height:auto;min-height:0;padding:86px 20px 40px;overflow-x:clip}
+  .mp .st{position:relative;height:auto;min-height:0;padding:80px 20px 44px;overflow-x:clip}
   .mb{width:min(1000px,100%);height:auto;aspect-ratio:1000/465;margin-top:22px}
   .mb .lb.q{font-size:10px}
-  .cp{height:260vh}
-  .cp .st{justify-content:flex-start;padding-top:76px;min-height:0}
-  .cp .g{display:flex;flex-direction:column-reverse;align-items:stretch;gap:16px}
-  #cc{height:min(360px,28vh)}
-  .cp ul{border:0}
-  .cp li{padding-left:20px}
-  .cp li:not(.on){display:none}
-  .cp li.on h3 button{font-size:25px;line-height:34px}
+  .cp{height:auto;padding:72px 0 32px}
+  .cp .st{position:static;height:auto;min-height:0;padding-top:0;overflow:visible}
+  .cp .g{display:flex;flex-direction:column-reverse;align-items:stretch;gap:20px}
+  #cc{height:220px}
+  .cp ul{border-left:2px solid var(--ink)}
+  .cp li{padding:4px 0 4px 18px}
+  .cp li h3 button{font-size:19px;line-height:30px;padding-block:8px}
+  .cp li.on{padding-block:12px}
+  .cp li.on h3 button{font-size:24px;line-height:32px;padding-left:0;margin-bottom:8px}
   .cp .o>p{font-size:15.5px;line-height:24px}
-  .cp .o>.q{font-size:13.5px}
-  .cp .o>.r,.cp .md p:last-child{font-size:13px}
-  .cp .md code{font-size:11px;line-height:21px}
-  .rs{padding-top:64px}
-  .rs .w>p{font-size:17.5px;line-height:27px}
+  .cp .o>.q{font-size:13.5px;line-height:21px;max-width:100%}
+  .cp .o>.r,.cp .md p:last-child{font-size:13.5px}
+  .cp .md code{font-size:11.5px;line-height:22px}
+  .rs{padding-top:76px}
+  .rs .w>p{font-size:17px;line-height:26px}
   .bt>div.c4,.bt>div.c5,.bt>div.qt.a,.bt>div.qt.b,.bt>div.wx.b{grid-column:span 12}
   .bt>div.tp,.bt>div.bl{grid-column:1/-1}
   .bt>div,.bt .r1{min-height:245px}
-  .tp .n{font-size:60px;line-height:66px}
+  .tp .n{font-size:58px;line-height:64px}
   .bt .sco .n{font-size:48px;line-height:54px}
   .bl .n{font-size:44px;line-height:48px}
   .qt blockquote{font-size:16px;line-height:24px}
   .fn{flex-direction:column;gap:18px}
-  .pd{padding-top:130px}
-  .tr ul{margin-top:60px}
-  .fq{padding-top:110px}
+  .pd{padding-top:112px}
+  .tr ul{margin-top:58px}
+  .fq{padding-top:96px}
   .fq .w{grid-template-columns:minmax(0,1fr);gap:24px}
-  .fq summary{font-size:19px;line-height:28px}
-  .fq .bx{padding:6px 22px}
-  .fq details p{padding-right:16px;font-size:15.5px}
+  .fq summary{font-size:18.5px;line-height:27px}
+  .fq .bx{padding:6px 20px}
+  .fq details p{padding-right:8px;font-size:15.5px}
   .fq h2{max-width:none}
-  .ca{padding:110px 0 80px}
-  .ca h2{font-size:28px;line-height:36px}
-  .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ca{padding:96px 0 72px}
+  .ca h2{font-size:27px;line-height:35px}
+  .fg{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
 }
 @media(max-width:640px){
   :root{--pad:20px}
@@ -388,19 +392,24 @@ h1 span+span{color:var(--rose)}
   .tr ul{grid-template-columns:minmax(0,1fr);gap:14px}
   .tr li{min-height:0}
   .mb .lb:not(.q){display:none}
-  .mb .lb.q{font-size:9px}
-  .ml{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;text-align:left;width:100%;margin-top:16px}
-  .ml b{display:block;font-weight:600;font-size:14px;color:var(--ink)}
-  .ml span{font-size:12.5px;color:var(--mute);display:block;line-height:17px}
-  .ml li:first-child b{color:var(--pink);font-size:17px}
+  .mb .lb.q{font-size:9px;left:auto!important;right:2px;text-align:right}
+  .ml{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;text-align:left;width:100%;margin-top:18px}
+  .ml b{display:block;font-weight:600;font-size:13.5px;line-height:19px;color:var(--ink)}
+  .ml span{font-size:12px;color:var(--mute);display:block;line-height:17px;margin-top:2px}
+  .ml li:first-child b{color:var(--pink);font-size:16px}
   .mm{columns:1}
-  h1{font-size:33px;line-height:39px}
-  #cw{height:262px}
-  .hc{margin-top:16px}
+  h1{font-size:32px;line-height:38px}
+  #cw{height:212px}
+  .hc{margin-top:18px}
+  .fg{gap:24px 14px;font-size:13px}
+  .fg a,.fg button.ft-link{white-space:normal;overflow-wrap:break-word;line-height:23px;padding-block:3px}
+  .md-card{padding:22px 18px}
+  .md-qr{width:186px;height:186px}
 }
 @media(max-width:374px){
-  .pl{gap:8px}
+  .pl{gap:4px 10px}
   .pl button{font-size:14px}
+  h1{font-size:29px;line-height:35px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important}
@@ -443,7 +452,7 @@ h1 span+span{color:var(--rose)}
           <a href="#nang-luc">Dấu ấn &amp; Năng lực</a>
           <p class="ln">Sản phẩm trực tuyến</p>
           <a href="findjob/index.html">HCMC Marketing Jobs <small>Web</small></a>
-          <a href="https://chat.ndnminh.com">Mimi Assistant <small>AI</small></a>
+          <a href="mimi.html">Mimi Assistant <small>AI</small></a>
         </div>
       </div>
       <div class="dd">
@@ -484,7 +493,7 @@ h1 span+span{color:var(--rose)}
     <a href="blog.html">My Blog</a>
     <a href="blog-thai-do-song-claude-fable-5-1.html">Thái độ sống · Claude</a>
     <a href="blog-thai-do-song-gpt-6-astra.html">Thái độ sống · GPT-6</a>
-    <a href="https://chat.ndnminh.com">Mimi Assistant</a>
+    <a href="mimi.html">Mimi Assistant</a>
     <a href="findjob/index.html">HCMC Marketing Jobs</a>
     <p>Kệ đọc &amp; Kết nối</p>
     <a href="https://arxiv.org/pdf/2103.14030.pdf" target="_blank" rel="noopener">Swin Transformer ↗</a>
@@ -786,7 +795,7 @@ h1 span+span{color:var(--rose)}
           </a>
         </li>
         <li>
-          <a href="https://chat.ndnminh.com">
+          <a href="mimi.html">
             <span class="tr-ico" style="background:linear-gradient(135deg,#10b981,#059669)">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
             </span>
@@ -892,7 +901,7 @@ h1 span+span{color:var(--rose)}
         <a href="blog.html">My Blog</a>
         <a href="blog-thai-do-song-claude-fable-5-1.html">Thái độ sống · Claude</a>
         <a href="blog-thai-do-song-gpt-6-astra.html">Thái độ sống · GPT-6</a>
-        <a href="https://chat.ndnminh.com/">Mimi Assistant</a>
+        <a href="mimi.html">Mimi Assistant</a>
         <a href="findjob/index.html">HCMC Marketing Jobs</a>
       </nav>
       <nav aria-label="Kệ đọc AI">
@@ -904,7 +913,7 @@ h1 span+span{color:var(--rose)}
       </nav>
       <nav aria-label="Kết nối">
         <b>Kết nối</b>
-        <a href="mailto:ndnminh2606@gmail.com">ndnminh2606@gmail.com</a>
+        <a href="mailto:ndnminh2606@gmail.com">ndnminh2606<wbr>@gmail.com</a>
         <a href="https://www.facebook.com/yuiWs2TaeYeON" target="_blank" rel="noopener">Facebook ↗</a>
         <a href="https://www.instagram.com/mimiiiii0626/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://www.youtube.com/channel/UCNaDxmfpSHgLgV5hyvCT_OA" target="_blank" rel="noopener">YouTube ↗</a>
@@ -1106,11 +1115,11 @@ const cwEl = $('#cw'); let heroO; const heroOn = () => heroO && heroO.on;
 function layWords(o) {
   if (!o || !o.w || !o.h) return;
   const mob = narrow();
-  const boxW = mob ? Math.min(o.w - 24, 520) : Math.min(o.w - 500, 860);
-  const boxH = mob ? 176 : clamp(o.h - 375, 290, 420);
+  const boxW = mob ? Math.min(o.w - 16, 480) : Math.min(o.w - 500, 860);
+  const boxH = mob ? Math.max(120, o.h - 86) : clamp(o.h - 375, 290, 420);
   const bx = mob ? (o.w - boxW) / 2 : 56;
-  const by = mob ? 98 : 112;
-  const pitch = mob ? 5.6 : 8.2;
+  const by = mob ? 82 : 112;
+  const pitch = mob ? 5.2 : 8.2;
 
   for (const W of WORDS) {
     const tmp = document.createElement('canvas');
@@ -1626,6 +1635,7 @@ function setAct(i) {
 }
 const span = () => { const r = cp.getBoundingClientRect(); return [r.top, Math.max(1, r.height - $('.cp .st').offsetHeight)]; };
 lis.forEach((li, i) => $('h3', li).addEventListener('click', () => {
+  if (narrow()) { setAct(i); return; }
   const [top, len] = span();
   scrollTo({ top: scrollY + top + len * (i + .5) / lis.length, behavior: still ? 'auto' : 'smooth' });
 }));
@@ -1824,7 +1834,10 @@ scene($('#ck'), (c, w, h, t) => {
 function onScroll() {
   const vh = innerHeight; mfScroll(vh);
   const m = mp.getBoundingClientRect(); mapP = clamp(-m.top / Math.max(1, m.height - vh));
-  const [top, len] = span(); setAct(clamp(Math.floor(-top / len * lis.length), 0, lis.length - 1));
+  if (!narrow()) {
+    const [top, len] = span();
+    setAct(clamp(Math.floor(-top / len * lis.length), 0, lis.length - 1));
+  }
 }
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('resize', onScroll);
