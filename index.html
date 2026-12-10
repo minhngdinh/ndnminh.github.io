@@ -1,910 +1,1867 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="vi">
 <head>
-    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Noto+Sans' rel='stylesheet' type='text/css'>
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <meta charset="UTF-8">
-    <meta name="description" content="">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Little Corner Of Minh - This is where to me share something !" />
-    <meta property="og:title" content="Nhật Minh - Mimi" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.ndnminh.com" />
-    <meta property="og:locale" content="vi_VN" />
-    <meta property="og:image" content="https://ndnminh.com/img/bg-img/b1.jpg" />
-    <meta property="og:description" content="Little Corner Of Minh - This is where to me share something !" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Corner Of Minh · Nguyễn Đinh Nhật Minh</title>
+<meta name="description" content="Góc nhỏ của Nguyễn Đinh Nhật Minh (Mimi) — AI Engineer tại VinSmart Future & Fullstack Software Engineer (5+ năm kinh nghiệm: React, Python, .NET, gRPC, LLM, RAG, Tool Calling). Thạc sĩ Khoa học Máy tính (ĐH KHTN TP.HCM, 2026), quê ở Tuy An, Phú Yên.">
+<meta property="og:title" content="Little Corner Of Minh · Nguyễn Đinh Nhật Minh">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ndnminh.com">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="https://ndnminh.com/img/bg-img/b1.jpg">
+<meta property="og:description" content="Nguyễn Đinh Nhật Minh — AI Engineer & Fullstack Software Engineer, Thạc sĩ KHMT 2026. Nơi lưu dự án, nghiên cứu AI và những trang viết chậm.">
+<link rel="icon" href="img/core-img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Little Corner Of Minh · thiết kế lại theo ngôn ngữ biên tập trắng – kem – cam hồng và nghệ thuật dấu thanh tiếng Việt */
+:root{
+  --ink:#1a1014;
+  --hero-ink:#0a1317;
+  --rose:#f2415f;
+  --pink:#ff5c77;
+  --mute:#64555a;
+  --slate:#4e606f;
+  --grey:#5c5c5c;
+  --cream:#f8f4f2;
+  --grad:linear-gradient(135deg,#ff8e61,#ff5c77);
+  --pad:32px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:#fff;overflow-x:clip;scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.5 "Be Vietnam Pro","SF Pro Rounded","Avenir Next",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,blockquote{margin:0;padding:0}
+ul{list-style:none}
+p{text-wrap:pretty}
+.mf .a i{white-space:nowrap}
+.mf .a,.mf .b span,.rs .w>p,.mp .st>p,.ca p,.cp .o>p,.tr .q,.qt blockquote,h2{text-wrap:balance}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+img{display:block;max-width:100%}
+canvas{display:block}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+code{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.w{max-width:1440px;margin-inline:auto;padding-inline:var(--pad)}
+h2{font-weight:600;font-size:48px;line-height:54px;letter-spacing:-.025em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rv{transition:opacity .7s,transform .7s cubic-bezier(.16,1,.3,1)}
+.js .rv:not(.on){opacity:0;transform:translateY(14px)}
 
-    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <style>
-        #minh {
-          display: block;
-          margin-left: auto;
-          margin-right: auto;
-        }
-    </style>
-    <!-- Title -->
-    <title>Little Corner Of Minh</title>
+/* ===== HEADER ===== */
+.hd{position:fixed;z-index:50;top:14px;left:0;right:0;padding-inline:var(--pad);pointer-events:none}
+.hd-bar{pointer-events:auto;max-width:1376px;margin-inline:auto;height:56px;display:flex;align-items:center;padding:0 12px;border-radius:99px;border:1px solid #e6e4e4;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.brand{display:flex;align-items:center;gap:9px;padding-left:4px;white-space:nowrap}
+.brand-mark{width:28px;height:28px;flex:none}
+.brand-word{font-size:19px;font-weight:700;letter-spacing:-.035em;color:var(--ink)}
+.brand-word span{font-weight:400;color:var(--pink);margin-left:1px}
+.nav{flex:1;display:flex;justify-content:center;gap:4px;font-size:14px;font-weight:500;color:var(--grey)}
+.nav>a,.dd>button{display:flex;align-items:center;gap:8px;height:32px;padding:0 16px;border-radius:99px;white-space:nowrap;font-weight:500;transition:background .18s,color .18s}
+.nav>a:hover,.dd>button:hover{background:#ececec;color:var(--ink)}
+.dd>button[aria-expanded=true]{background:#dcd9da;color:var(--ink)}
+.dd svg{width:11px;height:7px;transition:transform .2s}
+.dd>button[aria-expanded=true] svg{transform:rotate(180deg)}
+.dd{position:relative}
+.pn{position:absolute;left:0;top:40px;min-width:196px;padding:6px;border-radius:20px;background:rgba(255,255,255,.95);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 24px rgba(26,16,20,.12),0 0 0 1px rgba(0,0,0,.05);color:var(--ink);white-space:nowrap}
+.pn[hidden]{display:none}
+.pn.two{display:flex;gap:14px}
+.pn.two>div{min-width:190px}
+.pn[hidden].two{display:none}
+.pn p{padding:8px 12px 3px;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--grey)}
+.pn a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 12px;line-height:38px;border-radius:14px;font-weight:600;font-size:14px;transition:background .15s}
+.pn a:hover{background:#f3f1f0}
+.pn a small{font-size:11px;font-weight:500;color:var(--mute)}
+.pn .ln{border-top:1px solid #e6e3e3;margin-top:7px;padding-top:7px}
+.in{display:flex;align-items:center;gap:7px;height:34px;padding:0 16px;border:1px solid #dcdada;border-radius:99px;font-size:14px;font-weight:500;color:var(--ink);transition:border-color .2s,background .2s}
+.in:hover{border-color:#c4bec0;background:#faf7f6}
+.bg{display:none;width:34px;height:34px;border:1px solid #dcdada;border-radius:50%;align-items:center;justify-content:center}
+.mm{pointer-events:auto;margin-top:8px;padding:14px;border-radius:24px;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);box-shadow:0 10px 30px rgba(0,0,0,.15),0 0 0 1px rgba(0,0,0,.04);max-height:calc(100vh - 100px);overflow:auto;columns:2}
+.mm[hidden]{display:none}
+.mm p{padding:8px 12px 2px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--grey);break-after:avoid}
+.mm a,.mm button.mm-btn{display:block;width:100%;text-align:left;padding:8px 12px;font-weight:500;font-size:14px;border-radius:12px}
+.mm a:hover,.mm button.mm-btn:hover{background:#f5f2f1}
 
-    <!-- Favicon -->
-    <link rel="icon" href="img/core-img/favicon.ico">
+/* ===== 1. HERO ===== */
+.hero{position:relative;height:100vh;height:100svh;min-height:760px;max-height:960px;max-width:1440px;margin-inline:auto;color:var(--hero-ink)}
+#cw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sc{position:absolute;right:35px;top:126px;width:420px;height:420px;pointer-events:none}
+.sc canvas{width:100%;height:100%}
+.sc span{position:absolute;left:0;top:0;white-space:nowrap;font-weight:600;letter-spacing:-.03em;will-change:transform}
+.sc .pk{color:var(--rose)}
+.sc .g{color:#0b3d4a}
+.sc .pk.g{color:#00895a}
+.ht{position:absolute;left:64px;bottom:38px;width:640px}
+.ht-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:5px 12px 5px 7px;border-radius:99px;background:#fff4f1;border:1px solid #ffdcd2;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#c4284a}
+.ht-tag svg{width:16px;height:16px;flex:none}
+h1{font-weight:600;font-size:50px;line-height:56.5px;letter-spacing:-.035em}
+h1 span{display:block}
+h1 br{display:none}
+h1 span+span{color:var(--rose)}
+.ht>p:last-child{margin-top:14px;font-size:16px;line-height:24.5px;color:var(--slate);max-width:520px}
+.hc{position:absolute;left:calc(100% - 456px);bottom:35px;width:424px;height:168px}
+.hc b{display:block;font-weight:600;font-size:22px;line-height:30px}
+.hc .d{display:block;margin-top:8px;font-size:15.5px;line-height:24px;color:var(--slate);max-width:410px;text-wrap:pretty}
+.hc strong{font-weight:600;color:var(--hero-ink)}
+.pl{display:flex;gap:18px;white-space:nowrap}
+.pl button{font-weight:600;font-size:18px;line-height:30px;letter-spacing:-.02em;color:#938a8e;transition:color .25s}
+.pl button:hover{color:var(--mute)}
+.pl button.on,.pl button.on:hover{color:var(--rose)}
+.hp{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:6px}
+.hp .s:nth-of-type(3),.hp .s:nth-of-type(5){margin-left:14px}
+.hp button.s{width:34px;height:24px;position:relative}
+.hp button.s i{position:absolute;left:0;right:0;top:11px;height:3px;border-radius:3px;background:#d6d2d3;overflow:hidden}
+.hp button.s i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ff8e61,#ff5c77);border-radius:3px;transform-origin:0 0;transform:scaleX(var(--p,0))}
+.hp .pz{width:44px;height:44px;margin-left:10px;border:1px solid #d9d9d9;border-radius:50%;display:grid;place-items:center;transition:border-color .2s,background .2s}
+.hp .pz:hover{border-color:#b8b2b4;background:#faf7f6}
 
-    <!-- Style CSS -->
-    <link rel="stylesheet" href="style.css">
-    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+/* ===== 2. TUYÊN NGÔN ===== */
+.mf{position:relative;padding:95px 0 98px}
+.mf .x{position:relative;max-width:1204px;margin-inline:auto;padding-inline:var(--pad)}
+.mf .a{font-weight:600;font-size:38px;line-height:57.4px;letter-spacing:-.022em;max-width:900px;margin-inline:auto}
+.mf .a i{font-style:normal;transition:opacity .35s}
+.mf .b{position:relative;margin-top:36px;text-align:center;font-weight:600;font-size:46px;line-height:59px;letter-spacing:-.033em;color:var(--pink)}
+.mf .b span{display:block;position:relative}
+.mf .b canvas{position:absolute;left:0;top:100%;width:100%;height:72px;pointer-events:none}
+#cg{display:none}
+@media(prefers-reduced-motion:no-preference) and (min-height:560px){
+  .js .mf{height:275vh;height:275svh;padding:0}
+  .js .mf .mpin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;padding-top:56px}
+  .js .mf .x{width:100%;z-index:2}
+  .js .mf .a i{transition:none}
+  .js #cg{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+}
 
-<link rel="stylesheet" href="css/chocolat.css" type="text/css" media="screen"><!-- chocolate css for gallery light box-->
-<!-- animation -->
-<link href="css/animate.css" rel="stylesheet" type="text/css" media="all">
-<!-- //animation --> 
-<link href="css/style.css" rel="stylesheet" />
+/* ===== 3. BA ĐIỀU THEO ĐUỔI ===== */
+.wy{background:var(--cream);padding:119px 0 176px}
+.wy ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.wy li{background:#fff;border-radius:24px;padding:24px 28px 32px;border:1px solid rgba(26,16,20,.04)}
+.wy canvas{width:100%;height:218px}
+.wy h3{margin-top:18px;font-weight:600;font-size:22px;line-height:32px;letter-spacing:-.015em}
+.wy li p{margin-top:8px;font-size:16.5px;line-height:27px;color:var(--mute)}
 
+/* ===== 4. BẢN ĐỒ HÀNH TRÌNH ===== */
+.mp{position:relative;height:255vh;height:255svh;z-index:1}
+.mp .st{position:sticky;top:0;height:100vh;height:100svh;min-height:790px;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(104px + max(0px,(100svh - 814px)/2))}
+.mp h2{letter-spacing:-.03em;position:relative}
+.mp h2 em{font-style:normal;color:var(--pink)}
+.mp .st>p{margin-top:12px;font-size:18px;line-height:29px;color:var(--mute);max-width:740px;position:relative;padding-inline:16px}
+#cf{position:absolute;left:0;top:-420px;width:100%;height:calc(100% + 420px);pointer-events:none}
+.mb{position:relative;width:1000px;height:465px;margin-top:20px;flex:none;text-align:left}
+.mb canvas{position:absolute;inset:0;width:100%;height:100%}
+.lb{position:absolute;white-space:nowrap;line-height:17px;opacity:0;transition:opacity .5s}
+.lb.on{opacity:1}
+.lb b{display:block;font-weight:600;font-size:14px;color:var(--ink)}
+.lb span{display:block;font-size:12.5px;color:var(--mute);margin-top:1px}
+.lb em{display:inline-block;font-style:normal;font-size:11px;font-weight:600;color:var(--rose);letter-spacing:.03em;margin-bottom:1px}
+.lb.c{transform:translateX(-50%);text-align:center}
+.lb.r{transform:translateX(-100%);text-align:right}
+.lb.v b{font-size:34px;line-height:38px;font-weight:600;letter-spacing:-.04em;color:var(--pink)}
+.lb.v span{font-size:14px;font-weight:600;color:var(--ink);line-height:20px}
+.lb.q{font-size:11.5px;font-weight:600;color:var(--mute)}
+.ml{display:none}
+
+/* ===== 5. KINH NGHIỆM & DỰ ÁN ===== */
+.cp{position:relative;height:245vh;height:245svh}
+.cp .st{position:sticky;top:0;height:100vh;height:100svh;min-height:740px;display:flex;flex-direction:column;justify-content:center;padding-top:60px}
+.cp .g{display:grid;grid-template-columns:682px minmax(0,1fr);gap:16px;align-items:center}
+.cp h2{font-weight:500;font-size:14px;line-height:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+.cp ul{border-left:2px solid var(--ink)}
+.cp li{position:relative;padding:0 10px 0 22px}
+.cp li::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;background:#e3dfe0}
+.cp li h3 button{display:block;width:100%;text-align:left;font-weight:600;font-size:27px;line-height:58px;letter-spacing:-.026em;color:#b1a9ac;transition:color .2s}
+.cp li h3 button:hover{color:var(--mute)}
+.cp li .o{display:none}
+.cp li.on{padding-block:14px}
+.cp li.on::before{width:3px;background:linear-gradient(#ff8e61,#ff5c77)}
+.cp li.on h3 button{font-weight:600;font-size:36px;line-height:46px;letter-spacing:-.025em;color:var(--ink);padding-left:6px;margin-bottom:8px}
+.cp li.on .o{display:block}
+.cp .o>p{font-size:17.5px;line-height:26.5px;max-width:610px;color:var(--ink)}
+.cp .ex{display:block;margin-top:13px;font-size:11.5px;line-height:18px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c4284a}
+.cp .o>.q{width:fit-content;max-width:575px;margin-top:7px;padding:10px 16px;border:1px solid #e9dfe0;border-radius:20px 20px 20px 4px;background:#f6f0f0;font-size:15px;line-height:22px;font-weight:500;color:var(--ink)}
+.cp .o>.r{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:14.5px;line-height:22px;color:var(--mute)}
+.cp .r::before{content:"";flex:none;width:13px;height:3px;margin-left:2px;border-radius:3px;background:linear-gradient(90deg,#ff8e61,#ff5c77);transform:rotate(-24deg)}
+.cp .md{margin-top:12px;padding-top:12px;border-top:1px solid #e6e1e1}
+.cp .md code{display:inline-block;margin:0 6px 5px 0;padding:0 9px;border:1px solid #ffd9cd;border-radius:6px;background:#fff0ec;color:#a8321a;font-size:12px;font-weight:700;line-height:24px}
+.cp .md p:last-child{margin-top:3px;font-size:14px;line-height:22px;color:var(--mute)}
+#cc{width:100%;height:480px}
+
+/* ===== 6. BENTO NĂNG LỰC & DẤU ẤN ===== */
+.rs{padding:98px 0 0}
+.rs .w>p{margin-top:10px;max-width:710px;font-size:20px;line-height:31.5px;color:var(--mute)}
+.bt{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:16px;margin-top:42px}
+.bt>div{position:relative;border-radius:26px;padding:24px;min-height:320px;display:flex;flex-direction:column;border:1px solid #e6e2e2;overflow:hidden;background:#fff}
+.bt .r1{min-height:348px}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}
+.bt .tp{border:0;background:var(--grad);color:#fff;justify-content:flex-end;padding:30px}
+.tp canvas{position:absolute;inset:0;width:100%;height:100%}
+.tp .n{position:relative;font-size:78px;line-height:84px;font-weight:600;letter-spacing:-.03em;margin-bottom:8px}
+.tp p:last-child{position:relative;font-size:18.5px;line-height:26px;font-weight:500}
+.bt .sco .n{font-weight:600;font-size:64px;line-height:70px;letter-spacing:-.045em;background:linear-gradient(90deg,#ff8e61,#ef3658);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;padding-right:.06em}
+.sco .t,.bl .t{font-size:15.5px;line-height:23px;color:var(--mute);margin-top:6px;text-wrap:balance}
+.br{margin-top:auto;padding-top:18px}
+.br canvas{width:100%;height:22px;border-radius:5px;background:#e4e1e1}
+.br em{display:block;margin-top:15px;font-style:normal;font-size:14px;line-height:21px;color:var(--mute)}
+.br b{display:block;font-weight:600;font-size:15px;line-height:24px;color:var(--ink)}
+.bt .bl{background:#eaf0f6;border-color:#d9e0e8}
+.bl .n{font-weight:600;font-size:60px;line-height:66px;letter-spacing:-.045em;white-space:nowrap}
+.bl .t{font-size:16.5px;line-height:24.5px;max-width:260px}
+.bl ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.bl code{display:block;padding:0 11px;line-height:29px;border-radius:99px;background:#fff;font-size:13.5px;font-weight:700;color:var(--ink)}
+.bt .qt{border:0;background:linear-gradient(170deg,#2b1219,#150b0f);color:#fff}
+.qt canvas{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1)}
+.qt blockquote{margin-top:18px;font-weight:600;font-size:18.5px;line-height:27.5px;letter-spacing:-.005em}
+.qt span{margin-top:auto;padding-top:18px;font-size:14.5px;line-height:22px;color:#ffb9a6}
+.bt .wx{background:var(--cream);border-color:#ece3df;color:var(--ink)}
+.wx-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wx-pill{display:inline-flex;align-items:center;gap:6px;padding:0 11px;height:28px;border-radius:99px;background:#fff;border:1px solid #eadfd9;font-size:12px;font-weight:600;color:#b22c4a}
+.wx-pill i{width:7px;height:7px;border-radius:50%;background:var(--rose);display:inline-block}
+.wx-time{font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:600;color:var(--mute)}
+.wx-temp{margin-top:18px;font-size:58px;line-height:62px;font-weight:600;letter-spacing:-.04em;color:var(--ink)}
+.wx-desc{margin-top:6px;font-size:16px;line-height:24px;color:var(--mute)}
+.wx-foot{margin-top:auto;padding-top:16px;font-size:14px;line-height:21px;color:var(--ink);font-weight:500}
+.fn{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;margin-top:28px}
+.fn p,.f2{font-size:14px!important;line-height:24px!important;color:var(--mute);max-width:820px}
+.fn a.k,.fn button.k{flex:none;display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 24px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;font-size:15.5px;transition:background .2s}
+.fn a.k:hover,.fn button.k:hover{background:#000}
+.rs .w>.f2{margin-top:8px}
+
+/* ===== 7. CÁC GÓC NHỎ & SẢN PHẨM ===== */
+.pd{padding:172px 0 0}
+.pd .w>p.l{margin-top:14px;font-size:18px;line-height:29px;color:var(--mute);max-width:780px}
+.tr{position:relative;margin-top:34px}
+.tr>p{position:relative;z-index:2;width:fit-content;margin-inline:auto;padding:0 26px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;font-size:20px;line-height:47px;letter-spacing:-.01em}
+#ct{position:absolute;left:0;top:40px;width:100%;height:calc(100% - 40px);pointer-events:none}
+.tr ul{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:76px}
+.tr li{background:var(--cream);border-radius:24px;padding:0;min-height:260px;border:1px solid transparent;transition:transform .25s cubic-bezier(.16,1,.3,1),border-color .25s,box-shadow .25s}
+.tr li:hover{transform:translateY(-4px);border-color:#ebd9d3;box-shadow:0 12px 28px rgba(26,16,20,.06)}
+.tr li>a{display:flex;flex-direction:column;height:100%;padding:22px 22px 24px}
+.tr-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;flex:none}
+.tr-ico svg{width:22px;height:22px}
+.tr h3{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;font-weight:600;font-size:21px;letter-spacing:-.015em;line-height:32px}
+.tr h3 span{padding:0 9px;border:1px solid #e9e2df;border-radius:99px;background:#fff;font-size:11.5px;line-height:22px;font-weight:500;color:var(--mute)}
+.tr .q{width:fit-content;margin-top:6px;padding:9px 13px;border:1px solid #efe9e6;border-radius:18px 18px 18px 4px;background:#fff;font-weight:600;font-size:14.5px;line-height:21px;color:var(--ink)}
+.tr li p:last-child{margin-top:11px;font-size:15px;line-height:23px;color:var(--mute)}
+.pd .go{width:fit-content;margin:44px auto 0;display:flex;align-items:center;gap:10px;height:52px;padding:0 28px;border-radius:99px;background:linear-gradient(100deg,#ff8e61,#ff5c77);font-size:17px;font-weight:600;color:#fff;transition:filter .2s,transform .2s}
+.pd .go:hover{filter:brightness(1.04);transform:translateY(-1px)}
+
+/* ===== 8. HỎI ĐÁP ===== */
+.fq{padding:160px 0 0}
+.fq .w{display:grid;grid-template-columns:minmax(0,435px) minmax(0,1fr);gap:32px}
+.fq h2{margin-top:2px;max-width:340px}
+.fq .bx{background:#f5f3f2;border-radius:22px;padding:8px 32px}
+.fq details+details{border-top:1px solid #dcd8d7}
+.fq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:21px 4px 21px 0;cursor:pointer;list-style:none;font-weight:600;font-size:22px;line-height:33px;letter-spacing:-.015em}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary i{font-style:normal;font-size:22px;font-weight:500;transition:transform .25s;width:16px;text-align:center;flex:none}
+.fq details[open] summary i{transform:rotate(45deg)}
+.fq details p{padding:0 44px 26px 0;font-size:16.5px;line-height:26px;color:var(--mute);margin-top:-2px}
+
+/* ===== 9. CTA LIÊN HỆ ===== */
+.ca{padding:164px 0 110px}
+.ca .k{position:relative;min-height:356px;border:1px solid #e4e1e1;border-radius:34px;box-shadow:0 2px 6px rgba(0,0,0,.07);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:44px 24px;background:#fff}
+.ca canvas{position:absolute;inset:0;width:100%;height:100%}
+.ca h2{position:relative;font-weight:600;font-size:36px;line-height:46px;letter-spacing:-.015em;margin-top:-4px;max-width:700px}
+.ca p{position:relative;margin-top:18px;font-weight:500;font-size:16.5px;line-height:25px;color:var(--grey);max-width:560px}
+.ca .ca-btn{position:relative;margin-top:24px;display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 26px;border-radius:99px;background:linear-gradient(100deg,#ff8e61,#ff5c77);font-size:16px;font-weight:600;color:#fff;transition:filter .2s,transform .2s}
+.ca .ca-btn:hover{filter:brightness(1.04);transform:translateY(-1px)}
+
+/* ===== FOOTER ===== */
+.ft{position:relative;padding:112px 0 26px;background:linear-gradient(#f7f6f6,#ffeee8 42%);color:var(--grey);font-size:14px;line-height:21px}
+.ft::before{content:"";position:absolute;left:0;bottom:0;width:380px;height:220px;background:radial-gradient(circle,#ffc4c4 2.6px,transparent 3.2px) 0 0/33px 22.5px;-webkit-mask:radial-gradient(farthest-side at 0 100%,#000,transparent);mask:radial-gradient(farthest-side at 0 100%,#000,transparent);pointer-events:none}
+.ft .w{position:relative}
+.ft .w>p{margin-top:18px;max-width:460px;line-height:23px}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;margin-top:38px}
+.fg b{display:block;font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;color:var(--ink)}
+.fg a,.fg button.ft-link{display:block;line-height:30px;white-space:nowrap;text-align:left;color:var(--grey)}
+.fg a:hover,.fg button.ft-link:hover{color:var(--ink);text-decoration:underline}
+.ft .cr{margin-top:46px;padding-top:22px;border-top:1px solid #ecd6ce;font-size:12.5px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* ===== CV & CONNECT MODAL ===== */
+.md-back{position:fixed;inset:0;z-index:100;background:rgba(26,16,20,.42);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px}
+.md-back[hidden]{display:none}
+.md-card{position:relative;width:min(460px,100%);background:#fff;border-radius:28px;padding:28px;box-shadow:0 24px 60px rgba(26,16,20,.24);border:1px solid #ebe6e5;text-align:center}
+.md-x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;border:1px solid #e4e0e0;display:grid;place-items:center;color:var(--mute);font-size:20px;line-height:1}
+.md-x:hover{background:#f5f2f1;color:var(--ink)}
+.md-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:var(--cream);margin-bottom:20px}
+.md-tabs button{padding:7px 16px;border-radius:99px;font-size:13.5px;font-weight:600;color:var(--mute);transition:background .2s,color .2s}
+.md-tabs button.on{background:#fff;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.md-card h3{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.02em}
+.md-card .md-sub{margin-top:6px;font-size:14.5px;line-height:22px;color:var(--mute)}
+.md-qr{width:212px;height:212px;margin:18px auto 0;padding:12px;border-radius:22px;background:#fff;border:1px solid #ece6e4;box-shadow:0 4px 16px rgba(26,16,20,.05)}
+.md-qr img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.md-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.md-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:99px;background:linear-gradient(100deg,#ff8e61,#ff5c77);color:#fff;font-size:14.5px;font-weight:600}
+.md-cta:hover{filter:brightness(1.04)}
+.md-cta.alt{background:#fff;color:var(--ink);border:1px solid #dcd7d6}
+.md-cta.alt:hover{background:#f7f4f3}
+.md-soc{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:16px;border-top:1px solid #f0eceb}
+.md-soc a{padding:6px 14px;border-radius:99px;background:var(--cream);font-size:13px;font-weight:600;color:var(--ink)}
+.md-soc a:hover{background:#efe7e3}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1180px) and (min-width:1024px){
+  h1{font-size:40px;line-height:47px}
+  .ht{width:500px}
+}
+@media(max-width:1280px){
+  .cp .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+  .c5,.c4{grid-column:span 8}
+  .bt .tp,.bl{grid-column:span 12}
+  .qt,.wx{grid-column:span 8}
+  .bt .c5{grid-column:span 12}
+  .bt .qt.a,.bt .qt.b,.bt .wx.b{grid-column:span 12}
+  .tr ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tr li{min-height:234px}
+}
+@media(max-width:1023px){
+  h2{font-size:32px;line-height:39px}
+  .hd{padding-inline:16px}
+  .nav,.in{display:none}
+  .bg{display:flex}
+  .hd-bar{justify-content:space-between}
+  .hero{height:auto;min-height:0;max-height:none;padding:0 20px 28px}
+  #cw{position:relative;inset:auto;height:286px;display:block}
+  .sc{position:relative;right:auto;top:auto;margin:-18px auto 0;width:332px;height:332px}
+  .ht{position:static;width:auto;margin-top:6px}
+  h1{font-size:36px;line-height:42px}
+  .ht>p:last-child{margin-top:10px;font-size:15px;line-height:23px;max-width:none}
+  .hc{position:relative;left:0;bottom:auto;width:auto;height:146px;margin-top:26px}
+  .pl{gap:12px}
+  .pl button{font-size:15.5px;line-height:30px}
+  .hc .d{margin-top:4px;font-size:14.5px;max-width:none}
+  .hp button.s{width:26px}
+  .mf{padding:84px 0 96px}
+  .mf .a{font-size:24px;line-height:36px;max-width:600px}
+  .mf .b{font-size:30px;line-height:39px;margin-top:22px}
+  .mf .b canvas{height:56px}
+  .wy{padding:88px 0 64px}
+  .wy ul{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:24px}
+  .wy li{padding:20px 20px 24px}
+  .wy canvas{height:178px}
+  .wy h3{font-size:20px;margin-top:10px}
+  .wy li p{font-size:15.5px;line-height:25px}
+  .mp{height:auto}
+  .mp .st{position:relative;height:auto;min-height:0;padding:86px 20px 40px;overflow-x:clip}
+  .mb{width:min(1000px,100%);height:auto;aspect-ratio:1000/465;margin-top:22px}
+  .mb .lb.q{font-size:10px}
+  .cp{height:260vh}
+  .cp .st{justify-content:flex-start;padding-top:76px;min-height:0}
+  .cp .g{display:flex;flex-direction:column-reverse;align-items:stretch;gap:16px}
+  #cc{height:min(360px,28vh)}
+  .cp ul{border:0}
+  .cp li{padding-left:20px}
+  .cp li:not(.on){display:none}
+  .cp li.on h3 button{font-size:25px;line-height:34px}
+  .cp .o>p{font-size:15.5px;line-height:24px}
+  .cp .o>.q{font-size:13.5px}
+  .cp .o>.r,.cp .md p:last-child{font-size:13px}
+  .cp .md code{font-size:11px;line-height:21px}
+  .rs{padding-top:64px}
+  .rs .w>p{font-size:17.5px;line-height:27px}
+  .bt>div.c4,.bt>div.c5,.bt>div.qt.a,.bt>div.qt.b,.bt>div.wx.b{grid-column:span 12}
+  .bt>div.tp,.bt>div.bl{grid-column:1/-1}
+  .bt>div,.bt .r1{min-height:245px}
+  .tp .n{font-size:60px;line-height:66px}
+  .bt .sco .n{font-size:48px;line-height:54px}
+  .bl .n{font-size:44px;line-height:48px}
+  .qt blockquote{font-size:16px;line-height:24px}
+  .fn{flex-direction:column;gap:18px}
+  .pd{padding-top:130px}
+  .tr ul{margin-top:60px}
+  .fq{padding-top:110px}
+  .fq .w{grid-template-columns:minmax(0,1fr);gap:24px}
+  .fq summary{font-size:19px;line-height:28px}
+  .fq .bx{padding:6px 22px}
+  .fq details p{padding-right:16px;font-size:15.5px}
+  .fq h2{max-width:none}
+  .ca{padding:110px 0 80px}
+  .ca h2{font-size:28px;line-height:36px}
+  .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  :root{--pad:20px}
+  h1 br{display:inline}
+  .bt{column-gap:0}
+  .bt>div.c4,.bt>div.c5,.bt>div.qt.a,.bt>div.qt.b,.bt>div.wx.b{grid-column:1/-1}
+  .tr ul{grid-template-columns:minmax(0,1fr);gap:14px}
+  .tr li{min-height:0}
+  .mb .lb:not(.q){display:none}
+  .mb .lb.q{font-size:9px}
+  .ml{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;text-align:left;width:100%;margin-top:16px}
+  .ml b{display:block;font-weight:600;font-size:14px;color:var(--ink)}
+  .ml span{font-size:12.5px;color:var(--mute);display:block;line-height:17px}
+  .ml li:first-child b{color:var(--pink);font-size:17px}
+  .mm{columns:1}
+  h1{font-size:33px;line-height:39px}
+  #cw{height:262px}
+  .hc{margin-top:16px}
+}
+@media(max-width:374px){
+  .pl{gap:8px}
+  .pl button{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-
 <body>
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="preload-content">
-            <div id="original-load"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="hd">
+  <div class="hd-bar">
+    <a class="brand" href="index.html" aria-label="Little Corner Of Minh, về đầu trang">
+      <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="mg" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ff8e61"/>
+            <stop offset="100%" stop-color="#f2415f"/>
+          </linearGradient>
+        </defs>
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" fill="url(#mg)"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" fill="url(#mg)"/>
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" transform="rotate(60 18 18)" fill="url(#mg)" opacity=".92"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" transform="rotate(60 18 18)" fill="url(#mg)" opacity=".92"/>
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" transform="rotate(120 18 18)" fill="url(#mg)" opacity=".84"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" transform="rotate(120 18 18)" fill="url(#mg)" opacity=".84"/>
+        <circle cx="18" cy="18" r="3.1" fill="#fff"/>
+      </svg>
+      <span class="brand-word">ndnminh<span>·corner</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#hanh-trinh">Hành trình</a>
+      <div class="dd">
+        <button type="button" aria-expanded="false">Dự án<svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
+        <div class="pn" hidden>
+          <p>Kinh nghiệm &amp; Đồ án</p>
+          <a href="#du-an">Kinh nghiệm làm việc</a>
+          <a href="#nang-luc">Dấu ấn &amp; Năng lực</a>
+          <p class="ln">Sản phẩm trực tuyến</p>
+          <a href="findjob/index.html">HCMC Marketing Jobs <small>Web</small></a>
+          <a href="mimi.html">Mimi Assistant <small>AI</small></a>
         </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false">Khám phá<svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
+        <div class="pn two" hidden>
+          <div>
+            <p>My Blog</p>
+            <a href="blog.html">Tất cả bài viết</a>
+            <a href="blog-thai-do-song-claude-fable-5-1.html">Thái độ sống · Claude</a>
+            <a href="blog-thai-do-song-gpt-6-astra.html">Thái độ sống · GPT-6</a>
+            <div class="ln"><a href="about-us.html">Giới thiệu thêm</a></div>
+          </div>
+          <div>
+            <p>Kệ đọc AI &amp; Tài liệu</p>
+            <a href="https://arxiv.org/pdf/2103.14030.pdf" target="_blank" rel="noopener">Swin Transformer ↗</a>
+            <a href="https://arxiv.org/pdf/2201.03545.pdf" target="_blank" rel="noopener">ConvNeXt ↗</a>
+            <a href="https://docs.google.com/document/d/1RubjVQ0R6lfNrD0RQlNvsJGXqQP4RXqn1pnKNS-cdmc/edit?usp=sharing" target="_blank" rel="noopener">Ghi chú Data E5 ↗</a>
+          </div>
+        </div>
+      </div>
+      <a href="#san-pham">Góc nhỏ</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+
+    <button class="in" type="button" data-open-modal="cv">Tải CV</button>
+    <button class="bg" type="button" aria-label="Mở điều hướng" aria-expanded="false">
+      <svg width="14" height="12" viewBox="0 0 14 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M1 1.5h12M1 6h12M1 10.5h12"/></svg>
+    </button>
+  </div>
+
+  <div class="mm" hidden>
+    <p>Hành trình</p>
+    <a href="#hanh-trinh">Bản đồ chặng đường</a>
+    <a href="#du-an">Kinh nghiệm &amp; Đồ án</a>
+    <a href="#nang-luc">Dấu ấn &amp; Năng lực</a>
+    <a href="#hoi-dap">Hỏi đáp nhanh</a>
+    <p>Góc nhỏ trên trang</p>
+    <a href="blog.html">My Blog</a>
+    <a href="blog-thai-do-song-claude-fable-5-1.html">Thái độ sống · Claude</a>
+    <a href="blog-thai-do-song-gpt-6-astra.html">Thái độ sống · GPT-6</a>
+    <a href="mimi.html">Mimi Assistant</a>
+    <a href="findjob/index.html">HCMC Marketing Jobs</a>
+    <p>Kệ đọc &amp; Kết nối</p>
+    <a href="https://arxiv.org/pdf/2103.14030.pdf" target="_blank" rel="noopener">Swin Transformer ↗</a>
+    <a href="https://arxiv.org/pdf/2201.03545.pdf" target="_blank" rel="noopener">ConvNeXt ↗</a>
+    <button class="mm-btn" type="button" data-open-modal="cv">Tải CV &amp; Kết nối</button>
+  </div>
+</header>
+
+<main>
+<!-- ===== 1. HERO ===== -->
+<section class="hero" aria-label="Giới thiệu Nguyễn Đinh Nhật Minh">
+  <canvas id="cw" aria-hidden="true"></canvas>
+  <div class="sc" aria-hidden="true"><canvas id="cs"></canvas><div id="sl"></div></div>
+
+  <div class="ht">
+    <p class="ht-tag">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" fill="#f2415f"/><circle cx="10" cy="10" r="8" stroke="#ff8e61" stroke-width="1.6" stroke-dasharray="2.5 2.5"/></svg>
+      Nguyễn Đinh Nhật Minh · AI &amp; Fullstack Engineer
+    </p>
+    <h1><span>Góc nhỏ của Minh,</span><span>nơi AI &amp; code gặp đời sống</span></h1>
+    <p>AI Engineer tại VinSmart Future và Fullstack Software Engineer với hơn 5 năm xây dựng sản phẩm đầu cuối (React, Python, .NET, gRPC, LLM). Thạc sĩ Khoa học Máy tính tại ĐH Khoa học Tự nhiên TP.HCM (2026), sinh ra ở Tuy An, Phú Yên.</p>
+  </div>
+
+  <div class="hc">
+    <div class="pl" role="group" aria-label="Ba mảng chuyện của Minh">
+      <button class="on" type="button" aria-pressed="true">AI &amp; LLM</button>
+      <button type="button" aria-pressed="false">Fullstack &amp; Nghiên cứu</button>
+      <button type="button" aria-pressed="false">Góc sống chậm</button>
+    </div>
+    <p id="hcap"><span class="d"><strong>mimi</strong>: Biệt danh thân quen và góc nhỏ trên mạng của Nhật Minh — nơi lưu dự án AI, phần mềm và những điều dễ thương.</span></p>
+    <div class="hp">
+      <button class="s" type="button" aria-label="Chữ: mimi"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: tối ưu"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: suy luận"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: thấu hiểu"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: phú yên"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: ghi chép"><i></i></button>
+      <button class="pz" type="button" aria-label="Tạm dừng">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M1 .5h2.8v9H1zM6.2.5H9v9H6.2z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. TUYÊN NGÔN ===== -->
+<section class="mf" aria-label="Quan điểm làm nghề và sống">
+  <div class="mpin">
+    <canvas id="cg" aria-hidden="true"></canvas>
+    <div class="x">
+      <p class="a">Mình tin công nghệ hay nhất là thứ đủ vững để chạy thật và đủ tinh tế để đứng lùi lại nhường chỗ cho con người. Từ backend bền bỉ, mô hình AI biết suy luận an toàn đến một góc nhỏ đủ yên để đọc chậm và chia sẻ những điều đáng giá.</p>
+      <p class="b"><canvas id="cr" aria-hidden="true"></canvas><span>Code cho vững tay,</span><span>sống cho trọn ngày</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. BA ĐIỀU THEO ĐUỔI ===== -->
+<section class="wy">
+  <div class="w">
+    <h2 class="rv">Ba điều mình luôn giữ trên đường làm nghề</h2>
+    <ul>
+      <li class="rv">
+        <canvas data-why="0" aria-hidden="true"></canvas>
+        <h3>Kỹ thuật Fullstack bền bỉ</h3>
+        <p>Hơn 5 năm đưa sản phẩm lên production với React, Angular, Python, .NET, gRPC, Microservices và Kafka — qua các hệ thống tài chính, bán lẻ, viễn thông và tuyển dụng.</p>
+      </li>
+      <li class="rv">
+        <canvas data-why="1" aria-hidden="true"></canvas>
+        <h3>AI thực chiến từ nền tảng</h3>
+        <p>Thạc sĩ Khoa học Máy tính (2026) với trải nghiệm thực tế từ Reasoning Embedding, Reranking, Tool Calling, RAG, MCP đến SFT &amp; GRPO trên hạ tầng GPU L40S/H100.</p>
+      </li>
+      <li class="rv">
+        <canvas data-why="2" aria-hidden="true"></canvas>
+        <h3>Giữ một góc nhìn chậm rãi</h3>
+        <p>Ngoài bàn phím là cà phê, âm nhạc, nhiếp ảnh, các công cụ nhỏ tự dựng và blog lưu lại những cuộc trò chuyện thú vị cùng các mô hình ngôn ngữ.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 4. BẢN ĐỒ HÀNH TRÌNH ===== -->
+<section class="mp" id="hanh-trinh">
+  <div class="st">
+    <canvas id="cf" aria-hidden="true"></canvas>
+    <h2>Từ biển xanh Phú Yên,<br> <em>đến hành trình AI &amp; phần mềm tại Sài Gòn</em></h2>
+    <p>Mỗi chặng đường từ trung học, đại học, hơn 5 năm làm sản phẩm Fullstack đến Thạc sĩ KHMT và AI Engineer hôm nay đều để lại dấu ấn riêng.</p>
+    <div class="mb">
+      <canvas id="cm" aria-hidden="true"></canvas>
+      <div class="lb r" style="left:31.5%;top:8.5%"><em>2016 – 2020</em><b>ĐH Tôn Đức Thắng</b><span>Cử nhân Khoa học Máy tính · TP.HCM</span></div>
+      <div class="lb r" style="left:29.5%;top:36.0%"><em>07/2019 – 12/2020</em><b>NewAI</b><span>Software Developer · Smart CV (NLP &amp; Nuxt.js)</span></div>
+      <div class="lb r" style="left:31.5%;top:62.5%"><em>01/2021 – 09/2025</em><b>FPT Telecom (ISC)</b><span>Fullstack · Python, .NET, gRPC, ETL &amp; BI</span></div>
+      <div class="lb" style="left:72.0%;top:8.5%"><em>2013 – 2016</em><b>THPT Trần Phú · Tuy An</b><span>Phú Yên · Quê nhà nắng gió</span></div>
+      <div class="lb" style="left:74.0%;top:35.0%"><em>10/2025 – 07/2026</em><b>Con Cưng</b><span>Address Autocomplete (-50% API) · E-Voucher</span></div>
+      <div class="lb" style="left:72.0%;top:59.5%"><em>08/2026 – Nay · M.Sc. 2026</em><b>VinSmart Future · ĐH KHTN</b><span>AI Engineer · Embedding, Tool Calling &amp; Thạc sĩ KHMT</span></div>
+      <div class="lb v c" style="left:47.5%;top:84.5%"><b>TP.HCM · Phú Yên</b><span>Hai toạ độ gắn bó nhất của Minh</span></div>
+      <div class="lb q" style="left:55.5%;top:49.0%">Quần đảo Hoàng Sa (Việt Nam)</div>
+      <div class="lb q" style="left:64.5%;top:77.5%">Quần đảo Trường Sa (Việt Nam)</div>
+    </div>
+    <ul class="ml">
+      <li><b>TP.HCM &amp; Phú Yên</b><span>Hai toạ độ gắn bó nhất của Minh</span></li>
+      <li><b>VinSmart Future (08/2026–Nay)</b><span>AI Engineer · Embedding &amp; Tool Calling</span></li>
+      <li><b>ĐH KHTN · ĐHQG TP.HCM (2026)</b><span>Thạc sĩ Khoa học Máy tính · Multimodal AI</span></li>
+      <li><b>Con Cưng (10/2025–07/2026)</b><span>Address Autocomplete (-50% API) · E-Voucher</span></li>
+      <li><b>FPT Telecom · ISC (2021–2025)</b><span>Fullstack · Python, .NET, gRPC &amp; Marketing</span></li>
+      <li><b>NewAI &amp; ĐH Tôn Đức Thắng</b><span>Smart CV NLP · Cử nhân KHMT (2016–2020)</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 5. KINH NGHIỆM & DỰ ÁN ===== -->
+<section class="cp" id="du-an">
+  <div class="st">
+    <div class="w" style="width:100%">
+      <div class="g">
+        <div>
+          <h2>Kinh nghiệm &amp; Nghiên cứu nổi bật</h2>
+          <ul>
+            <li class="on">
+              <h3><button type="button" aria-expanded="true">AI Engineer tại VinSmart Future</button></h3>
+              <div class="o">
+                <p>Từ tháng 08/2026, mình phát triển mô hình Reasoning Embedding &amp; Reranking cho truy xuất suy luận nhiều bước và mô hình LLM Tool Calling gọn nhẹ cho trợ lý giọng nói trên xe hơi.</p>
+                <span class="ex">Điểm nhấn kỹ thuật</span>
+                <p class="q">“Đạt ≤50 ms P90 embedding và ≤100 ms P90 reranking trên L40S/H100; thiết kế vehicle-control planner tiếng Việt đa ý định kèm lớp xác nhận an toàn.”</p>
+                <p class="r">Benchmark vLLM, TensorRT, TEI (FP16/FP8), xây pipeline sinh dữ liệu theo persona và đánh giá Tool Calling trên BFCL (v3/v4) &amp; τ²-bench.</p>
+                <div class="md">
+                  <div>
+                    <p><code>vLLM</code> <code>TensorRT</code> <code>TEI</code> <code>FP8</code> <code>Tool Calling</code> <code>BFCL</code> <code>τ²-bench</code></p>
+                    <p>Reasoning Retrieval, In-Car Voice Assistant &amp; High-Concurrency LLM Serving.</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="false">Luận văn Thạc sĩ · Multimodal AI (2026)</button></h3>
+              <div class="o">
+                <p>Bảo vệ năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM) với đề tài <strong>Multimodal Hate Speech Detection</strong>: thiết kế pipeline phân loại giải thích được từ ảnh sang mô tả VLM, suy luận Chain-of-Thought rồi phân loại.</p>
+                <span class="ex">Phương pháp huấn luyện</span>
+                <p class="q">“Tạo tập chưng cất CoT từ Claude Opus, fine-tune Qwen 2.5 qua SFT và căn chỉnh hậu huấn luyện bằng GRPO.”</p>
+                <p class="r">Nâng cao đồng thời chất lượng lập luận giải thích lẫn độ chính xác phát hiện nội dung đa phương thức.</p>
+                <div class="md">
+                  <div>
+                    <p><code>Qwen 2.5</code> <code>Claude Opus</code> <code>VLM</code> <code>CoT Distillation</code> <code>SFT</code> <code>GRPO</code> <code>LoRA</code></p>
+                    <p>Thạc sĩ Khoa học Máy tính · ĐH Khoa học Tự nhiên, ĐHQG TP.HCM.</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="false">Software Developer tại Con Cưng</button></h3>
+              <div class="o">
+                <p>Giai đoạn 10/2025 – 07/2026, mình thiết kế và xây dựng dịch vụ gợi ý địa chỉ nội bộ thay thế Google Maps API, giảm 50% chi phí API bên thứ ba và mở rộng hệ thống ví E-Voucher.</p>
+                <span class="ex">Tác động thực tế</span>
+                <p class="q">“Nâng cấp dữ liệu sang mô hình đơn vị hành chính 2 cấp sau cải cách 2025 và tự động hoá luồng crawl – chuẩn hoá liên tục bằng n8n.”</p>
+                <p class="r">Hỗ trợ đồng thời voucher cá nhân và gói voucher theo hạng hội viên trên nền tảng bán lẻ.</p>
+                <div class="md">
+                  <div>
+                    <p><code>Address Autocomplete</code> <code>n8n</code> <code>E-Voucher Wallet</code> <code>Python</code> <code>.NET</code> <code>REST API</code></p>
+                    <p>Hệ thống dữ liệu địa chỉ nội bộ &amp; dịch vụ bán lẻ quy mô lớn.</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="false">Fullstack tại FPT Telecom (ISC) &amp; NewAI</button></h3>
+              <div class="o">
+                <p>Gần 5 năm tại FPT Telecom (01/2021 – 09/2025) xây nền tảng quản lý tài chính (hoá đơn, thanh toán, ETL &amp; BI) và Marketing Automation tích hợp Facebook Ads &amp; Zalo OA; trước đó tại NewAI (2019–2020) làm Smart CV NLP &amp; Nuxt.js.</p>
+                <span class="ex">Nền tảng đầu cuối</span>
+                <p class="q">“Từ API Python, .NET, gRPC phục vụ kế toán và BI đến hệ thống NLP xếp hạng CV theo mô tả công việc.”</p>
+                <p class="r">Rèn nền móng vững vàng về Microservices, Apache Kafka, phân khúc chiến dịch đa kênh và tích hợp mô hình vào sản phẩm thật.</p>
+                <div class="md">
+                  <div>
+                    <p><code>React</code> <code>Angular</code> <code>Nuxt.js</code> <code>Python</code> <code>.NET</code> <code>gRPC</code> <code>Kafka</code> <code>SQL</code></p>
+                    <p>Hơn 6 năm tích luỹ kinh nghiệm thực chiến từ tuyển dụng, viễn thông đến dữ liệu tài chính.</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <canvas id="cc" aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. DẤU ẤN & NĂNG LỰC (BENTO GRID) ===== -->
+<section class="rs" id="nang-luc">
+  <div class="w">
+    <h2 class="rv">Vài con số thật và dấu ấn qua từng chặng đường</h2>
+    <p class="rv">Tóm lược những kết quả đo lường được từ công việc AI Engineer, kỹ sư Fullstack, nghiên cứu Thạc sĩ và nhịp sống hằng ngày.</p>
+
+    <div class="bt">
+      <div class="tp c6 r1">
+        <canvas id="cx" aria-hidden="true"></canvas>
+        <p class="n">5+ năm</p>
+        <p>kinh nghiệm production xây dựng hệ thống đầu cuối — từ Fullstack doanh nghiệp đến AI &amp; LLM thực chiến</p>
+      </div>
+
+      <div class="sco c5 r1">
+        <p class="n">≤50 ms</p>
+        <p class="t">độ trễ P90 cho mô hình Reasoning Embedding (≤100 ms Reranking) dưới tải đồng thời cao</p>
+        <div class="br">
+          <canvas data-bar="92,64" aria-hidden="true"></canvas>
+          <em>vLLM · TensorRT · TEI · FP16 / FP8</em>
+          <b>GPU L40S / H100 · VinSmart Future</b>
+        </div>
+      </div>
+
+      <div class="bl c7 r1">
+        <p class="n">M.Sc. 2026</p>
+        <p class="t">Thạc sĩ Khoa học Máy tính, ĐH Khoa học Tự nhiên (ĐHQG TP.HCM) — Multimodal Hate Speech Detection</p>
+        <ul>
+          <li><code>Qwen 2.5</code></li>
+          <li><code>SFT · GRPO</code></li>
+          <li><code>RAG · MCP</code></li>
+          <li><code>PyTorch</code></li>
+        </ul>
+      </div>
+
+      <div class="qt c6 r1 a">
+        <canvas data-tone="0" aria-hidden="true"></canvas>
+        <blockquote>“Nhìn đời tỉnh táo mà không cay nghiệt, tử tế mà không tự bỏ rơi mình.”</blockquote>
+        <span>Góc đọc yêu thích · My Blog</span>
+      </div>
+
+      <div class="sco c4">
+        <p class="n">-50%</p>
+        <p class="t">chi phí Google Maps API nhờ tự xây Address Autocomplete 2 cấp</p>
+        <div class="br">
+          <canvas data-bar="86,50" aria-hidden="true"></canvas>
+          <em>n8n · Crawl &amp; chuẩn hoá tự động</em>
+          <b>Con Cưng · 2025–2026</b>
+        </div>
+      </div>
+
+      <div class="sco c4">
+        <p class="n">BFCL</p>
+        <p class="t">đánh giá v3/v4 &amp; τ²-bench cho LLM Tool Calling trên xe hơi</p>
+        <div class="br">
+          <canvas data-bar="90,66" aria-hidden="true"></canvas>
+          <em>Tiếng Việt đa ý định · Safety Gate</em>
+          <b>In-Car Voice Assistant</b>
+        </div>
+      </div>
+
+      <div class="sco c4">
+        <p class="n">4+</p>
+        <p class="t">lĩnh vực sản phẩm: AI, Bán lẻ, Viễn thông &amp; Tuyển dụng</p>
+        <div class="br">
+          <canvas data-bar="88,62" aria-hidden="true"></canvas>
+          <em>React · Python · .NET · gRPC · Kafka</em>
+          <b>Fullstack Production</b>
+        </div>
+      </div>
+
+      <div class="qt c6 b">
+        <canvas data-tone="1" aria-hidden="true"></canvas>
+        <blockquote>“M.I.N.H — Miraculous · Intelligent · Neurological · Horizontal.”</blockquote>
+        <span>Lời chào vui giữ lại từ ngày đầu lập ndnminh.com</span>
+      </div>
+
+      <div class="wx c6 b" aria-label="Thời tiết quê nhà Tuy An, Phú Yên">
+        <div class="wx-top">
+          <span class="wx-pill"><i aria-hidden="true"></i>Tuy An, Phú Yên</span>
+          <span class="wx-time" id="wxTime">--:--</span>
+        </div>
+        <p class="wx-temp" id="wxTemp">28°C</p>
+        <p class="wx-desc" id="wxCond">Nắng gió miền Trung · Quê nhà bình yên</p>
+        <p class="wx-foot">Chiếc đồng hồ thời tiết quen thuộc từ bản đầu tiên của trang.</p>
+      </div>
     </div>
 
-    <!-- Subscribe Modal -->
-    <div class="subscribe-newsletter-area">
-        <div class="modal fade" id="subsModal" tabindex="-1" role="dialog" aria-labelledby="subsModal" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered" role="document">
-                <div class="modal-content">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                    <div class="modal-body">
-                    </br>
-                    </br>
-                    </br>
-                    </br>
-                        <h5 class="title">Scan To Download My CV !</h5>
-                        <form action="#" class="newsletterForm" method="post">
-                            <img src="grab.png">
-                        </form>
-                        </br>
-                        <h5>Or <a target="_blank" href=""> Click Here </a> !</h5>
+    <div class="fn">
+      <p>Kỹ năng chính: Frontend (JavaScript, React, Angular, Nuxt.js) · Backend (Python, .NET, gRPC, REST API, Microservices, Apache Kafka) · LLM &amp; GenAI (SFT, GRPO, LoRA, RAG, Graph RAG, Tool Calling, MCP, vLLM, TensorRT, TEI) · ML/Data (PyTorch, TensorFlow, SQL, Pandas) · Workflow (Git, n8n, Playwright).</p>
+      <button class="k" type="button" data-open-modal="cv">Xem &amp; Tải CV mới nhất
+        <svg width="11" height="11" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg>
+      </button>
     </div>
-                    
-                    
-            
-                    </div>
-                </div>
-            </div>
-        </div>
+    <p class="f2">Học vấn: Thạc sĩ KHMT — ĐH Khoa học Tự nhiên, ĐHQG TP.HCM (bảo vệ 2026) · Cử nhân KHMT — ĐH Tôn Đức Thắng (2016–2020) · THPT Trần Phú, Phú Yên.</p>
+  </div>
+</section>
+
+<!-- ===== 7. CÁC GÓC NHỎ & SẢN PHẨM ===== -->
+<section class="pd" id="san-pham">
+  <div class="w">
+    <h2 class="rv">Khám phá các góc nhỏ đang chạy trên ndnminh.com</h2>
+    <p class="l rv">Mỗi ô dưới đây dẫn tới một góc có thật trên trang — từ bài blog so sánh góc nhìn AI, trợ lý chatbot thử nghiệm đến công cụ tìm việc tự tay dựng.</p>
+    <div class="tr">
+      <canvas id="ct" aria-hidden="true"></canvas>
+      <p>ndnminh.com</p>
+      <ul>
+        <li>
+          <a href="blog.html">
+            <span class="tr-ico" style="background:linear-gradient(135deg,#ff8e61,#f2415f)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8M8 11h6"/></svg>
+            </span>
+            <h3>My Blog <span>2 bài viết</span></h3>
+            <p class="q">“Thái độ sống đúng đắn ở cuộc đời này là gì?”</p>
+            <p>Đặt cùng một câu hỏi cho Claude Fable 5.1 và GPT-6 Astra, rồi lưu lại cả hai giọng điệu để đọc chậm.</p>
+          </a>
+        </li>
+        <li>
+          <a href="mimi.html">
+            <span class="tr-ico" style="background:linear-gradient(135deg,#10b981,#059669)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+            </span>
+            <h3>Mimi Assistant <span>AI Lab</span></h3>
+            <p class="q">“Trợ lý nhỏ được tinh chỉnh để trả lời và hướng dẫn.”</p>
+            <p>Thử nghiệm fine-tune mô hình ngôn ngữ cá nhân trên giao diện trò chuyện tối giản.</p>
+          </a>
+        </li>
+        <li>
+          <a href="findjob/index.html">
+            <span class="tr-ico" style="background:linear-gradient(135deg,#38bdf8,#2563eb)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <h3>HCMC Marketing Jobs <span>Công cụ</span></h3>
+            <p class="q">“Lọc nhanh việc làm Marketing theo cấp bậc &amp; quận.”</p>
+            <p>Ứng dụng tổng hợp việc làm tại TP.HCM với tìm kiếm tức thì, bộ lọc đa tiêu chí và chế độ sáng/tối.</p>
+          </a>
+        </li>
+        <li>
+          <a href="https://arxiv.org/pdf/2103.14030.pdf" target="_blank" rel="noopener">
+            <span class="tr-ico" style="background:linear-gradient(135deg,#33272c,#1a1014)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </span>
+            <h3>Kệ đọc Paper <span>Vision</span></h3>
+            <p class="q">“Swin Transformer, ConvNeXt và ghi chú dữ liệu.”</p>
+            <p>Những bài báo nghiên cứu nền tảng về kiến trúc Thị giác máy tính mà mình hay mở lại khi học cao học.</p>
+          </a>
+        </li>
+      </ul>
     </div>
+    <a class="go" href="blog.html">Ghé đọc My Blog
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14M10.5 1.5L15 6l-4.5 4.5"/></svg>
+    </a>
+  </div>
+</section>
 
-    <!-- ##### Header Area Start ##### -->
-    <header class="header-area">
-
-        <!-- Top Header Area -->
-        <div class="top-header">
-            <div class="container h-100">
-                <div class="row h-100 align-items-center">
-                    <!-- Breaking News Area -->
-                    <div class="col-12 col-sm-8">
-                        <div class="breaking-news-area">
-                            <div id="breakingNewsTicker" class="ticker">
-                                <ul>
-                                    <li><a href="#">Hello Everyone!</a></li>
-                                    <li><a href="#">I'm M.I.N.H !</a></li>
-                                    <li><a href="#">Miraculous !</a></li>
-                                    <li><a href="#">Intelligent !</a></li>
-                                    <li><a href="#">Neurological !</a></li>
-                                    <li><a href="#">Horizontal !</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Top Social Area -->
-                    <div class="col-12 col-sm-4">
-                        <div class="top-social-area">
-                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Pinterest"><i class="fa fa-pinterest" aria-hidden="true"></i></a>
-                            <a href="https://www.facebook.com/yuiWs2TaeYeON" data-toggle="tooltip" data-placement="bottom" title="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                            <a href="https://www.youtube.com/channel/UCNaDxmfpSHgLgV5hyvCT_OA" data-toggle="tooltip" data-placement="bottom" title="Youtube"><i class="fa fa-youtube" aria-hidden="true"></i></a>
-                            <a href="https://www.instagram.com/mimiiiii0626/" data-toggle="tooltip" data-placement="bottom" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
-                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Linkedin"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>                    
-        <!-- Logo Area -->
-        <div class="logo-area text-center">
-            <div class="container h-100">
-                <div class="row h-100 align-items-center">
-                    <div id="hinhnen" class="container6">
-                            <div class="Circle1" id="tron1"></div>
-                            <div class="Circle2" id="tron2"></div>
-                            <div class="Circle3" id="tron3"></div>
-                            <div class="content">
-                                <h1 class="Condition"><span id="test" class="material-icons"></span><h2 id="trangthai" class="Condition2">Sunny</h2></h1>
-                                <h1 id="nhietdo" class="Temp">72</h1>
-                                <h1 id="thoigian" class="Time">09:35</h1>
-                                <h1 class="Location" id="diachi"><i class="material-icons locationIcon">place</i> Tuy An, Phu Yen</h1>
-                            </div>                 
-                    </div>       
-                </div>
-            </div>
-            
-        </div>
-
-        <!-- Nav Area -->
-        <div class="original-nav-area" id="stickyNav">
-            <div class="classy-nav-container breakpoint-off">
-                <div class="container">
-                    <!-- Classy Menu -->
-                    <nav class="classy-navbar justify-content-between">
-
-                        <!-- Subscribe btn -->
-                        <div class="subscribe-btn">
-                            <a href="www.ndnminh.com" class="btn subscribe-btn" data-toggle="modal" data-target="#subsModal">Download CV</a>
-                        </div>
-
-                        <!-- Navbar Toggler -->
-                        <div class="classy-navbar-toggler">
-                            <span class="navbarToggler"><span></span><span></span><span></span></span>
-                        </div>
-
-                        <!-- Menu -->
-                        <div class="classy-menu" id="originalNav">
-                            <!-- close btn -->
-                            <div class="classycloseIcon">
-                                <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
-                            </div>
-
-                            <!-- Nav Start -->
-                            <div class="classynav">
-                                <ul>
-                                    <li><a href="index.html">Home</a></li>
-                                    <li><a href="blog.html">My Blog</a></li>
-                                    <li><a href="#">Pages</a>
-                                        <ul class="dropdown">
-                                            <li><a href="index.html">Home</a></li>
-                                            <li><a href="about-us.html">About Us</a></li>
-                                            <li><a href="blog.html">My Blog</a></li>
-                                            <li><a href="mimi.html">Contact</a></li>
-                                            <li><a href="coming-soon.html">Coming Soon</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a href="#">Catagory</a>
-                                        <ul class="dropdown">
-                                            <li><a href="">Data E1</a></li>
-                                            <li><a href="">Data E2</a></li>
-                                            <li><a href="https://docs.google.com/document/d/1RubjVQ0R6lfNrD0RQlNvsJGXqQP4RXqn1pnKNS-cdmc/edit?usp=sharing">Data E5</a>
-                                                <!-- <ul class="dropdown">
-                                                    <li><a href="#">Catagory 2</a></li>
-                                                    <li><a href="#">Catagory 2</a></li>
-                                                    <li><a href="#">Catagory 2</a>
-                                                        <ul class="dropdown">
-                                                            <li><a href="#">Catagory 3</a></li>
-                                                            <li><a href="#">Catagory 3</a></li>
-                                                            <li><a href="#">Catagory 3</a></li>
-                                                            <li><a href="#">Catagory 3</a></li>
-                                                            <li><a href="#">Catagory 3</a></li>
-                                                        </ul>
-                                                    </li>
-                                                    <li><a href="#">Catagory 2</a></li>
-                                                    <li><a href="#">Catagory 2</a></li>
-                                                </ul>
-                                            </li> -->
-                                            <li><a href="https://arxiv.org/pdf/2103.14030.pdf">S.Transformer</a></li>
-                                            <li><a href="https://arxiv.org/pdf/2201.03545.pdf">ConvNet</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a href="about-us.html">About Us</a></li>
-                                    
-                                    <li><a href="#">Contact</a></li>
-                                </ul>
-
-                                <!-- Search Form  -->
-                                <div id="search-wrapper">
-                                    <form action="#">
-                                        <input type="text" id="search" placeholder="Search something...">
-                                        <div id="close-icon"></div>
-                                        <input class="d-none" type="submit" value="">
-                                    </form>
-                                </div>
-                            </div>
-                            <!-- Nav End -->
-                        </div>
-                    </nav>
-                </div>
-            </div>
-        </div>
-    </header>
-
-
-    <!-- ##### Header Area End ##### -->
-
-    <!-- ##### Hero Area Start ##### -->
-    
-    <!-- ##### Hero Area End ##### -->
-
-    <!-- ##### Blog Wrapper Start ##### -->
-    <!-- <div id="minh" class="col-md-12" style="padding-bottom: 50px;">
-        <div id="minh" class="col-md-3"></div>
-        <div id="minh" class="col-md-6">
-            <h2 style="text-align: center;">Countdown !</h2>
-            <br>
-            <br>
-            <div class="card bg-danger text-white">
-                <h3 class="card-title text-center">
-                    <div class="d-flex flex-wrap justify-content-center mt-4">
-                        <span id="time"></span>
-                    </div>
-                </h3>
-            </div>
-        </div>
-        <div id="minh" class="col-md-3"></div>
-    </div> -->
-    
-    <div class="blog-wrapper section-padding-100 clearfix">
-        <div class="container">
-            <div class="row align-items-end">
-                
-                <!-- Single Blog Area -->
-                <div class="col-12 col-lg-4">
-                    <div class="single-blog-area clearfix mb-100">
-                        <!-- Blog Content -->
-                        <div class="single-blog-content">
-                            <div class="line"></div>
-                            <a href="#" class="post-tag">M I N H</a>
-                            <h4><a href="#" class="post-headline">Welcome to Mimi's Corner</a></h4>
-                            <p>I was a student at Ton Duc Thang University, HCM City. Now I'm a software engineer at ISC (Information System Center)</p>
-                            <a href="#" class="btn subscribe-btn">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Single Blog Area -->
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="single-catagory-area clearfix mb-100">
-                        <img src="img/blog-img/1.jpg" alt="">
-                        <!-- Catagory Title -->
-                        <div class="catagory-title">
-                            <a href="#">Lifestyle posts</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Single Blog Area -->
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="single-catagory-area clearfix mb-100">
-                        <img src="img/blog-img/2.jpg" alt="">
-                        <!-- Catagory Title -->
-                        <div class="catagory-title">
-                            <a href="blog.html">latest posts</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-
-         <div class="container"> 
-            <h3 class="w3l-heading">Education</h3>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Tran Phu <br> High School <br> (2013-2016)</h4>
-                        <p>i was studied in Phu Yen province. One of the most peaceful and beautiful place in the country.</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>High School</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>University</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Ton Duc Thang University </br> (2016 - 2020)</h4>
-                        <p>I'm student of Information Technology faculty. My major is Computer Science.</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-             <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>University of Science </br> (2023 - Present.)</h4>
-                        <p>I'm graduate student of Information Technology faculty. My major is Computer Science.</p>
-                    </div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>Master</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-        </div>
+<!-- ===== 8. HỎI ĐÁP NHANH ===== -->
+<section class="fq" id="hoi-dap">
+  <div class="w">
+    <h2>Vài điều mọi người hay hỏi mình</h2>
+    <div class="bx">
+      <details open>
+        <summary>Hiện tại Minh đang làm công việc gì?<i aria-hidden="true">+</i></summary>
+        <p>Từ tháng 08/2026, mình là AI Engineer tại VinSmart Future (tập trung vào Reasoning Embedding, Reranking và LLM Tool Calling cho trợ lý giọng nói trên xe hơi). Trước đó mình có hơn 5 năm làm Fullstack Software Engineer tại Con Cưng, FPT Telecom (ISC) và NewAI, đồng thời đã bảo vệ xong Luận văn Thạc sĩ Khoa học Máy tính năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM).</p>
+      </details>
+      <details>
+        <summary>Luận văn Thạc sĩ của Minh nghiên cứu về chủ đề nào?<i aria-hidden="true">+</i></summary>
+        <p>Đề tài là <em>Multimodal Hate Speech Detection</em> — xây dựng pipeline phân loại có thể giải thích (Ảnh → VLM mô tả → LLM suy luận Chain-of-Thought → Bộ phân loại), chưng cất dữ liệu CoT từ Claude Opus sang Qwen 2.5 qua SFT và tinh chỉnh hậu huấn luyện bằng GRPO.</p>
+      </details>
+      <details>
+        <summary>Ngoài AI và lập trình, Minh thích làm gì?<i aria-hidden="true">+</i></summary>
+        <p>Mình thích tìm quán cà phê yên tĩnh, nghe nhạc, chụp ảnh, chơi game giải trí, đọc blog và thỉnh thoảng về lại quê biển Tuy An, Phú Yên để nạp lại năng lượng.</p>
+      </details>
+      <details>
+        <summary>Muốn xem CV hoặc trao đổi công việc thì liên hệ thế nào?<i aria-hidden="true">+</i></summary>
+        <p>Bạn có thể bấm nút “Tải CV” để tải thẳng bản CV mới nhất (.docx), quét mã QR, hoặc gửi email trực tiếp cho mình qua địa chỉ <strong>ndnminh2606@gmail.com</strong>.</p>
+      </details>
     </div>
+  </div>
+</section>
 
-
-    <div class="container"> 
-            <h3 class="w3l-heading">Projects</h3>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Book Shop. (PHP)</h4>
-                        <p>This is my project for Web Programming and Applications. User can view and order book from website store, after booking success system will send user email to confirm. My language use is PHP, database is MySQL.</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>Semester 1st 2018</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>Semester 1st 2018</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Learning English App Mobile. (Java)</h4>
-                        <p>This is my project for Mobile Apps Development. User can study 4 tasks to improve their skills. This is native app for android phone. My language use is Java, database is SQLLite</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Caro App. (C#)</h4>
-                        <p>This is my project for Introduction to Artificial Intelligence. User can play caro with AI computer. My language use is C#.</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>Semester 2st 2018</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>Semester 1st 2019</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Restaurant Website. (C#)</h4>
-                        <p>This is my project for Advanced Software Engineering. User can booking table, view and order their menu. This web app made by ASP.Net Core. My language use is C#, database is SQL Server on Docker</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Image Classification. (Python)</h4>
-                        <p>This is my project for Introduction to Machine Learning. User can use my model to classified member of Girl Group K-pop BlackPink. My framework use is TensorFlow.</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>Semester 1st 2019</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>Semester 1st 2019</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Image Captioning. (Python)</h4>
-                        <p>This is my project for Introduction to Digital Image Processing. User can import picture after that system will print 1 caption describe input picture. My framework use is PyTorch.</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Chat Bot. (Python)</h4>
-                        <p>This is my project for Introduction to Language Processing. User can chat with AI. My language use is Python.</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>Semester 1st 2019</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>2020</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Front-end Developer. (Nuxt.js)</h4>
-                        <p>This is my project in NewAI company. User can make and share your CV. This web app made by Nuxt.js. My language use is JavaScript</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-        </div>
+<!-- ===== 9. CTA LIÊN HỆ ===== -->
+<section class="ca" id="lien-he">
+  <div class="w">
+    <div class="k">
+      <canvas id="ck" aria-hidden="true"></canvas>
+      <h2>Muốn trò chuyện về phần mềm, AI hay một ly cà phê?</h2>
+      <p>Mình luôn vui khi được kết nối với những người cùng quan tâm đến kỹ thuật, nghiên cứu và những góc nhìn mới.</p>
+      <button class="ca-btn" type="button" data-open-modal="cv">Xem CV &amp; Kết nối với Minh
+        <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14M10.5 1.5L15 6l-4.5 4.5"/></svg>
+      </button>
     </div>
-    <br>
-    <br>
-    <br>
-    <br>
+  </div>
+</section>
+</main>
 
-
-    <div class="container"> 
-                <h3 class="w3l-heading">Experience</h3>
-        
-            <div class="work-info"> 
-                <div class="col-md-6  col-sm-6 col-xs-6"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-right"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6 work2">
-                        <span></span>
-                        <h5>NewAI</h5>
-                    </div>  
-                    <div class="col-md-6  col-sm-6 col-xs-6  work-right1">
-                        <h4>Jun 2019 - Dec 2020</h4>
-                        <p>I'm junior developer.</p>
-                    </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-            <div class="work-sec-2">
-            <span class="edu-circle"></span>
-            </div>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>Jan 2021 - Present.</h4>
-                        <p>I'm a .NET developer ! 15/1/2021 is my first day i go to work</p>
-                    </div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>FTEL</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ===== FOOTER ===== -->
+<footer class="ft">
+  <div class="w">
+    <a class="brand" href="index.html" aria-label="Little Corner Of Minh">
+      <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" fill="url(#mg)"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" fill="url(#mg)"/>
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" transform="rotate(60 18 18)" fill="url(#mg)" opacity=".92"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" transform="rotate(60 18 18)" fill="url(#mg)" opacity=".92"/>
+        <rect x="15.2" y="3" width="5.6" height="12.5" rx="2.8" transform="rotate(120 18 18)" fill="url(#mg)" opacity=".84"/>
+        <rect x="15.2" y="20.5" width="5.6" height="12.5" rx="2.8" transform="rotate(120 18 18)" fill="url(#mg)" opacity=".84"/>
+        <circle cx="18" cy="18" r="3.1" fill="#fff"/>
+      </svg>
+      <span class="brand-word">ndnminh<span>·corner</span></span>
+    </a>
+    <p>Little Corner Of Minh — góc nhỏ lưu lại hành trình phần mềm, nghiên cứu Khoa học Máy tính, các công cụ tự làm và vài trang viết chậm của Nguyễn Đinh Nhật Minh.</p>
+    <div class="fg">
+      <nav aria-label="Khám phá">
+        <b>Khám phá</b>
+        <a href="#hanh-trinh">Bản đồ hành trình</a>
+        <a href="#du-an">Kinh nghiệm &amp; Dự án</a>
+        <a href="#nang-luc">Dấu ấn &amp; Năng lực</a>
+        <a href="#hoi-dap">Hỏi đáp nhanh</a>
+      </nav>
+      <nav aria-label="Góc nhỏ trên trang">
+        <b>Góc nhỏ</b>
+        <a href="blog.html">My Blog</a>
+        <a href="blog-thai-do-song-claude-fable-5-1.html">Thái độ sống · Claude</a>
+        <a href="blog-thai-do-song-gpt-6-astra.html">Thái độ sống · GPT-6</a>
+        <a href="mimi.html">Mimi Assistant</a>
+        <a href="findjob/index.html">HCMC Marketing Jobs</a>
+      </nav>
+      <nav aria-label="Kệ đọc AI">
+        <b>Kệ đọc AI</b>
+        <a href="https://arxiv.org/pdf/2103.14030.pdf" target="_blank" rel="noopener">Swin Transformer ↗</a>
+        <a href="https://arxiv.org/pdf/2201.03545.pdf" target="_blank" rel="noopener">ConvNeXt ↗</a>
+        <a href="https://docs.google.com/document/d/1RubjVQ0R6lfNrD0RQlNvsJGXqQP4RXqn1pnKNS-cdmc/edit?usp=sharing" target="_blank" rel="noopener">Ghi chú Data E5 ↗</a>
+        <a href="about-us.html">Trang About cũ</a>
+      </nav>
+      <nav aria-label="Kết nối">
+        <b>Kết nối</b>
+        <a href="mailto:ndnminh2606@gmail.com">ndnminh2606@gmail.com</a>
+        <a href="https://www.facebook.com/yuiWs2TaeYeON" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://www.instagram.com/mimiiiii0626/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.youtube.com/channel/UCNaDxmfpSHgLgV5hyvCT_OA" target="_blank" rel="noopener">YouTube ↗</a>
+        <button class="ft-link" type="button" data-open-modal="cv">Tải CV mới nhất</button>
+        <button class="ft-link" type="button" data-open-modal="coffee">Mời Minh ly cà phê</button>
+      </nav>
     </div>
-    <br>
-    <br>
-    <br>
-    <br>
-
-
-    <div class="container"> 
-                <h3 class="w3l-heading">Skills</h3>
-            <div class="work-info"> 
-                <div class="col-md-6 col-sm-6 col-xs-6 work-right work-right2"> 
-                </div>
-                <div class="col-md-6  col-sm-6 col-xs-6  work-left work-left2"> 
-                    <div class="col-md-6  col-sm-6 col-xs-6  work1">
-                        <h4>2020</h4>
-                        <p>TOEIC: 690</p></div>
-                    <div class="col-md-6  col-sm-6 col-xs-6  work2">
-                        <h5>English</h5>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
+    <div class="cr">
+      <span>© <span id="yr">2026</span> Nguyễn Đinh Nhật Minh (Mimi) · ndnminh.com</span>
+      <span>Tuy An, Phú Yên · TP. Hồ Chí Minh</span>
     </div>
+  </div>
+</footer>
 
-    <br>
-    <br>
-    <br>
-    <br>
-
-        <div class="container">
-            <div class="row">
-                <div class="col-12 col-lg-9">
-
-                    <!-- Single Blog Area  -->
-                    
-
-                    <!-- Single Blog Area  -->
-                    <div class="single-blog-area blog-style-2 mb-50 wow fadeInUp" data-wow-delay="0.4s" data-wow-duration="1000ms">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="single-blog-thumbnail">
-                                    <img src="img/bg-img/b1.jpg" alt="">
-                                    <div class="post-date">
-                                        <a href="#">26 <span>june</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <!-- Blog Content -->
-                                <div class="single-blog-content mt-50">
-                                    <div class="line"></div>
-                                    <a href="#" class="post-tag">Lifestyle</a>
-                                    <h4><a href="#" class="post-headline">10 Tips to organize the perfect party</a></h4>
-                                    <p>Curabitur venenatis efficitur lorem sed tempor. Integer aliquet tempor cursus. Nullam vestibulum convallis risus vel condimentum. Nullam auctor lorem in libero luctus, vel volutpat quam tincidunt.</p>
-                                    <div class="post-meta">
-                                        <p>By <a href="#">Minh Nguyen</a></p>
-                                        <p>69 comments</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Single Blog Area  -->
-                    <div class="single-blog-area blog-style-2 mb-50 wow fadeInUp" data-wow-delay="0.5s" data-wow-duration="1000ms">
-                        <div class="row align-items-center">
-                            <div class="col-12 col-md-6">
-                                <div class="single-blog-thumbnail">
-                                    <img src="img/blog-img/5.jpg" alt="">
-                                    <div class="post-date">
-                                        <a href="#">12 <span>march</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <!-- Blog Content -->
-                                <div class="single-blog-content">
-                                    <div class="line"></div>
-                                    <a href="#" class="post-tag">Lifestyle</a>
-                                    <h4><a href="#" class="post-headline">Party people in the house</a></h4>
-                                    <p>Curabitur venenatis efficitur lorem sed tempor. Integer aliquet tempor cursus. Nullam vestibulum convallis risus vel condimentum. Nullam auctor lorem in libero luctus, vel volutpat quam tincidunt.</p>
-                                    <div class="post-meta">
-                                        <p>By <a href="#">Minh Nguyen</a></p>
-                                        <p>3 comments</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Single Blog Area  -->
-                    <div class="single-blog-area blog-style-2 mb-50 wow fadeInUp" data-wow-delay="0.6s" data-wow-duration="1000ms">
-                        <div class="row align-items-center">
-                            <div class="col-12 col-md-6">
-                                <div class="single-blog-thumbnail">
-                                    <img src="img/blog-img/6.jpg" alt="">
-                                    <div class="post-date">
-                                        <a href="#">12 <span>march</span></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <!-- Blog Content -->
-                                <div class="single-blog-content">
-                                    <div class="line"></div>
-                                    <a href="#" class="post-tag">Lifestyle</a>
-                                    <h4><a href="#" class="post-headline">We love colors in 2020</a></h4>
-                                    <p>Curabitur venenatis efficitur lorem sed tempor. Integer aliquet tempor cursus. Nullam vestibulum convallis risus vel condimentum. Nullam auctor lorem in libero luctus, vel volutpat quam tincidunt.</p>
-                                    <div class="post-meta">
-                                        <p>By <a href="#">Minh Nguyen</a></p>
-                                        <p>3 comments</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Load More -->
-                    
-                </div>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                
-                <div id="edu" class="agile-edu">
-                    
-
-                <!-- ##### Sidebar Area ##### -->
-                <div class="col-12 col-md-4 col-lg-3">
-                    <div class="post-sidebar-area">
-
-                        <!-- Widget Area -->
-                        
-
-                        <!-- Widget Area -->
-                        <div class="sidebar-widget-area">
-                            <h5 class="title">Tags</h5>
-                            <div class="widget-content">
-                                <ul class="tags">
-                                    <li><a href="#">game</a></li>
-                                    <li><a href="#">food</a></li>
-                                    <li><a href="#">travel</a></li>
-                                    <li><a href="#">music</a></li>
-                                    <li><a href="#">photography</a></li>
-                                    <li><a href="#">learning</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ===== MODAL CV & CÀ PHÊ ===== -->
+<div class="md-back" id="cvModal" hidden role="dialog" aria-modal="true" aria-labelledby="mdTitle">
+  <div class="md-card">
+    <button class="md-x" type="button" id="mdClose" aria-label="Đóng cửa sổ">&times;</button>
+    <div class="md-tabs" role="tablist">
+      <button type="button" class="on" role="tab" aria-selected="true" data-tab="cv">Tải CV</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="coffee">Mời cà phê</button>
     </div>
-    
-    <!-- ##### Blog Wrapper End ##### -->
-
-    <!-- ##### Instagram Feed Area Start ##### -->
-    <div class="instagram-feed-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="insta-title">
-                        <h5>Follow us @ Instagram</h5>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Instagram Slides -->
-        <div class="instagram-slides owl-carousel">
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/1.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/2.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/3.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/4.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/5.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/6.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-            <!-- Single Insta Feed -->
-            <div class="single-insta-feed">
-                <img src="img/instagram-img/7.png" alt="">
-                <!-- Hover Effects -->
-                <div class="hover-effects">
-                    <a href="#" class="d-flex align-items-center justify-content-center"><i class="fa fa-instagram"></i></a>
-                </div>
-            </div>
-        </div>
+    <div data-pane="cv">
+      <h3 id="mdTitle">CV mới nhất của Nhật Minh</h3>
+      <p class="md-sub">Tải trực tiếp bản CV cập nhật (.docx), mở Google Drive hoặc gửi email về <strong>ndnminh2606@gmail.com</strong>.</p>
+      <div class="md-qr"><img src="grab.png" alt="Mã QR tải CV của Nguyễn Đinh Nhật Minh"></div>
+      <div class="md-actions">
+        <a class="md-cta" href="Nguyen_Dinh_Nhat_Minh_CV.docx" download>Tải CV (.docx) ↓</a>
+        <a class="md-cta alt" href="https://drive.google.com/file/d/1ws-7PG08sHq5DYw9xQxejWKL9KFPfd3c/view?usp=sharing" target="_blank" rel="noopener">Google Drive ↗</a>
+      </div>
     </div>
-    <!-- ##### Instagram Feed Area End ##### -->
+    <div data-pane="coffee" hidden>
+      <h3>Mời Minh một ly cà phê</h3>
+      <p class="md-sub">Cảm ơn bạn đã ghé thăm góc nhỏ của Nguyễn Đinh Nhật Minh!</p>
+      <div class="md-qr"><img src="minh.jpg" alt="Mã QR MoMo của Nguyễn Đinh Nhật Minh"></div>
+    </div>
+    <div class="md-soc">
+      <a href="mailto:ndnminh2606@gmail.com">Email</a>
+      <a href="https://www.facebook.com/yuiWs2TaeYeON" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/mimiiiii0626/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/channel/UCNaDxmfpSHgLgV5hyvCT_OA" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+</div>
 
-    <!-- ##### Footer Area Start ##### -->
-    <footer class="footer-area text-center">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                   
-                    <!-- Footer Nav Area -->
-                    <div class="classy-nav-container breakpoint-off">
-                        <!-- Classy Menu -->
-                        <nav class="classy-navbar justify-content-center">
+<script>
+/* Little Corner Of Minh: toàn bộ hình động vẽ bằng sáu dấu thanh tiếng Việt (ngang, sắc, huyền, hỏi, ngã, nặng) */
+(() => {
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const PI = Math.PI, clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, mix = (a, b, t) => a + (b - a) * t;
+const smooth = (a, b, v) => { v = clamp((v - a) / (b - a)); return v * v * (3 - 2 * v); };
+const rnd = (i, j = 0) => { const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return s - Math.floor(s); };
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const narrow = () => innerWidth < 1024;
+$('#yr').textContent = new Date().getFullYear();
 
-                            <!-- Navbar Toggler -->
-                            <div class="classy-navbar-toggler">
-                                <span class="navbarToggler"><span></span><span></span><span></span></span>
-                            </div>
+/* ---- bảng màu cam → hồng → đỏ hồng và xanh biển → ngọc ---- */
+const STOPS = [[255,142,97],[255,92,119],[239,54,88]];
+const COL = Array.from({ length: 24 }, (_, i) => {
+  const t = i / 23 * 2, k = Math.min(1, t | 0), f = t - k;
+  return `rgb(${[0,1,2].map(c => Math.round(mix(STOPS[k][c], STOPS[k + 1][c], f)))})`;
+});
+const GREEN = [[30,150,255],[0,184,190],[0,178,104]];
+const COLG = Array.from({ length: 24 }, (_, i) => {
+  const t = i / 23 * 2, k = Math.min(1, t | 0), f = t - k;
+  return `rgb(${[0,1,2].map(c => Math.round(mix(GREEN[k][c], GREEN[k + 1][c], f)))})`;
+});
 
-                            <!-- Menu -->
-                            <div class="classy-menu">
+/* ---- con trỏ tương tác sóng dấu thanh ---- */
+let mx = -9999, my = -9999, down = false, HV = null;
+const track = e => { mx = e.clientX; my = e.clientY; down = true; };
+addEventListener('pointermove', track, { passive: true });
+addEventListener('pointerdown', track, { passive: true });
+addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') down = false; }, { passive: true });
+addEventListener('pointercancel', () => down = false, { passive: true });
+addEventListener('blur', () => down = false);
+document.documentElement.addEventListener('pointerleave', () => down = false);
 
-                                <!-- close btn -->
-                                <div class="classycloseIcon">
-                                    <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
-                                </div>
+/* ---- bút vẽ dấu thanh, gom nét theo màu + độ đậm ---- */
+class Pen {
+  constructor() { this.b = new Map(); this.d = new Map(); }
+  put(k, x, y, s, r, c, a, w) {
+    if (a < .02) return;
+    if (HV) {
+      const dx = x - HV.x, dy = y - HV.y, d = Math.hypot(dx, dy);
+      if (d < HV.R) {
+        const h = Math.min(1, (1 - d / HV.R) * 2.2) * HV.on, q = h * (1 - d / HV.R) * HV.push / (d || 1);
+        if (h > .3) { k = ((Math.floor(d / 19 - HV.t * 4.5) % 6) + 6) % 6; r *= 1 - h; }
+        const X = x + dx * q, Y = y + dy * q, B = HV.box;
+        x = B ? clamp(X, Math.min(x, 8), Math.max(x, B[0] - 8)) : X;
+        y = B ? clamp(Y, Math.min(y, 8), Math.max(y, B[1] - 8)) : Y;
+        s *= 1 + .12 * h; a = Math.min(1, a * (1 + .8 * h));
+      }
+    }
+    if (k !== 5) s = Math.max(1, s - (w || 2) * .55);
+    const A = Math.round(clamp(a) * 14), C = Math.round(clamp(c) * 23), fill = k === 5, M = fill ? this.d : this.b;
+    const key = C * 4096 + A * 128 + Math.round((w || 2) * 8);
+    let p = M.get(key); if (!p) M.set(key, p = new Path2D());
+    const co = Math.cos(r), si = Math.sin(r), X = (u, v) => x + (u * co - v * si) * s, Y = (u, v) => y + (u * si + v * co) * s;
+    if (k === 0) { p.moveTo(X(-.5, 0), Y(-.5, 0)); p.lineTo(X(.5, 0), Y(.5, 0)); }
+    else if (k === 1) { p.moveTo(X(-.3, .42), Y(-.3, .42)); p.lineTo(X(.3, -.42), Y(.3, -.42)); }
+    else if (k === 2) { p.moveTo(X(-.3, -.42), Y(-.3, -.42)); p.lineTo(X(.3, .42), Y(.3, .42)); }
+    else if (k === 6) { p.moveTo(X(0, -.5), Y(0, -.5)); p.lineTo(X(0, .5), Y(0, .5)); }
+    else if (k === 4) { p.moveTo(X(-.5, .16), Y(-.5, .16)); p.quadraticCurveTo(X(-.25, -.46), Y(-.25, -.46), X(0, 0), Y(0, 0)); p.quadraticCurveTo(X(.25, .46), Y(.25, .46), X(.5, -.16), Y(.5, -.16)); }
+    else if (k === 3) { p.moveTo(X(-.3, -.16), Y(-.3, -.16)); p.bezierCurveTo(X(-.24, -.5), Y(-.24, -.5), X(.36, -.48), Y(.36, -.48), X(.28, -.1), Y(.28, -.1)); p.bezierCurveTo(X(.22, .1), Y(.22, .1), X(.04, .08), Y(.04, .08), X(.04, .36), Y(.04, .36)); }
+    else { const R = r - .6; p.moveTo(x + Math.cos(R) * s * .26, y + Math.sin(R) * s * .26); p.ellipse(x, y, s * .26, s * .4, R, 0, PI * 2); }
+  }
+  flush(c, pal = COL) {
+    c.lineCap = 'round'; c.lineJoin = 'round';
+    for (const [k, p] of this.b) { c.strokeStyle = pal[k >> 12]; c.globalAlpha = (k >> 7 & 31) / 14; c.lineWidth = (k & 127) / 8; c.stroke(p); }
+    for (const [k, p] of this.d) { c.fillStyle = pal[k >> 12]; c.globalAlpha = (k >> 7 & 31) / 14; c.fill(p); }
+    c.globalAlpha = 1; this.b.clear(); this.d.clear();
+  }
+}
+const pen = new Pen();
 
-                                <!-- Nav Start -->
-                                <div class="classynav">
-                                    <ul>
-                                        <li><a href="#">Home</a></li>
-                                        <li><a href="#">About Us</a></li>
-                                        <li><a href="#">Lifestyle</a></li>
-                                        <li><a href="#">travel</a></li>
-                                        <li><a href="#">Music</a></li>
-                                        <li><a href="#">Contact</a></li>
-                                    </ul>
-                                </div>
-                                <!-- Nav End -->
-                            </div>
-                        </nav>
-                    </div>
-                    
-                    <!-- Footer Social Area -->
-                    <div class="footer-social-area mt-30">
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Pinterest"><i class="fa fa-pinterest" aria-hidden="true"></i></a>
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Dribbble"><i class="fa fa-dribbble" aria-hidden="true"></i></a>
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Behance"><i class="fa fa-behance" aria-hidden="true"></i></a>
-                        <a href="#" data-toggle="tooltip" data-placement="top" title="Linkedin"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
+/* ---- vòng lặp canvas theo viewport ---- */
+const items = [];
+function scene(cv, draw, opt = {}) {
+  if (!cv) return;
+  const o = { cv, draw, c: cv.getContext('2d'), w: 0, h: 0, on: false, t0: null, hv: { R: 70, push: 11 }, p: { x: 0, y: 0, on: 0 }, ...opt };
+  items.push(o);
+  const size = () => {
+    const d = Math.min(2, devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) return;
+    o.w = w; o.h = h; cv.width = w * d; cv.height = h * d; o.c.setTransform(d, 0, 0, d, 0, 0);
+    o.resize && o.resize(o); if (still) kick();
+  };
+  o.ro = new ResizeObserver(size); o.ro.observe(cv); size();
+  o.io = new IntersectionObserver(e => {
+    o.on = e[e.length - 1].isIntersecting;
+    if (o.on && o.t0 == null) o.t0 = performance.now();
+    kick();
+  }, { rootMargin: '60px' });
+  o.io.observe(cv);
+  return o;
+}
+let lastF = 0;
+function hover(o, now, dt) {
+  if (!o.hv || still) return null;
+  const r = o.cv.getBoundingClientRect(), P = o.p, tx = mx - r.left, ty = my - r.top;
+  const want = down && tx > -30 && ty > -30 && tx < r.width + 30 && ty < r.height + 30 ? 1 : 0;
+  if (P.on < .05) { P.x = tx; P.y = ty; }
+  const e = 1 - Math.exp(-dt / .07); P.x += (tx - P.x) * e; P.y += (ty - P.y) * e;
+  P.on += (want - P.on) * (1 - Math.exp(-dt / (want ? .11 : .28)));
+  if (!want && P.on < .01) P.on = 0; if (!P.on) return null;
+  const [x, y, k] = o.map ? o.map(P.x, P.y, o.w, o.h) : [P.x, P.y, 1];
+  return { x, y, R: o.hv.R / k, push: o.hv.push / k, on: P.on, t: now / 1000, box: o.map ? null : [o.w, o.h] };
+}
+let raf = 0; const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
+function frame(now) {
+  raf = 0; let any = false; tick(now);
+  const dt = clamp((now - lastF) / 1000, 0, .05); lastF = now;
+  for (const o of items) if (o.on && o.w) {
+    any = true; o.c.clearRect(0, 0, o.w, o.h);
+    HV = hover(o, now, dt);
+    o.draw(o.c, o.w, o.h, still ? 2.2 : now / 1000, o, still ? 9 : (now - o.t0) / 1000);
+    HV = null;
+  }
+  if (any && !still) kick();
+}
+if (still) addEventListener('scroll', kick, { passive: true });
 
-   <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+/* ================= 1. HERO: 6 CHỮ GHÉP TỪ DẤU THANH ================= */
+const WORDS = [
+  { id: 'mimi', p: 0, w: 'mimi', d: 'Biệt danh thân quen và góc nhỏ trên mạng của Nhật Minh — nơi lưu dự án AI, phần mềm và những điều dễ thương.', k: 0, o: 1 },
+  { id: 'toiuu', p: 0, w: 'tối ưu', d: 'Từ vLLM, TensorRT, TEI dưới 50 ms P90 trên L40S/H100 đến dịch vụ địa chỉ cắt giảm một nửa chi phí Google Maps API.', k: 2 },
+  { id: 'suyluan', p: 1, w: 'suy luận', d: 'Từ Reasoning Embedding đến Luận văn Thạc sĩ Multimodal Hate Speech Detection dùng CoT Distillation & GRPO.', k: 3, o: 1 },
+  { id: 'thauhieu', p: 1, w: 'thấu hiểu', d: 'Xây trợ lý giọng nói trên xe hiểu tiếng Việt đa ý định kèm safety gate, và lắng nghe cách nhiều AI nhìn cuộc sống.', k: 4 },
+  { id: 'phuyen', p: 2, w: 'phú yên', d: 'Biển xanh Tuy An, nắng gió miền Trung và những mùa hè chẳng bao giờ vội.', k: 1, g: 1 },
+  { id: 'ghichep', p: 2, w: 'ghi chép', d: 'Một bài blog tâm đắc, vài công cụ web tự làm, một bản nhạc và những cột mốc muốn giữ lâu.', k: 0 }
+];
+const DUR = 5200;
+let cur = 0, prev = -1, tSwap = performance.now(), elapsed = 0, last = performance.now(), paused = still;
+const pls = $$('.pl button'), segs = $$('.hp .s'), pz = $('.pz'), cap = $('#hcap');
+function go(i) {
+  prev = cur; cur = i; elapsed = 0; tSwap = performance.now();
+  const W = WORDS[i];
+  cap.innerHTML = `<span class="d"><strong>${W.w}</strong>: ${W.d}</span>`;
+  pls.forEach((b, n) => { b.classList.toggle('on', n === W.p); b.setAttribute('aria-pressed', String(n === W.p)); });
+  labels(i); kick();
+}
+segs.forEach((b, i) => b.addEventListener('click', () => go(i)));
+pls.forEach((b, n) => b.addEventListener('click', () => go(WORDS.findIndex(W => W.p === n))));
+pz.addEventListener('click', () => { paused = !paused; icon(); });
+const icon = () => {
+  pz.setAttribute('aria-label', paused ? 'Phát' : 'Tạm dừng');
+  pz.firstElementChild.innerHTML = paused ? '<path d="M2 .5l7.5 4.5L2 9.5z"/>' : '<path d="M1 .5h2.8v9H1zM6.2.5H9v9H6.2z"/>';
+};
+if (paused) icon();
+function tick(now) {
+  const dt = Math.min(100, now - last); last = now;
+  if (!paused && heroOn()) { elapsed += dt; if (elapsed > DUR) go((cur + 1) % WORDS.length); }
+  segs.forEach((b, i) => b.style.setProperty('--p', i === cur ? clamp(elapsed / DUR) : 0));
+}
 
-    </footer>
-    <!-- ##### Footer Area End ##### -->
+/* rasterize chữ thư pháp vào lưới dấu thanh (tự động thích ứng font online & offline) */
+const cwEl = $('#cw'); let heroO; const heroOn = () => heroO && heroO.on;
+function layWords(o) {
+  if (!o || !o.w || !o.h) return;
+  const mob = narrow();
+  const boxW = mob ? Math.min(o.w - 24, 520) : Math.min(o.w - 500, 860);
+  const boxH = mob ? 176 : clamp(o.h - 375, 290, 420);
+  const bx = mob ? (o.w - boxW) / 2 : 56;
+  const by = mob ? 98 : 112;
+  const pitch = mob ? 5.6 : 8.2;
 
-    <!-- jQuery (Necessary for All JavaScript Plugins) -->
-    <script src="js/jquery/jquery-2.2.4.min.js"></script>
-    <!-- Popper js -->
-    <script src="js/popper.min.js"></script>
-    <!-- Bootstrap js -->
-    <script src="js/bootstrap.min.js"></script>
-    <!-- Plugins js -->
-    <script src="js/plugins.js"></script>
-    <!-- Active js -->
-    <script src="js/active.js"></script>
+  for (const W of WORDS) {
+    const tmp = document.createElement('canvas');
+    const tw = Math.max(120, Math.round(boxW)), th = Math.max(100, Math.round(boxH));
+    tmp.width = tw; tmp.height = th;
+    const g = tmp.getContext('2d', { willReadFrequently: true });
+    let fs = Math.round(th * (W.w.length > 6 ? .60 : .74));
+    const fontStack = '"Dancing Script", "Snell Roundhand", "Georgia", serif';
+    g.font = `italic 700 ${fs}px ${fontStack}`;
+    let met = g.measureText(W.w);
+    const maxW = tw * (mob ? .80 : .86);
+    if (met.width > maxW) {
+      fs = Math.floor(fs * (maxW / met.width));
+      g.font = `italic 700 ${fs}px ${fontStack}`;
+      met = g.measureText(W.w);
+    }
+    const tx = mob ? (tw - met.width) / 2 - fs * .03 : Math.max(18, (tw - met.width) * .26);
+    const ty = th * .62;
+    const boost = Math.max(2, fs * .032);
+    g.textBaseline = 'alphabetic';
+    g.fillStyle = '#000';
+    g.lineWidth = boost; g.lineJoin = 'round'; g.strokeStyle = '#000';
+    g.strokeText(W.w, tx, ty);
+    g.fillText(W.w, tx, ty);
+    const fillData = g.getImageData(0, 0, tw, th).data;
 
-    <script>
-    var url = "https://api.openweathermap.org/data/2.5/weather?id=1563281&appid=fdfdbdf385c8033f3735401485208894";
-    var aPromise = fetch(url);
-    // Work with Promise object:
-    aPromise.then(function(response) {
-        //console.log("OK! Server returns a response object:");
-        //console.log(response);
-        if(!response.ok)  {
-            throw new Error("HTTP error, status = " + response.status);
+    /* vẽ lớp hào quang nhẹ xung quanh nét chữ */
+    const hCv = document.createElement('canvas');
+    hCv.width = tw; hCv.height = th;
+    const hg = hCv.getContext('2d', { willReadFrequently: true });
+    hg.font = g.font; hg.textBaseline = 'alphabetic';
+    hg.lineWidth = mob ? 22 : 42; hg.lineJoin = 'round'; hg.strokeStyle = '#000';
+    hg.strokeText(W.w, tx, ty);
+    const haloData = hg.getImageData(0, 0, tw, th).data;
+
+    /* lớp nền màu pastel khớp từng nét chữ */
+    const bg = document.createElement('canvas');
+    bg.width = tw; bg.height = th;
+    const bc = bg.getContext('2d');
+    const gr = bc.createLinearGradient(tx, 0, tx + met.width, 0);
+    gr.addColorStop(0, W.g ? '#d9eeff' : '#ffe7dd');
+    gr.addColorStop(1, W.g ? '#d3f5e4' : '#fddce2');
+    bc.font = g.font; bc.textBaseline = 'alphabetic'; bc.fillStyle = gr;
+    bc.lineWidth = boost; bc.lineJoin = 'round'; bc.strokeStyle = gr;
+    bc.strokeText(W.w, tx, ty);
+    bc.fillText(W.w, tx, ty);
+
+    W.bg = bg; W.x = bx; W.y = by; W.tw = tw; W.th = th; W.wpx = Math.max(100, met.width); W.tx = tx; W.pitch = pitch;
+    W.cells = []; W.halo = [];
+    for (let j = 0, Y = 4; Y < th - 4; Y += pitch, j++) {
+      const py = Math.round(Y);
+      for (let i = 0, X = 4; X < tw - 4; X += pitch, i++) {
+        const px = Math.round(X), idx = (py * tw + px) * 4 + 3;
+        if (fillData[idx] > 110) W.cells.push(bx + X, by + Y, i, j);
+        else if (!mob && (i + j) % 2 === 0 && haloData[idx] > 80) W.halo.push(bx + X, by + Y, j);
+      }
+    }
+  }
+}
+function drawWord(c, W, t, a, outgoing) {
+  if (!W || !W.bg || a <= 0) return;
+  const S = W.pitch, n = W.cells, wpx = W.wpx, ox = W.x + W.tx;
+  if (!outgoing || a > .6) {
+    c.save();
+    c.globalAlpha = outgoing ? (a - .6) * 2 : smooth(.72, 1, a) * .9;
+    c.drawImage(W.bg, W.x, W.y, W.tw, W.th);
+    c.restore();
+  }
+  for (let q = 0; q < W.halo.length; q += 3) pen.put(W.halo[q + 2] % 2 ? 0 : 6, W.halo[q], W.halo[q + 1], 5, 0, .5, .14 * a, .85);
+  const f = (t * 150) % (wpx + 620) - 160;
+  const alt = W.k === 4 ? 1 : W.k === 2 ? 4 : (Math.floor(t * 150 / (wpx + 620)) % 3 ? 4 : 0);
+  for (let q = 0; q < n.length; q += 4) {
+    const X = n[q], Y = n[q + 1], u = clamp((X - ox) / wpx), r = rnd(n[q + 2], n[q + 3]);
+    const p = outgoing ? a * 1.6 - (1 - u) * .3 - r * .3 : clamp(a * 1.9 - u * .5 - r * .4), al = clamp(p);
+    const sweep = Math.abs(X - ox - f + (Y - W.y) * .45) < 82, k = sweep ? alt : W.k;
+    pen.put(k, X, Y, S * (k === 4 || k === 0 ? 1.15 : 1.22), (1 - al) * (r - .5) * 3, .38 + u * .52, al * .92, S > 6 ? 1.85 : 1.45);
+  }
+}
+heroO = scene(cwEl, (c, w, h, t) => {
+  const a = still ? 1 : clamp((performance.now() - tSwap) / 1100);
+  if (prev >= 0 && a < 1) { drawWord(c, WORDS[prev], t, 1 - a * 1.5, true); pen.flush(c, WORDS[prev].g ? COLG : COL); }
+  drawWord(c, WORDS[cur], t, a); pen.flush(c, WORDS[cur].g ? COLG : COL);
+}, { resize: layWords });
+
+/* ---- cảnh minh hoạ bên phải hero ---- */
+const sl = $('#sl'), SB = 420, G = 12.1;
+const LB = [
+  ['LLM & RAG', 'Tool Calling', 'Python · .NET', 'GRPO', 'Phú Yên', 'Sài Gòn', 'cà phê', 'nhiếp ảnh', 'blog nhỏ', 'mimi'].map(w => [w, 0, 0, 25, w === 'LLM & RAG' || w === 'mimi' || w === 'Phú Yên']),
+  [['Độ trễ ≤50 ms', 46, 54, 38], ['chạy êm dưới tải cao.', 52, 114, 34, 1]],
+  ['Qwen 2.5', 'GRPO', 'VLM', 'BFCL', 'MCP'].map(w => [w, 0, 0, 30, w === 'GRPO']),
+  [['Claude Opus', 24, 56, 25], ['Qwen 2.5', 274, 348, 25], ['suy luận có căn cứ', 74, 264, 31, 1]],
+  [['biển xanh', 124, 92, 35], ['nắng gió', 74, 202, 25], ['Tuy An', 194, 256, 38, 1], ['quê nhà', 112, 326, 29]],
+  [['Lưu lại hôm nay', 42, 62, 40], ['để mai đọc chậm.', 74, 122, 37, 1]]
+];
+let spans = [];
+function labels(i) {
+  sl.innerHTML = '';
+  spans = LB[i].map(([w, x, y, f, pk]) => {
+    const s = document.createElement('span');
+    s.textContent = w; s.style.fontSize = f + 'px'; s.style.lineHeight = f * 1.3 + 'px';
+    s.className = (pk ? 'pk' : '') + (WORDS[i].g ? ' g' : '');
+    sl.append(s); return s;
+  });
+}
+const along = (P, t) => {
+  const u = 1 - t, a = u * u * u, b = 3 * u * u * t, d = 3 * u * t * t, e = t * t * t;
+  return [a * P[0] + b * P[2] + d * P[4] + e * P[6], a * P[1] + b * P[3] + d * P[5] + e * P[7]];
+};
+const TAIL = [];
+for (const P of [[350, 188, 372, 225, 362, 238, 330, 238], [330, 238, 230, 240, 105, 320, 134, 345], [134, 345, 145, 352, 170, 347, 188, 341]])
+  for (let i = 0; i <= 20; i++) TAIL.push(along(P, i / 20));
+
+const SC = [
+  (c, t, a) => { /* mimi: quả cầu từ khoá xoay */
+    const lx = Math.cos(t * .4 + 2.6), ly = -.45;
+    for (let y = -182; y <= 182; y += G) for (let x = -182; x <= 182; x += G) {
+      const r = Math.hypot(x, y) / 182; if (r > 1) continue;
+      const z = Math.sqrt(1 - r * r), l = x / 182 * lx + y / 182 * ly + z * .15;
+      pen.put(1, 208 + x, 215 + y, 12.2, .1, clamp(.62 + l * .4 - z * .35), a * clamp(.52 + l * .48), 2.3);
+    }
+    spans.forEach((s, i) => {
+      const la = -.78 + i * 1.56 / 9, th = i * 2.4 + t * .42, R = 160 * Math.cos(la * 1.1), z = Math.cos(th), k = mix(.54, 1.04, (z + 1) / 2);
+      s.style.transform = `translate(${208 + Math.sin(th) * R}px,${215 - Math.sin(la) * 160}px) translate(-50%,-50%) scale(${k})`;
+      s.style.opacity = a * mix(.28, 1, (z + 1) / 2);
+    });
+  },
+  (c, t, a) => { /* tỉ mỉ: khung kiến trúc gọn gàng có vệt sáng quét qua */
+    const head = (t * .38) % 1 * 5.6;
+    for (let r = 0; r < 5; r++) {
+      const L = [22, 25, 18, 24, 16][r], y = 186 + r * 38, f = head - r;
+      for (let i = 0; i < L; i++) {
+        const u = i / L, lit = f > u ? .95 : .24, wob = Math.abs(f - u) < .14 ? -6 * Math.cos((f - u) / .14 * PI / 2) : 0;
+        pen.put(wob ? 5 : (i % 5 === 2 ? 1 : 0), 62 + i * 12.5, y + wob, 12, 0, .25 + u * .7, lit * a, 2.5);
+      }
+    }
+    for (let x = 50; x <= 370; x += 14) { pen.put(0, x, 162, 12, 0, .5, a * .4, 2); pen.put(0, x, 366, 12, 0, .8, a * .4, 2); }
+  },
+  (c, t, a) => { /* tò mò: các vòng tri thức đồng tâm lan toả */
+    for (let y = -204; y <= 204; y += G) for (let x = -204; x <= 204; x += G) {
+      const r = Math.hypot(x, y), th = Math.atan2(y, x); if (r > 206) continue;
+      let al = 0, k = 5, R = 0, s = 10;
+      if (r < 24) { al = 1; s = 13; }
+      else if (r > 34 && r < 56) { k = 0; R = th + 1 + t * .4; al = .75; s = 12; }
+      else if (Math.abs(r - 80) < 9) { al = .85; s = 10.5; }
+      else if (r > 104 && r < 142) { k = 0; R = th + PI / 2 + .6; s = 12; al = .18 + .7 * Math.max(0, Math.cos(th * 2.5 - t * .6 + .4)) ** 8 + .22 * Math.max(0, Math.cos(th * 3 + t)); }
+      else if (Math.abs(r - 161) < 14) { al = .26 + .4 * Math.max(0, Math.cos(th * 2 - t * .7)) ** 4; s = 10; }
+      else if (r > 180) { k = 0; R = th + 1.2; al = .16; s = 10; }
+      else continue;
+      pen.put(k, 210 + x, 210 + y, s, r < 24 ? 0 : k === 5 ? th : R, .35 + .6 * (1 - r / 206) * (r < 30 ? 1.2 : .6), al * a, 2.3);
+    }
+    spans.forEach((s, i) => {
+      const th = -1.28 + i * PI * 2 / 5 + t * .22;
+      s.style.transform = `translate(${210 + Math.cos(th) * 144}px,${210 + Math.sin(th) * 132}px) translate(-50%,-50%)`;
+    });
+  },
+  (c, t, a) => { /* thấu hiểu: hai dòng suy luận gặp nhau */
+    const ph = (t * .24) % 1, go1 = smooth(0, .62, ph), hit = clamp((ph - .6) / .4);
+    const pt = [
+      u => [34 + 176 * u, 112 + 103 * smooth(0, 1, u) + Math.sin(u * 9 + t * .6) * 24 * (1 - u)],
+      u => [386 - 176 * u, 336 - 121 * smooth(0, 1, u) + Math.sin(u * 9 - t * .6 + 2) * 24 * (1 - u)]
+    ];
+    for (let k = 0; k < 2; k++) for (let i = 0; i < 24; i++) {
+      const u = i / 25, [x, y] = pt[k](u), hot = Math.exp(-(((u - go1) / .1) ** 2));
+      for (const o of [-G, 0, G]) pen.put(k ? 2 : 1, x, y + o, 13, 0, k ? .78 : .18, a * (o ? .34 : .62) * (.7 + .6 * hot) * (1 - u * .25), 2.3);
+    }
+    for (let r = 16, q = 0; r < 74; r += 14, q++) {
+      const n = Math.round(r * 2 * PI / 17), w = ph > .58 ? Math.exp(-(((r - hit * 92) / 20) ** 2)) : 0;
+      for (let i = 0; i < n; i++) {
+        const th = i / n * PI * 2 + t * .2 * (q % 2 ? 1 : -1);
+        pen.put(q ? 4 : 5, 210 + Math.cos(th) * r, 215 + Math.sin(th) * r, 12, q ? th + PI / 2 : th, .5 + q * .08, a * clamp((.62 - q * .13) + w * .6), 2.3);
+      }
+    }
+    c.__post.push(() => {
+      c.globalAlpha = a;
+      for (let k = 0; k < 2; k++) { const [x, y] = pt[k](go1); c.fillStyle = k ? '#ef3658' : '#ff8e61'; c.beginPath(); c.arc(x, y, 8, 0, PI * 2); c.fill(); }
+      c.globalAlpha = 1;
+    });
+  },
+  (c, t, a) => { /* phú yên: trời xanh trên, sóng biển đồi cỏ dưới */
+    const hole = [[120, 96, 286, 138], [68, 204, 182, 236], [188, 260, 326, 304], [106, 328, 224, 362]];
+    for (let gy = 14; gy < 420; gy += G) for (let gx = 14; gx < 410; gx += G) {
+      const r = Math.hypot(gx - 210, gy - 215);
+      if (r > 198 || hole.some(q => gx > q[0] - 6 && gx < q[2] + 2 && gy > q[1] && gy < q[3])) continue;
+      const hill = 196 + Math.sin(gx / 74 + .4) * 24 - gx * .07, ed = clamp((200 - r) / 26);
+      if (gy < hill) {
+        const cl = Math.sin(gx / 46 - t * .5 + gy / 31) + Math.sin(gy / 23 + gx / 120);
+        pen.put(cl > 1.05 ? 4 : 0, gx, gy, 12, 0, .04 + gy / 900, a * ed * (cl > 1.05 ? .85 : .3 + .18 * cl), 2.2);
+      } else {
+        const d = (gy - hill) / 220, sway = Math.sin(t * 1.5 - gx / 48 + gy / 60);
+        pen.put(1, gx, gy, 13.5, .12 + sway * .24, .55 + d * .45, a * ed * clamp(.5 + d * .4 + sway * .14), 2.5);
+      }
+    }
+  },
+  (c, t, a, age) => { /* ghi chép: nét mực lượn mềm mại */
+    const n = Math.floor(clamp(age / 1.6) * (TAIL.length - 1)) + 1;
+    for (let gy = 180; gy < 375; gy += G) for (let gx = 90; gx < 400; gx += G) {
+      let m = 1e9, mi = 0;
+      for (let i = 0; i < n; i += 2) { const d = Math.hypot(gx - TAIL[i][0], gy - TAIL[i][1]); if (d < m) { m = d; mi = i; } }
+      if (m < 22) pen.put(mi % 5 === 0 ? 4 : 1, gx, gy, 12, 0, .25 + (mi / TAIL.length) * .65, a * mix(.92, .45, m / 22) * (.75 + .25 * Math.sin(t * 2 - mi * .15)), 2.4);
+    }
+    for (let x = 88; x < 310; x += 11) pen.put(0, x, 189 + (x > 145 ? -5 : 5), 12, -.06, .3, a * .55 * Math.sin((x - 80) / 230 * PI), 2.2);
+    c.__post.push(() => {
+      c.globalAlpha = a;
+      const gr = c.createLinearGradient(360, 188, 130, 345); gr.addColorStop(0, '#ff8e61'); gr.addColorStop(1, '#ef3658');
+      c.strokeStyle = gr; c.lineWidth = 2.6; c.lineCap = 'round'; c.beginPath();
+      for (let i = 0; i < n; i++) i ? c.lineTo(...TAIL[i]) : c.moveTo(...TAIL[i]);
+      c.stroke();
+      c.fillStyle = '#ef3658'; c.beginPath(); c.arc(...TAIL[n - 1], 8.2, 0, PI * 2); c.fill();
+      c.globalAlpha = 1;
+    });
+  }
+];
+scene($('#cs'), (c, w, h, t) => {
+  const age = still ? 9 : (performance.now() - tSwap) / 1000, a = clamp(age / .9 - .15), k = w / SB;
+  c.save(); c.scale(k, k);
+  sl.style.cssText = `position:absolute;left:0;top:0;width:${SB}px;height:${SB}px;transform-origin:0 0;transform:scale(${k})`;
+  c.__post = [];
+  if (prev >= 0 && age < .4) { const q = spans; spans = []; SC[prev](c, t, 1 - age / .4, 9); spans = q; pen.flush(c, WORDS[prev].g ? COLG : COL); }
+  if (!WORDS[cur].o) spans.forEach((s, i) => { const [, x, y] = LB[cur][i]; s.style.transform = `translate(${x}px,${y}px)`; });
+  if (WORDS[cur].id !== 'mimi') spans.forEach(s => s.style.opacity = a);
+  for (let gy = 20; gy < 420; gy += G) for (let gx = 14; gx < 410; gx += G) if (Math.hypot(gx - 210, gy - 215) < 205) pen.put(0, gx, gy, 6, 0, .3, .075, 1);
+  SC[cur](c, t, a, age); pen.flush(c, WORDS[cur].g ? COLG : COL); c.__post.forEach(f => f()); c.restore();
+}, { map: (x, y, w) => [x * SB / w, y * SB / w, w / SB] });
+labels(0);
+
+/* ================= 2. TUYÊN NGÔN ================= */
+const ma = $('.mf .a'); ma.innerHTML = ma.textContent.split(' ').map(w => `<i>${w}</i>`).join(' ');
+const mw = $$('i', ma), mfs = $('.mf'), mfp = $('.mf .mpin'), mfb = $('.mf .b'), mfl = $$('.mf .b span');
+let mfP = 0, mfQ = 0, mfPts = null;
+const ease3 = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const mfPin = () => getComputedStyle(mfp).position === 'sticky';
+const mfw = [];
+mw.forEach((s, i) => { mfw.push(s); if (/\.$/.test(s.textContent) && i < mw.length - 1) mfw.push(null, null, null, null); });
+
+function mfSample() {
+  const W = mfb.offsetWidth, H = mfb.offsetHeight; if (!W || !H) return [];
+  const t = document.createElement('canvas'); t.width = W; t.height = H;
+  const x = t.getContext('2d', { willReadFrequently: true }), st = getComputedStyle(mfb), br = mfb.getBoundingClientRect(), rg = document.createRange();
+  x.font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`; if ('letterSpacing' in x) x.letterSpacing = st.letterSpacing; x.textBaseline = 'middle';
+  mfl.forEach(l => {
+    const n = l.firstChild;
+    for (const m of n.textContent.matchAll(/\S+/g)) {
+      rg.setStart(n, m.index); rg.setEnd(n, m.index + m[0].length);
+      const r = rg.getBoundingClientRect();
+      x.fillText(m[0], r.left - br.left, r.top - br.top + r.height / 2);
+    }
+  });
+  const img = x.getImageData(0, 0, W, H).data, step = innerWidth < 700 ? 4 : 6, out = [];
+  for (let yy = 0; yy < H; yy += step) for (let xx = 0; xx < W; xx += step)
+    if (img[(yy * W + xx) * 4 + 3] > 120) {
+      const i = out.length;
+      out.push({ x: xx, y: yy, sx: rnd(i, 1) - .5, sy: rnd(i, 2) - .3, d: xx / W * .45 + rnd(i, 3) * .24, k: rnd(i, 4) * 6 | 0, a: (rnd(i, 5) - .5) * 2.4 });
+    }
+  return out;
+}
+scene($('#cg'), (c, w, h, t) => {
+  const m = w < 700, g = m ? 9 : 13, low = (h + 56) / 2 + ma.offsetHeight / 2;
+  const base = Math.max(h * (m ? .88 : .84), low + h * .055 + 24), sweep = clamp((mfP - .02) / .9);
+  if (base + h * .035 < h - 8) for (let x = w * .08; x < w * .92; x += g) {
+    const u = (x - w * .08) / (w * .84), arc = Math.sin(u * PI);
+    const y = base + Math.sin(u * PI * 3.2 + t * .5) * h * .035 * arc - arc * h * .02;
+    const al = (.1 + .34 * Math.max(0, 1 - Math.abs(u - sweep) / .22)) * Math.sin(PI * clamp(u * .94 + .03));
+    for (const d of arc > .5 ? [-1, 0, 1] : [0]) pen.put(u < .34 ? 0 : u < .67 ? 1 : 2, x, Math.round(y / g + d) * g, g * .8, 0, .35, al, 2);
+  }
+  if (mfQ > 0 && mfQ < .99) {
+    if (!mfPts) mfPts = mfSample();
+    const q = mfQ, fade = 1 - clamp((q - .72) / .22), cr = $('#cg').getBoundingClientRect(), br = mfb.getBoundingClientRect();
+    const ox = br.left - cr.left, oy = br.top - cr.top;
+    for (const n of mfPts) {
+      const e = ease3(clamp((q * 1.2 - n.d) / .46)), k = 1 - e;
+      const x = ox + n.x + n.sx * w * .8 * k + Math.sin(n.a * 5 + q * 8) * 90 * k * e;
+      const y = oy + n.y + n.sy * h * .6 * k + Math.cos(n.a * 7 + q * 6) * 72 * k * e;
+      pen.put(e > .85 ? 0 : n.k, x, y, (m ? 5.5 : 8) * (1 + k * .9), n.a * k, .3 + n.x / Math.max(1, br.width) * .6, clamp(q * 6) * fade * (.5 + .5 * e), m ? 1.5 : 2.1);
+    }
+  }
+  pen.flush(c);
+}, { resize: () => { mfPts = null; } });
+
+function mfScroll(vh) {
+  if (!mfPin()) {
+    ma.style.opacity = ma.style.transform = mfb.style.transform = '';
+    mfl.forEach(l => l.style.opacity = '');
+    const r = ma.getBoundingClientRect(), p = clamp((vh * .92 - r.top) / (vh * .45 + r.height * .3));
+    mw.forEach((s, i) => s.style.opacity = still || p * mw.length * 1.08 > i ? 1 : .16);
+    return;
+  }
+  const r = mfs.getBoundingClientRect();
+  mfP = clamp(-r.top / Math.max(1, r.height - mfp.offsetHeight));
+  const f = clamp((mfP - .01) / .5) * (mfw.length + 3);
+  mfw.forEach((s, i) => s && (s.style.opacity = (.13 + .87 * clamp((f - i) / 2.5)).toFixed(3)));
+  const back = ease3(clamp((mfP - .55) / .09)); mfQ = clamp((mfP - .68) / .28);
+  const half = (mfb.offsetHeight + parseFloat(getComputedStyle(mfb).marginTop)) / 2;
+  ma.style.opacity = (1 - back).toFixed(3);
+  ma.style.transform = `translateY(${(half - 26 * back).toFixed(1)}px)`;
+  mfb.style.transform = `translateY(${(-(ma.offsetHeight + 2 * half - mfb.offsetHeight) / 2).toFixed(1)}px)`;
+  const sh = clamp((mfQ - .56) / .2).toFixed(3); mfl.forEach(l => l.style.opacity = sh);
+}
+scene($('#cr'), (c, w, h, t) => {
+  const v = mfPin() ? ease3(clamp((mfQ - .55) / .45)) : 1;
+  for (let x = 6; x < w * v; x += 13) {
+    const u = x / w, y = h * .52 + Math.sin(u * 6 - t * .7) * h * .2, s = Math.cos(u * 6 - t * .7);
+    const k = Math.abs(s) < .35 ? 0 : s > 0 ? 2 : 1;
+    for (const d of [0, 13]) pen.put(k, x, Math.round((y + d) / 13) * 13, 13, 0, u * .6, .42 * Math.exp(-(((u - .62) / .24) ** 2)) + .07 * Math.sin(u * PI), 2);
+  }
+  pen.flush(c);
+});
+
+/* ================= 3. BA ĐIỀU THEO ĐUỔI ================= */
+const why = [
+  (c, w, h, t) => {
+    const S = 13.6, x0 = 6, x1 = w - 6, y0 = 10, y1 = h - 8;
+    const nx = Math.round((x1 - x0) / S), ny = Math.round((y1 - y0) / S), sx = (x1 - x0) / nx, sy = (y1 - y0) / ny;
+    const f = (t * .22 % 1.3) * w - .1 * w;
+    for (let i = 1; i < nx; i++) for (const y of [y0, y1]) pen.put(0, x0 + i * sx, y, sx, 0, .25 + .75 * i / nx, 1, 3.4);
+    for (let j = 1; j < ny; j++) for (const x of [x0, x1]) pen.put(6, x, y0 + j * sy, sy, 0, x === x0 ? .25 : 1, 1, 3.4);
+    for (const x of [x0, x1]) for (const y of [y0, y1]) pen.put(5, x, y, 13, 0, x === x0 ? .3 : 1, 1);
+    for (let j = 2; j < ny - 1; j++) for (let i = 2; i < nx - 1; i++) {
+      const x = x0 + i * sx, e = Math.exp(-(((x - f) / 48) ** 2));
+      pen.put(0, x, y0 + j * sy, 9, 0, .4 + .5 * i / nx * .6 + e * .2, .36 + .6 * e, 2.2 + e);
+    }
+  },
+  (c, w, h, t) => {
+    const S = 13.6, cx = w / 2, cy = h / 2, R = 20 + 68 * smooth(0, 1, .5 - .5 * Math.cos(t * .7));
+    for (let y = cy - Math.floor(cy / S) * S + 4; y < h - 2; y += S)
+      for (let x = cx - Math.floor(cx / S) * S + 4; x < w - 4; x += S) {
+        const dx = x - cx, dy = y - cy, r = Math.hypot(dx, dy), th = Math.atan2(dy, dx);
+        if (r < 9) continue;
+        if (r < R - 12) pen.put(0, x, y, 12, th + PI / 2 - .5 + r / 70 + Math.sin(t) * .4, .4 + .5 * r / R * .6, .85, 2.4);
+        else if (r < R + 3) pen.put(4, x, y, 13, 0, .6, .6, 2.2);
+        else pen.put(0, x, y, 8.5, 0, .55, .24, 1.8);
+      }
+    pen.put(5, cx, cy, 19, 0, 1, 1);
+  },
+  (c, w, h, t) => {
+    const S = 13.6, b = w * (.5 - .12 * Math.sin(t * .45));
+    for (let j = 0, y = 10; y < h - 4; y += S, j++)
+      for (let i = 0, x = 6; x < w; x += S, i++) {
+        const d = (x - b) / S;
+        if (d < -.5) pen.put(0, x, y, 8.5 + clamp(2 + d / 3) * 2, 0, .1 + .4 * x / w, .22 + .45 * Math.exp(d / 2.5), 2);
+        else {
+          const k = d < .6 ? (j % 2 ? 2 : 4) : [0, 1, 2, 3, 4, 5][(i + (j % 2) * 2 + 600) % 6];
+          pen.put(k, x, y, 13, 0, .55 + .45 * clamp((x - b) / (w - b)), clamp(.5 + d * .25), 3);
         }
-        return response.text();
-      }).then(function(data)  {
-        var obj = JSON.parse(data);
-        var num = obj.main.temp-273.15; 
-        var doc = num.toFixed(1);
-        var d = new Date();
-        document.getElementById("nhietdo").innerHTML = doc + "&#8451;";
-        if (d.getHours() > 17 || d.getHours() < 4) {
-          document.getElementById("test").innerHTML = "nights_stay";
-          document.getElementById("test").style.color = "white";
-          document.getElementById("trangthai").style.color = "white";
-          document.getElementById("thoigian").style.color = "white";
-          document.getElementById("nhietdo").style.color = "white";
-          document.getElementById("diachi").style.color = "white";
-          document.getElementById("tron1").style.backgroundColor = "#290269";
-          document.getElementById("hinhnen").style.backgroundColor = "#160042";
-          document.getElementById("tron2").style.backgroundColor = "#636f99";
-          document.getElementById("tron3").style.backgroundColor = "#41475c";
-        }else{
-          document.getElementById("test").innerHTML = "wb_sunny";
-          document.getElementById("tron1").style.backgroundColor = "rgba(253,184,19,1)";
-          document.getElementById("hinhnen").style.backgroundColor = "#F17022";
-          document.getElementById("tron2").style.backgroundColor = "rgba(246,140,31,0.7)";
-          document.getElementById("tron3").style.backgroundColor = "rgba(241,125,45,0.7)";
+      }
+  }
+];
+$$('[data-why]').forEach((cv, i) => scene(cv, (c, w, h, t) => { why[i](c, w, h, t); pen.flush(c); }));
+
+/* ================= 4. BẢN ĐỒ VIỆT NAM & CHẶNG ĐƯỜNG ================= */
+const mp = $('.mp');
+/* đa giác đất liền Việt Nam theo toạ độ địa lý (kinh độ, vĩ độ) -> chiếu vào trung tâm khung 1000x465 */
+const VN_POLY = [
+  [102.15,22.40],[102.95,22.82],[104.15,22.78],[105.32,23.38],[106.55,22.92],[107.15,21.88],
+  [108.05,21.52],[107.25,20.95],[106.82,20.72],[106.28,20.02],[105.88,19.70],[105.72,18.70],
+  [106.42,18.10],[106.68,17.50],[107.68,16.52],[108.32,16.05],[108.95,15.10],[109.28,13.80],
+  [109.34,13.28],[109.24,12.22],[109.04,11.55],[108.12,10.92],[107.12,10.35],[106.76,10.22],
+  [106.64,9.88],[106.15,9.32],[105.50,9.02],[104.80,8.58],[104.92,9.28],[105.08,9.92],
+  [104.48,10.38],[105.12,10.75],[105.85,11.45],[106.55,12.10],[107.55,12.90],[107.50,13.90],
+  [107.58,14.72],[107.30,15.72],[106.55,16.60],[105.72,17.50],[104.15,19.00],[103.65,20.52],
+  [102.90,21.40]
+];
+const geo = (lon, lat) => [378 + (lon - 102) * 20.5, 42 + (23.5 - lat) * 23.6];
+const vnScreen = VN_POLY.map(([lo, la]) => geo(lo, la));
+function inPoly(x, y, poly) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const xi = poly[i][0], yi = poly[i][1], xj = poly[j][0], yj = poly[j][1];
+    if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) inside = !inside;
+  }
+  return inside;
+}
+/* tạo lưới chấm nền mờ (biển & đường đồng mức) + lưới Việt Nam sắc nét */
+const mapBgDots = [], mapVnDots = [], islandDots = [];
+for (let j = 0, y = 26; y <= 415; y += 9.2, j++) {
+  for (let i = 0, x = 86 + (j % 2) * 4.6; x <= 914; x += 9.2, i++) {
+    if (inPoly(x, y, vnScreen)) mapVnDots.push([x, y]);
+    else {
+      const dx = (x - 500) / 410, dy = (y - 215) / 205;
+      if (dx * dx + dy * dy < 1.0 && Math.sin(x * .025 + y * .018) > -.22) mapBgDots.push([x, y]);
+    }
+  }
+}
+/* Phú Quốc + Quần đảo Hoàng Sa + Quần đảo Trường Sa */
+const PQ = geo(103.95, 10.22);
+for (const [dx, dy] of [[0,-3],[3,1],[-2,3],[1,5]]) islandDots.push([PQ[0] + dx, PQ[1] + dy, 2.2]);
+const HS = geo(112.1, 16.5);
+for (const [dx, dy] of [[-12,-6],[-4,-9],[6,-5],[12,-1],[-8,2],[2,3],[10,7],[-3,9],[7,12]]) islandDots.push([HS[0] + dx, HS[1] + dy, 2.3]);
+const TS = geo(113.8, 10.1);
+for (const [dx, dy] of [[-14,-10],[-4,-12],[8,-9],[16,-3],[-10,0],[0,-2],[10,4],[-6,9],[5,11],[14,9],[0,15]]) islandDots.push([TS[0] + dx, TS[1] + dy, 2.2]);
+
+const HCMC = geo(106.70, 10.78);
+const TUYAN = geo(109.25, 13.30);
+/* 6 đường cong dẫn từ 2 toạ độ chính (TP.HCM & Tuy An) tới 6 cột mốc */
+const MILESTONES = [
+  { from: HCMC,  to: [324, 62],  ctrl: [388, 222] }, /* TDTU */
+  { from: HCMC,  to: [304, 188], ctrl: [382, 276] }, /* NewAI */
+  { from: HCMC,  to: [324, 312], ctrl: [396, 342] }, /* FTEL ISC */
+  { from: TUYAN, to: [708, 62],  ctrl: [614, 146] }, /* THPT Trần Phú */
+  { from: HCMC,  to: [728, 184], ctrl: [612, 268] }, /* HCMUS Master */
+  { from: HCMC,  to: [708, 298], ctrl: [610, 336] }  /* AI & Side Projects */
+];
+const lbs = $$('.mb .lb:not(.q)'), lbq = $$('.mb .lb.q');
+let mapBase, mapP = 0, fly = 0, autoT = null;
+const qb = (A, B, C, t) => { const u = 1 - t; return [u * u * A[0] + 2 * u * t * C[0] + t * t * B[0], u * u * A[1] + 2 * u * t * C[1] + t * t * B[1]]; };
+const putBgDot = (B, x, y) => B.put(0, x, y, 4.2, 0, .2 + x / 1100 * .4, .18 + .1 * Math.sin(x / 80), 1.4);
+const putVnDot = (B, x, y) => B.put(2, x, y, 5.4, .08, .55 + (y / 420) * .42, .88, 2.5);
+
+function drawIslands(c) {
+  c.fillStyle = '#d81e48';
+  for (const [x, y, r] of islandDots) {
+    c.beginPath(); c.ellipse(x, y, r * .85, r, -.4, 0, PI * 2); c.fill();
+  }
+}
+
+scene($('#cm'), (c, w, h, t, o) => {
+  const k = w / 1000; if (still) fly = 1;
+  c.globalAlpha = clamp(fly);
+  if (mapBase) c.drawImage(mapBase, 0, 0, w, h);
+  c.globalAlpha = 1; c.save(); c.scale(k, k);
+  if (HV && fly > .9) {
+    const near = mapVnDots.filter(([x, y]) => Math.hypot(x - HV.x, y - HV.y) < HV.R);
+    for (const [x, y] of near) c.clearRect(x - 4.6, y - 4.6, 9.2, 9.2);
+    for (const [x, y] of near) putVnDot(pen, x, y);
+    pen.flush(c);
+  }
+  if (narrow()) { if (autoT == null && o.on) autoT = performance.now(); }
+  const P = still ? 1 : narrow() ? clamp((performance.now() - (autoT || 0)) / 5200) : mapP;
+
+  /* tuyến nối Tuy An (Phú Yên) -> TP.HCM */
+  const hp = smooth(.02, .22, P);
+  if (hp > 0) {
+    const mid = [(TUYAN[0] + HCMC[0]) / 2 + 28, (TUYAN[1] + HCMC[1]) / 2 + 12];
+    c.strokeStyle = '#ff5c77'; c.lineWidth = 2.2; c.setLineDash([4, 4]); c.beginPath();
+    for (let q = 0; q <= 30; q++) { const [x, y] = qb(TUYAN, HCMC, mid, q / 30 * hp); q ? c.lineTo(x, y) : c.moveTo(x, y); }
+    c.stroke(); c.setLineDash([]);
+  }
+
+  MILESTONES.forEach((M, i) => {
+    const s = narrow() ? i * .11 : .08 + i * .105, p = clamp((P - s) / .14);
+    lbs[i].classList.toggle('on', p > .3);
+    if (p <= 0) return;
+    const gr = c.createLinearGradient(M.from[0], M.from[1], M.to[0], M.to[1]);
+    gr.addColorStop(0, '#f0486a'); gr.addColorStop(1, '#ff9c78');
+    c.strokeStyle = gr; c.lineWidth = 1.6; c.globalAlpha = .92;
+    c.beginPath();
+    for (let q = 0; q <= 36; q++) { const [x, y] = qb(M.from, M.to, M.ctrl, q / 36 * p); q ? c.lineTo(x, y) : c.moveTo(x, y); }
+    c.stroke();
+    if (p >= 1) {
+      const [px, py] = qb(M.from, M.to, M.ctrl, (t * .18 + i * .29) % 1);
+      c.fillStyle = '#ef3658'; c.beginPath(); c.arc(px, py, 2.8, 0, PI * 2); c.fill();
+    }
+    c.globalAlpha = p; c.fillStyle = '#fff'; c.strokeStyle = '#1a1014'; c.lineWidth = 1.8 / Math.max(k, .7);
+    c.beginPath(); c.arc(M.to[0], M.to[1], 4, 0, PI * 2); c.fill(); c.stroke();
+    c.globalAlpha = 1;
+  });
+
+  const v = smooth(.68, .82, P);
+  lbq.forEach(e => e.classList.toggle('on', narrow() || fly > .75));
+  lbs[6].classList.toggle('on', v > .2);
+
+  if (fly > .4) {
+    for (const [hx, hy, rad] of [[HCMC[0], HCMC[1], 36], [TUYAN[0], TUYAN[1], 28]]) {
+      const g = c.createRadialGradient(hx, hy, 2, hx, hy, rad);
+      g.addColorStop(0, `rgba(255,92,119,${.5 * clamp(fly)})`); g.addColorStop(1, 'rgba(255,92,119,0)');
+      c.fillStyle = g; c.beginPath(); c.arc(hx, hy, rad, 0, PI * 2); c.fill();
+      c.strokeStyle = 'rgba(255,92,119,.55)'; c.lineWidth = 1.1;
+      const rr = (t * .42 + (hx > 500 ? .5 : 0)) % 1;
+      c.globalAlpha = 1 - rr; c.beginPath(); c.arc(hx, hy, 7 + rr * 22, 0, PI * 2); c.stroke();
+      c.globalAlpha = clamp(fly); c.fillStyle = '#ef3658'; c.beginPath(); c.arc(hx, hy, 4.5, 0, PI * 2); c.fill();
+      c.globalAlpha = 1;
+    }
+  }
+  c.restore();
+}, {
+  resize(o) {
+    mapBase = document.createElement('canvas'); mapBase.width = o.cv.width; mapBase.height = o.cv.height;
+    const c = mapBase.getContext('2d'), k = mapBase.width / 1000; c.scale(k, k);
+    const B = new Pen();
+    for (const [x, y] of mapBgDots) putBgDot(B, x, y);
+    for (const [x, y] of mapVnDots) putVnDot(B, x, y);
+    B.flush(c); drawIslands(c);
+  },
+  hv: { R: 54, push: 5 },
+  map: (x, y, w) => [x * 1000 / w, y * 1000 / w, w / 1000]
+});
+
+const CONF = Array.from({ length: 420 }, (_, i) => ({
+  d: Math.floor(rnd(i, 1) * mapVnDots.length), x: rnd(i, 2), y: rnd(i, 3), k: [1, 2, 4, 3, 0, 1][i % 6], l: rnd(i, 4) * .35, r: rnd(i, 5) * 6
+}));
+scene($('#cf'), (c, w, h) => {
+  if (still || narrow()) { fly = 1; return; }
+  const r = mp.getBoundingClientRect(), q = clamp((innerHeight - r.top) / innerHeight, 0, 2.2);
+  const b = $('.mb').getBoundingClientRect(), cr = c.canvas.getBoundingClientRect();
+  fly = smooth(.92, 1.24, q);
+  if (q > 1.38 || q < .15) return;
+  for (const p of CONF) {
+    const e = smooth(.58 + p.l * .6, 1 + p.l * .6, q), [dx, dy] = mapVnDots[p.d];
+    const X = mix(w * .15 + p.x * w * .7, b.left - cr.left + dx, e ** 2);
+    const Y = mix(-150 + p.y * 380 + q * 180, b.top - cr.top + dy, e);
+    pen.put(p.k, X, Y, 9, p.r * (1 - e) + q * 2 * (1 - e), .25 + p.x * .5, clamp(q * 3 - .6) * .75 * (1 - smooth(1.04, 1.28, q)), 2.3);
+  }
+  pen.flush(c);
+}, { hv: null });
+
+/* ================= 5. KINH NGHIỆM & DỰ ÁN ================= */
+const cp = $('.cp'), lis = $$('.cp li'); let act = 0, actPrev = -1, tAct = -1e9;
+function setAct(i) {
+  if (i === act) return;
+  lis[act].classList.remove('on'); $('button', lis[act]).setAttribute('aria-expanded', 'false');
+  actPrev = act; act = i; tAct = performance.now();
+  lis[i].classList.add('on'); $('button', lis[i]).setAttribute('aria-expanded', 'true');
+  kick();
+}
+const span = () => { const r = cp.getBoundingClientRect(); return [r.top, Math.max(1, r.height - $('.cp .st').offsetHeight)]; };
+lis.forEach((li, i) => $('h3', li).addEventListener('click', () => {
+  const [top, len] = span();
+  scrollTo({ top: scrollY + top + len * (i + .5) / lis.length, behavior: still ? 'auto' : 'smooth' });
+}));
+const S = 13;
+const NODES = [[64, 283, 33], [225, 95, 36], [526, 75, 36], [415, 224, 56], [259, 367, 35], [623, 316, 33]];
+const EDGES = [[0, 1], [1, 3], [0, 4], [4, 3], [3, 2], [3, 5], [2, 5]];
+const CAPS = [
+  (t, a) => { /* dòng code & hệ thống backend */
+    const head = t * .28 % 1 * 7.6;
+    for (let r = 0; r < 7; r++) {
+      const L = [47, 50, 42, 48, 45, 50, 29][r], y = 36 + r * 64, f = head - r;
+      for (let i = 0; i < L; i++) {
+        const u = i / L, lit = f > u + .02 ? .95 : 0, k = [0, 0, 1, 2, 0, 4, 1, 0, 2, 0][Math.floor(rnd(i, r) * 10)];
+        const on = Math.max(lit * (f - u > 2.2 ? .55 : 1), .2);
+        if (r % 2 && rnd(i, r + 9) < .3) continue;
+        const wob = Math.abs(f - u) < .12 ? -8 * Math.cos((f - u) / .12 * PI / 2) : 0;
+        pen.put(wob ? 5 : k, 20 + i * S, y + wob, 12.5, 0, u, on * a, 2.5);
+        if (r % 2 && rnd(i, r + 5) < .25) pen.put(k, 20 + i * S, y - S, 12.5, 0, u, on * a * .8, 2.5);
+      }
+    }
+  },
+  (t, a) => { /* mạng nơ-ron & nghiên cứu AI */
+    EDGES.forEach(([p, q], e) => {
+      const A = NODES[p], B = NODES[q], dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy), th = Math.atan2(dy, dx), f = (t * .3 + e * .19) % 1;
+      for (let s = A[2] + 14; s < L - B[2] - 12; s += 15) for (const o of [-4, 5]) {
+        const u = s / L, hot = Math.exp(-(((u - f) / .09) ** 2));
+        pen.put(hot > .5 ? 4 : 0, A[0] + dx * u - dy / L * o, A[1] + dy * u + dx / L * o, 12, hot > .5 ? th + .6 : th, .4 + .4 * A[0] / 680, a * (.3 + .6 * hot), 2.4);
+      }
+    });
+    NODES.forEach(([x, y, R], n) => {
+      for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) pen.put(5, x + i * 13, y + j * 13, 12, t + n, .45 + x / 1300, a * .95);
+      for (let r = R > 40 ? 30 : 22; r <= R; r += R > 40 ? 12.5 : 12) {
+        const m = Math.round(r * 2 * PI / 16);
+        for (let i = 0; i < m; i++) {
+          const th = i / m * 2 * PI + t * .15 * (r % 2 ? 1 : -1);
+          pen.put(0, x + Math.cos(th) * r, y + Math.sin(th) * r, 11, th + PI / 2, .45 + x / 1300, a * .9, 2.6);
         }
-        
-        document.getElementById("trangthai").innerText = obj.weather[0].main;
-        
-        var phut = d.getMinutes();
-        if (phut < 10) {
-            phut = "0"+phut;
+      }
+    });
+  },
+  (t, a) => { /* lọc & phân luồng dữ liệu web app */
+    const cx = 104, cy = 232;
+    for (let y = -98; y <= 98; y += S) for (let x = -98; x <= 98; x += S) {
+      const r = Math.hypot(x, y);
+      if (r < 100) pen.put([1, 2, 4, 6, 0, 5][Math.floor(rnd(x + 200, y + 200) * 6 + t * .4) % 6], cx + x, cy + y, 11, 0, .38, a * (.75 - r / 190), 2.4);
+    }
+    [[82, 1, .15, 40], [231, 2, .6, 52], [381, 4, .85, 40]].forEach(([ty, k, co, hh], n) => {
+      const f = (t * .35 + n * .3) % 1.3;
+      for (let i = 0; i < 30; i++) {
+        const u = i / 29, x = mix(cx + 100, 548, u), y = mix(cy, ty, smooth(0, .95, u)), hot = Math.exp(-(((u - f) / .12) ** 2));
+        for (const o of n === 1 ? [0] : [0, 10]) pen.put(k, Math.round(x / S) * S, Math.round((y + o) / S) * S, 12, 0, co, a * (.28 + .7 * hot), 2.4);
+      }
+      for (let x = 558; x <= 610; x += 13) for (const s of [-1, 1]) pen.put(0, x, ty + s * hh / 2, 13, 0, .4 + n * .25, a, 3);
+      for (let y = -hh / 2 + 10; y < hh / 2 - 4; y += 12) {
+        for (const x of [556, 612]) pen.put(6, x, ty + y + 2, 12, 0, .4 + n * .25, a, 2.6);
+        for (const x of [571, 584, 597]) pen.put(5, x, ty + y + 1, 11, 0, .4 + n * .25, a);
+      }
+    });
+  },
+  (t, a) => { /* sáng tạo: sóng âm & khung tranh phong cảnh luân phiên */
+    const s = ((performance.now() - Math.max(0, tAct)) / 1000) % 9;
+    const v = still ? 0 : s < 4.2 ? 1 : s < 4.7 ? (4.7 - s) * 2 : s < 8.5 ? 0 : (s - 8.5) * 2;
+    if (v > .02) {
+      const W = [[160, 92, .22], [222, 60, .5], [275, 34, .75]];
+      W.forEach(([b, am, co], n) => {
+        const f = x => { const u = x / 680, e = Math.sin(u * PI) ** 1.2; return b + am * 1.25 * e * Math.sin(u * 12.5 + t * 1.3 + n * .35) * (.72 + .28 * Math.sin(u * 5 - t * .8)); };
+        for (let x = 20; x < 665; x += S) {
+          const y = f(x), m = (f(x + 6) - f(x - 6)) / 12, th = Math.atan(m * 2.4), ht = Math.min(92, Math.abs(m) * S * 2.2 + 12);
+          for (let gy = Math.round((y - ht / 2) / S) * S; gy <= y + ht / 2 + 4; gy += S) pen.put(0, x, gy, 12, th, co, a * v * mix(.95 - n * .22, .4, Math.abs(x - 340) / 380), 2.8);
         }
-        document.getElementById("thoigian").innerHTML = d.getHours() + ":" + phut;
-        var x = setInterval(function() {
-          var c = new Date();
-          var phut2 = c.getMinutes();
-          if (phut2 < 10) {
-            phut2 = "0"+phut2;
-        }
-        document.getElementById("thoigian").innerHTML = c.getHours() + ":" + phut2;
-        }, 60000);
-     });
+      });
+    }
+    if (v < .98) {
+      const av = a * (1 - v), X0 = 62, Y0 = 26, W = 587, H = 428, yv = y => Y0 + y * H;
+      for (let i = 0; i <= 45; i++) { const x = X0 + i / 45 * W; pen.put(0, x, Y0, 13, 0, .2 + i / 60, av, 3.2); pen.put(0, x, Y0 + H, 13, 0, .2 + i / 60, av, 3.2); }
+      for (let j = 0; j < 33; j++) for (const x of [X0 - 6, X0 + W + 6]) pen.put(6, x, Y0 + 4 + j * 13, 12.5, 0, x < 100 ? .2 : 1, av, 3.2);
+      const sx = X0 + W * .724 + Math.sin(t * .5) * 8, sy = yv(.275);
+      for (let y = Y0 + 14; y < Y0 + H - 6; y += S) for (let x = X0 + 10; x < X0 + W; x += S) {
+        const u = (x - X0) / W, vv = (y - Y0) / H;
+        const m1 = u < .68 ? .33 + Math.abs(u - .34) ** 1.15 * 1.25 : 9, m2 = .55 + Math.abs(u - .75) * 1.15, sea = .825 + .006 * Math.sin(t + x / 30);
+        if (vv > sea || (vv > m2 && u > .4)) pen.put(4, x, y, 13.5, 0, .75 + u * .2, av, 2.5);
+        else if (vv > m1 || (u > .9 && vv > .68)) pen.put(6, x + Math.sin(y / 14 + x) * .8, y, 13.5, 0, .35 + u * .4, av * .95, 2.5);
+        else if (Math.hypot(x - sx, y - sy) < 50) pen.put(5, x, y, 13.5, 0, .25, av);
+        else pen.put(0, x, y, 10, 0, .2 + u * .4, av * .24, 1.6);
+      }
+    }
+  }
+];
+scene($('#cc'), (c, w, h, t) => {
+  const k = Math.min(w / 690, h / 480), age = still ? 9999 : performance.now() - tAct;
+  c.save(); c.translate((w - 680 * k) / 2, (h - 480 * k) / 2); c.scale(k, k);
+  if (actPrev >= 0 && age < 420) CAPS[actPrev](t, 1 - age / 420);
+  CAPS[act](t, clamp(age / 500)); pen.flush(c); c.restore();
+}, { map: (x, y, w, h) => { const k = Math.min(w / 690, h / 480); return [(x - (w - 680 * k) / 2) / k, (y - (h - 480 * k) / 2) / k, k]; } });
 
-     function startTimer(duration, display) {
-            var timer = duration, minutes, seconds, gio, ngay;
-            setInterval(function () {
-                ngay = parseInt(timer / (24*60*60), 10);
-                gio = parseInt((timer-(ngay*24*60*60)) / (60*60), 10);
-                minutes = parseInt((timer - (ngay*24*60*60) - (gio*60*60))/ 60, 10)
-                seconds = parseInt(timer % 60, 10);
+/* ================= 6. BENTO CANVAS & THỜI TIẾT ================= */
+scene($('#cx'), (c, w, h, t) => {
+  c.strokeStyle = c.fillStyle = '#fff'; const P = new Pen();
+  for (let j = 0, y = 8; y < h; y += 16, j++) for (let i = 0, x = 8; x < w; x += 16.5, i++) {
+    const m = clamp((x / w * 1.15 + (1 - y / h) * .35) - .28);
+    P.put([0, 1, 4, 5, 0, 2, 1, 4][(i * 3 + j * 5) % 8], x, y, 12, 0, 0, m * (.8 + .3 * Math.sin(t + i * .5 + j)), 2.6);
+  }
+  c.lineCap = 'round';
+  for (const [k, p] of P.b) { c.globalAlpha = (k >> 7 & 31) / 14 * .3; c.lineWidth = 2.6; c.stroke(p); }
+  for (const [k, p] of P.d) { c.globalAlpha = (k >> 7 & 31) / 14 * .3; c.fill(p); }
+  c.globalAlpha = 1;
+});
+$$('[data-bar]').forEach(cv => {
+  const [v, av] = cv.dataset.bar.split(',').map(Number);
+  scene(cv, (c, w, h, t, o, age) => {
+    const x1 = w * v / 100 * (1 - (1 - clamp(age / 1.4)) ** 3);
+    c.save(); c.beginPath(); c.rect(0, 0, x1, h); c.clip();
+    for (let x = 5; x < x1 + 8; x += 11) {
+      pen.put(4, x, 6, 11.5, 0, x / w * 1.1, .8, 2.2);
+      pen.put(1, x - 2, 16.5, 10, .25, x / w * 1.1, .9, 2.2);
+    }
+    pen.flush(c); c.restore();
+    for (let x = x1 + 10; x < w; x += 15) for (const y of [6, 16]) pen.put(0, x, y, 8, 0, .5, .45, 1.3);
+    pen.flush(c);
+    c.fillStyle = '#ef3658'; c.fillRect(x1 - 3, 0, 3, h);
+    const m = w * av / 100; c.fillStyle = '#1a1014'; c.fillRect(m - 1, 0, 2, h);
+    c.beginPath(); c.moveTo(m - 5, 0); c.lineTo(m + 5, 0); c.lineTo(m, 6); c.fill();
+  }, { hv: { R: 34, push: 3 } });
+});
+$$('[data-tone]').forEach((cv, i) => scene(cv, (c, w, h, t) => {
+  const s = t * .5 + i, k = i === 0 ? [3, 4, 0] : [5, 0, 1], K = k[Math.floor(s / 2) % 3], P = new Pen();
+  P.put(K, 20, 20, K === 5 ? 17 : 27, Math.sin(t * 1.2 + i) * .12, 0, 1, 3);
+  c.strokeStyle = c.fillStyle = '#ffd8cc'; c.lineCap = 'round'; c.lineWidth = 3;
+  c.globalAlpha = Math.min(1, Math.sin((s % 2) / 2 * PI) * 5);
+  for (const p of P.b.values()) c.stroke(p);
+  for (const p of P.d.values()) c.fill(p);
+  c.globalAlpha = 1;
+}));
 
+/* đồng hồ & thời tiết Tuy An, Phú Yên (tự động fallback thanh lịch khi offline) */
+function updateClock() {
+  const d = new Date(), hh = String(d.getHours()).padStart(2, '0'), mm = String(d.getMinutes()).padStart(2, '0');
+  const el = $('#wxTime'); if (el) el.textContent = `${hh}:${mm}`;
+}
+updateClock(); setInterval(updateClock, 30000);
+if (navigator.onLine) {
+  fetch('https://api.openweathermap.org/data/2.5/weather?id=1563281&appid=fdfdbdf385c8033f3735401485208894')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (!d || !d.main) return;
+      const temp = (d.main.temp - 273.15).toFixed(1);
+      $('#wxTemp').textContent = `${temp}°C`;
+      const cond = d.weather && d.weather[0] ? d.weather[0].main : '';
+      const mapCond = { Clear: 'Trời quang đãng', Clouds: 'Có mây nhẹ', Rain: 'Có mưa nhẹ', Drizzle: 'Mưa phùn', Thunderstorm: 'Có dông' };
+      $('#wxCond').textContent = `${mapCond[cond] || cond || 'Dễ chịu'} · Gió biển Tuy An`;
+    }).catch(() => {});
+}
 
-                minutes = minutes < 10 ? "0" + minutes : minutes;
-                seconds = seconds < 10 ? "0" + seconds : seconds;
-                gio = gio < 10 ? "0" + gio : gio;
-                ngay = ngay < 10 ? "0" + ngay : ngay;
-                display.textContent =ngay + " Days " + gio + " Hours " + minutes + " Minutes " + seconds +" Seconds";
+/* ================= 7. SƠ ĐỒ GÓC NHỎ ================= */
+scene($('#ct'), (c, w, h, t) => {
+  const box = $('#ct').getBoundingClientRect(), cards = $$('.tr li'), cx = w / 2;
+  cards.forEach((li, n) => {
+    const r = li.getBoundingClientRect(), tx = r.left - box.left + r.width / 2, ty = r.top - box.top;
+    const f = (t * .3 + n * .27) % 1.25, dir = tx < cx, len = Math.hypot(tx - cx, ty), m = Math.max(8, Math.round(len / 12));
+    for (let i = 1; i < m; i++) {
+      const u = i / m, x = mix(cx, tx, u), y = 2 + (ty - 4) * (1 - Math.sqrt(Math.max(0, 1 - u * u * .96))) * 1.02;
+      const hot = Math.exp(-(((u - f) / .13) ** 2));
+      for (const o of [0, 10.5]) pen.put(dir ? (i % 7 === 3 ? 1 : 6) : (i % 7 === 3 ? 1 : 0), x, Math.round((y + o) / 10.5) * 10.5, 10.5, dir ? -.18 : .12 + (u > .8 ? .5 : 0), .5 + .4 * (n / 3), .38 + .55 * hot - u * .06, 2.2);
+    }
+    for (const i of [0, 1]) for (const j of [0, 1]) pen.put(5, tx - 4 + i * 11, ty - 12 + j * 11, 10, 0, .95, 1);
+  });
+  pen.flush(c);
+});
 
-                if (--timer < 0) {
-                    timer = 0;
-                }
-            }, 1000);
-        };
+/* ================= 9. CTA TƯƠNG TÁC CON TRỎ ================= */
+const ckb = $('.ca .k'), cta = { x: null, y: 0, tx: null, ty: 0 };
+ckb.addEventListener('pointermove', e => { const r = ckb.getBoundingClientRect(); cta.tx = e.clientX - r.left; cta.ty = e.clientY - r.top; });
+ckb.addEventListener('pointerleave', () => cta.tx = null);
+scene($('#ck'), (c, w, h, t) => {
+  const gx = cta.tx ?? w * (.62 + .03 * Math.sin(t * .3)), gy = cta.tx == null ? h * (.66 + .05 * Math.cos(t * .4)) : cta.ty;
+  if (cta.x == null) { cta.x = gx; cta.y = gy; }
+  cta.x = mix(cta.x, gx, .06); cta.y = mix(cta.y, gy, .06);
+  const b = $('#ck').getBoundingClientRect();
+  const hole = $$('h2,p,.ca-btn', ckb).map(e => {
+    const r = e.getBoundingClientRect();
+    return [r.left - b.left - 20, r.top - b.top - (e.tagName === 'BUTTON' ? 8 : 12), r.right - b.left + 20, r.bottom - b.top + 8];
+  });
+  for (let y = 9; y < h; y += 15) for (let x = 12; x < w; x += 15) {
+    if (hole.some(q => x > q[0] && x < q[2] && y > q[1] && y < q[3])) continue;
+    const dx = x - cta.x, dy = y - cta.y, r = Math.hypot(dx, dy); if (r < 18) continue;
+    const ring = ((r - t * 26) % 156 + 156) % 156;
+    const e = clamp(1.12 - Math.hypot((x - w / 2) / (w / 2), (y - h / 2) / (h * .95)));
+    const al = e * clamp(1.15 - r / (w * .62)), dot = ring < 17 && r > 40;
+    pen.put(dot ? 5 : 0, x, y, dot ? 12.5 : 10, dot ? Math.atan2(dy, dx) + .6 : Math.atan2(dy, dx), .55 + .35 * (1 - r / w) * (dx > 0 ? 1 : .7), clamp(al * (dot ? 1.3 : .85)), 2.2);
+  }
+  if (!hole.some(q => cta.x > q[0] && cta.x < q[2] && cta.y > q[1] && cta.y < q[3])) pen.put(5, cta.x, cta.y, 34, 0, 1, 1);
+  pen.flush(c);
+}, { hv: null });
 
-        window.onload = function () {
-            var d = new Date();
-            var n = d.toString();
-            
-            var day = n.slice(8,10);
-            var hours = n.slice(16,18);
-            var minute = n.slice(19,21);
-            var secon = n.slice(22,24);
-            var fiveMinutes = 60 * 5;
-            var day1 = 26-day;
-            var hours1 = 20-hours;
-            var minute1 = 30 - minute;
-            var secon1 = 59 - secon;
-            var minhdem = day1*24*60*60+hours1*60*60+minute1*60+secon1;
+/* ================= CUỘN, MENU & MODAL ================= */
+function onScroll() {
+  const vh = innerHeight; mfScroll(vh);
+  const m = mp.getBoundingClientRect(); mapP = clamp(-m.top / Math.max(1, m.height - vh));
+  const [top, len] = span(); setAct(clamp(Math.floor(-top / len * lis.length), 0, lis.length - 1));
+}
+addEventListener('scroll', onScroll, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
 
-            display = document.querySelector('#time');
-            startTimer(minhdem, display);
-        };
-  </script>
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('on'), io.unobserve(e.target))), { rootMargin: '0px 0px -8% 0px' });
+$$('.rv').forEach(e => io.observe(e));
+document.fonts && document.fonts.ready.then(() => { mfPts = null; if (heroO) layWords(heroO); onScroll(); kick(); });
 
+const dds = $$('.dd'), bg = $('.bg'), mm = $('.mm');
+const shut = x => dds.forEach(d => { if (d !== x) { $('button', d).setAttribute('aria-expanded', 'false'); $('.pn', d).hidden = true; } });
+dds.forEach(d => $('button', d).addEventListener('click', () => {
+  const p = $('.pn', d); shut(d); p.hidden = !p.hidden; $('button', d).setAttribute('aria-expanded', String(!p.hidden));
+}));
+bg.addEventListener('click', () => { mm.hidden = !mm.hidden; bg.setAttribute('aria-expanded', String(!mm.hidden)); });
+$$('.mm a').forEach(a => a.addEventListener('click', () => { mm.hidden = true; bg.setAttribute('aria-expanded', 'false'); }));
+
+/* Modal CV & Cà phê */
+const modal = $('#cvModal'), mdTabs = $$('[data-tab]', modal), mdPanes = $$('[data-pane]', modal);
+function switchTab(name) {
+  mdTabs.forEach(b => { const on = b.dataset.tab === name; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
+  mdPanes.forEach(p => { p.hidden = p.dataset.pane !== name; });
+}
+function openModal(tab = 'cv') {
+  switchTab(tab); modal.hidden = false; mm.hidden = true; bg.setAttribute('aria-expanded', 'false'); shut();
+  $('#mdClose').focus();
+}
+function closeModal() { modal.hidden = true; }
+$$('[data-open-modal]').forEach(el => el.addEventListener('click', () => openModal(el.dataset.openModal)));
+mdTabs.forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+$('#mdClose').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+
+document.addEventListener('click', e => { if (!e.target.closest('.hd')) { shut(); mm.hidden = true; bg.setAttribute('aria-expanded', 'false'); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { shut(); mm.hidden = true; bg.setAttribute('aria-expanded', 'false'); closeModal(); } });
+kick();
+})();
+</script>
 </body>
-
 </html>
