@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://www.ndnminh.com">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:image" content="https://ndnminh.com/img/bg-img/b1.jpg">
-<meta property="og:description" content="Nguyễn Đinh Nhật Minh — AI Engineer & Fullstack Software Engineer, Thạc sĩ KHMT 2026. Nơi lưu dự án, nghiên cứu AI và những trang viết chậm.">
+<meta property="og:description" content="Nguyễn Đinh Nhật Minh — AI Engineer & Fullstack Software Engineer, Thạc sĩ KHMT 2026. Dự án, kinh nghiệm và ghi chép về AI.">
 <link rel="icon" href="img/core-img/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,7 +96,7 @@ h2{font-weight:600;font-size:48px;line-height:54px;letter-spacing:-.025em}
 .ht-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:5px 12px 5px 7px;border-radius:99px;background:#fff4f1;border:1px solid #ffdcd2;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#c4284a}
 .ht-tag svg{width:16px;height:16px;flex:none}
 h1{font-weight:600;font-size:50px;line-height:56.5px;letter-spacing:-.035em}
-h1 span{display:block}
+h1 span{display:block;text-wrap:balance}
 h1 br{display:none}
 h1 span+span{color:var(--rose)}
 .ht>p:last-child{margin-top:14px;font-size:16px;line-height:24.5px;color:var(--slate);max-width:520px}
@@ -170,12 +170,12 @@ h1 span+span{color:var(--rose)}
 .cp ul{border-left:2px solid var(--ink)}
 .cp li{position:relative;padding:0 10px 0 22px}
 .cp li::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;background:#e3dfe0}
-.cp li h3 button{display:block;width:100%;text-align:left;font-weight:600;font-size:27px;line-height:58px;letter-spacing:-.026em;color:#b1a9ac;transition:color .2s}
+.cp li h3 button{display:block;width:100%;text-align:left;font-weight:600;font-size:27px;line-height:34px;padding-block:12px;letter-spacing:-.026em;color:#b1a9ac;transition:color .2s}
 .cp li h3 button:hover{color:var(--mute)}
 .cp li .o{display:none}
 .cp li.on{padding-block:14px}
 .cp li.on::before{width:3px;background:linear-gradient(#ff8e61,#ff5c77)}
-.cp li.on h3 button{font-weight:600;font-size:36px;line-height:46px;letter-spacing:-.025em;color:var(--ink);padding-left:6px;margin-bottom:8px}
+.cp li.on h3 button{font-weight:600;font-size:36px;line-height:46px;letter-spacing:-.025em;color:var(--ink);padding:0 0 0 6px;margin-bottom:8px}
 .cp li.on .o{display:block}
 .cp .o>p{font-size:17.5px;line-height:26.5px;max-width:610px;color:var(--ink)}
 .cp .ex{display:block;margin-top:13px;font-size:11.5px;line-height:18px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c4284a}
@@ -301,12 +301,22 @@ h1 span+span{color:var(--rose)}
 .md-soc a:hover{background:#efe7e3}
 
 /* ===== RESPONSIVE ===== */
+@media(min-width:1024px) and (max-height:880px){
+  .cp .st{padding-top:72px}
+  .cp h2{margin-bottom:8px}
+  .cp li h3 button{font-size:23px;line-height:30px;padding-block:9px}
+  .cp li.on{padding-block:10px}
+  .cp li.on h3 button{font-size:29px;line-height:36px;padding-block:0;margin-bottom:6px}
+  .cp .o>p{font-size:16px;line-height:24.5px}
+  .cp .md{margin-top:10px;padding-top:10px}
+}
 @media(max-width:1180px) and (min-width:1024px){
   h1{font-size:40px;line-height:47px}
   .ht{width:500px}
 }
 @media(max-width:1280px){
-  .cp .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+  .cp .g{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+  .cp li.on h3 button{font-size:31px;line-height:38px}
   .c5,.c4{grid-column:span 8}
   .bt .tp,.bl{grid-column:span 12}
   .qt,.wx{grid-column:span 8}
@@ -485,7 +495,7 @@ h1 span+span{color:var(--rose)}
 
   <div class="mm" hidden>
     <p>Hành trình</p>
-    <a href="#hanh-trinh">Bản đồ chặng đường</a>
+    <a href="#hanh-trinh">Hành trình</a>
     <a href="#du-an">Kinh nghiệm &amp; Đồ án</a>
     <a href="#nang-luc">Dấu ấn &amp; Năng lực</a>
     <a href="#hoi-dap">Hỏi đáp nhanh</a>
@@ -513,23 +523,23 @@ h1 span+span{color:var(--rose)}
       <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" fill="#f2415f"/><circle cx="10" cy="10" r="8" stroke="#ff8e61" stroke-width="1.6" stroke-dasharray="2.5 2.5"/></svg>
       Nguyễn Đinh Nhật Minh · AI &amp; Fullstack Engineer
     </p>
-    <h1><span>Góc nhỏ của Minh,</span><span>nơi AI &amp; code gặp đời sống</span></h1>
-    <p>AI Engineer tại VinSmart Future và Fullstack Software Engineer với hơn 5 năm xây dựng sản phẩm đầu cuối (React, Python, .NET, gRPC, LLM). Thạc sĩ Khoa học Máy tính tại ĐH Khoa học Tự nhiên TP.HCM (2026), sinh ra ở Tuy An, Phú Yên.</p>
+    <h1><span>Chào bạn, mình là Minh.</span><span>Mình làm AI và phần mềm.</span></h1>
+    <p>Hiện là AI Engineer ở VinSmart Future, làm embedding, reranking và tool calling cho trợ lý giọng nói trên ô tô. Trước đó hơn 5 năm làm fullstack với React, Python, .NET và gRPC. Thạc sĩ KHMT, ĐH Khoa học Tự nhiên TP.HCM (2026). Quê Tuy An, Phú Yên.</p>
   </div>
 
   <div class="hc">
     <div class="pl" role="group" aria-label="Ba mảng chuyện của Minh">
-      <button class="on" type="button" aria-pressed="true">AI &amp; LLM</button>
-      <button type="button" aria-pressed="false">Fullstack &amp; Nghiên cứu</button>
-      <button type="button" aria-pressed="false">Góc sống chậm</button>
+      <button class="on" type="button" aria-pressed="true">Về Minh</button>
+      <button type="button" aria-pressed="false">AI &amp; LLM</button>
+      <button type="button" aria-pressed="false">Sản phẩm &amp; ghi chép</button>
     </div>
-    <p id="hcap"><span class="d"><strong>mimi</strong>: Biệt danh thân quen và góc nhỏ trên mạng của Nhật Minh — nơi lưu dự án AI, phần mềm và những điều dễ thương.</span></p>
+    <p id="hcap"><span class="d"><strong>mimi</strong>: Biệt danh của mình, cũng là tên trang này. Ở đây có dự án, ghi chép và vài công cụ tự làm.</span></p>
     <div class="hp">
       <button class="s" type="button" aria-label="Chữ: mimi"><i></i></button>
+      <button class="s" type="button" aria-label="Chữ: phú yên"><i></i></button>
       <button class="s" type="button" aria-label="Chữ: tối ưu"><i></i></button>
       <button class="s" type="button" aria-label="Chữ: suy luận"><i></i></button>
       <button class="s" type="button" aria-label="Chữ: thấu hiểu"><i></i></button>
-      <button class="s" type="button" aria-label="Chữ: phú yên"><i></i></button>
       <button class="s" type="button" aria-label="Chữ: ghi chép"><i></i></button>
       <button class="pz" type="button" aria-label="Tạm dừng">
         <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M1 .5h2.8v9H1zM6.2.5H9v9H6.2z"/></svg>
@@ -543,8 +553,8 @@ h1 span+span{color:var(--rose)}
   <div class="mpin">
     <canvas id="cg" aria-hidden="true"></canvas>
     <div class="x">
-      <p class="a">Mình tin công nghệ hay nhất là thứ đủ vững để chạy thật và đủ tinh tế để đứng lùi lại nhường chỗ cho con người. Từ backend bền bỉ, mô hình AI biết suy luận an toàn đến một góc nhỏ đủ yên để đọc chậm và chia sẻ những điều đáng giá.</p>
-      <p class="b"><canvas id="cr" aria-hidden="true"></canvas><span>Code cho vững tay,</span><span>sống cho trọn ngày</span></p>
+      <p class="a">Mình thích làm những thứ chạy được thật: backend không sập lúc nửa đêm, mô hình AI trả lời đủ nhanh và biết dừng lại hỏi khi chưa chắc. Phần còn lại của trang là những gì mình đã làm, đang học và ghi lại.</p>
+      <p class="b"><canvas id="cr" aria-hidden="true"></canvas><span>Làm cho chạy được,</span><span>rồi làm cho tốt hơn.</span></p>
     </div>
   </div>
 </section>
@@ -552,22 +562,22 @@ h1 span+span{color:var(--rose)}
 <!-- ===== 3. BA ĐIỀU THEO ĐUỔI ===== -->
 <section class="wy">
   <div class="w">
-    <h2 class="rv">Ba điều mình luôn giữ trên đường làm nghề</h2>
+    <h2 class="rv">Ba thứ chiếm phần lớn thời gian của mình</h2>
     <ul>
       <li class="rv">
         <canvas data-why="0" aria-hidden="true"></canvas>
-        <h3>Kỹ thuật Fullstack bền bỉ</h3>
-        <p>Hơn 5 năm đưa sản phẩm lên production với React, Angular, Python, .NET, gRPC, Microservices và Kafka — qua các hệ thống tài chính, bán lẻ, viễn thông và tuyển dụng.</p>
+        <h3>Phần mềm, từ đầu đến cuối</h3>
+        <p>Hơn 5 năm viết React, Angular, Python, .NET, gRPC, microservices và Kafka cho các hệ thống tài chính, bán lẻ, viễn thông và tuyển dụng.</p>
       </li>
       <li class="rv">
         <canvas data-why="1" aria-hidden="true"></canvas>
-        <h3>AI thực chiến từ nền tảng</h3>
-        <p>Thạc sĩ Khoa học Máy tính (2026) với trải nghiệm thực tế từ Reasoning Embedding, Reranking, Tool Calling, RAG, MCP đến SFT &amp; GRPO trên hạ tầng GPU L40S/H100.</p>
+        <h3>AI đưa vào sản phẩm</h3>
+        <p>Embedding, reranking, tool calling, RAG, MCP; huấn luyện SFT và GRPO trên GPU L40S/H100. Phần nghiên cứu nằm trong luận văn thạc sĩ năm 2026.</p>
       </li>
       <li class="rv">
         <canvas data-why="2" aria-hidden="true"></canvas>
-        <h3>Giữ một góc nhìn chậm rãi</h3>
-        <p>Ngoài bàn phím là cà phê, âm nhạc, nhiếp ảnh, các công cụ nhỏ tự dựng và blog lưu lại những cuộc trò chuyện thú vị cùng các mô hình ngôn ngữ.</p>
+        <h3>Ngoài giờ làm</h3>
+        <p>Cà phê, nghe nhạc, chụp ảnh, viết mấy công cụ nhỏ cho vui, và một blog lưu lại vài cuộc trò chuyện với các mô hình ngôn ngữ.</p>
       </li>
     </ul>
   </div>
@@ -577,25 +587,25 @@ h1 span+span{color:var(--rose)}
 <section class="mp" id="hanh-trinh">
   <div class="st">
     <canvas id="cf" aria-hidden="true"></canvas>
-    <h2>Từ biển xanh Phú Yên,<br> <em>đến hành trình AI &amp; phần mềm tại Sài Gòn</em></h2>
-    <p>Mỗi chặng đường từ trung học, đại học, hơn 5 năm làm sản phẩm Fullstack đến Thạc sĩ KHMT và AI Engineer hôm nay đều để lại dấu ấn riêng.</p>
+    <h2>Từ Tuy An, Phú Yên<br> <em>đến AI &amp; phần mềm ở Sài Gòn</em></h2>
+    <p>Mười năm gói gọn: cấp ba ở quê, đại học ở TP.HCM, hơn 5 năm làm fullstack, rồi học thạc sĩ và chuyển hẳn sang AI.</p>
     <div class="mb">
       <canvas id="cm" aria-hidden="true"></canvas>
       <div class="lb r" style="left:31.5%;top:8.5%"><em>2016 – 2020</em><b>ĐH Tôn Đức Thắng</b><span>Cử nhân Khoa học Máy tính · TP.HCM</span></div>
       <div class="lb r" style="left:29.5%;top:36.0%"><em>07/2019 – 12/2020</em><b>NewAI</b><span>Software Developer · Smart CV (NLP &amp; Nuxt.js)</span></div>
       <div class="lb r" style="left:31.5%;top:62.5%"><em>01/2021 – 09/2025</em><b>FPT Telecom (ISC)</b><span>Fullstack · Python, .NET, gRPC, ETL &amp; BI</span></div>
-      <div class="lb" style="left:72.0%;top:8.5%"><em>2013 – 2016</em><b>THPT Trần Phú · Tuy An</b><span>Phú Yên · Quê nhà nắng gió</span></div>
-      <div class="lb" style="left:74.0%;top:35.0%"><em>10/2025 – 07/2026</em><b>Con Cưng</b><span>Address Autocomplete (-50% API) · E-Voucher</span></div>
-      <div class="lb" style="left:72.0%;top:59.5%"><em>08/2026 – Nay · M.Sc. 2026</em><b>VinSmart Future · ĐH KHTN</b><span>AI Engineer · Embedding, Tool Calling &amp; Thạc sĩ KHMT</span></div>
-      <div class="lb v c" style="left:47.5%;top:84.5%"><b>TP.HCM · Phú Yên</b><span>Hai toạ độ gắn bó nhất của Minh</span></div>
+      <div class="lb" style="left:72.0%;top:8.5%"><em>2013 – 2016</em><b>THPT Trần Phú · Tuy An</b><span>Tuy An, Phú Yên · Quê nhà</span></div>
+      <div class="lb" style="left:74.0%;top:35.0%"><em>10/2025 – 07/2026</em><b>Con Cưng</b><span>Gợi ý địa chỉ (-50% chi phí API)</span></div>
+      <div class="lb" style="left:72.0%;top:59.5%"><em>08/2026 – Nay · M.Sc. 2026</em><b>VinSmart Future · ĐH KHTN</b><span>AI Engineer · Thạc sĩ KHMT</span></div>
+      <div class="lb v c" style="left:47.5%;top:84.5%"><b>TP.HCM · Phú Yên</b><span>Nơi làm việc và quê nhà</span></div>
       <div class="lb q" style="left:55.5%;top:49.0%">Quần đảo Hoàng Sa (Việt Nam)</div>
       <div class="lb q" style="left:64.5%;top:77.5%">Quần đảo Trường Sa (Việt Nam)</div>
     </div>
     <ul class="ml">
-      <li><b>TP.HCM &amp; Phú Yên</b><span>Hai toạ độ gắn bó nhất của Minh</span></li>
+      <li><b>TP.HCM &amp; Phú Yên</b><span>Nơi làm việc và quê nhà</span></li>
       <li><b>VinSmart Future (08/2026–Nay)</b><span>AI Engineer · Embedding &amp; Tool Calling</span></li>
       <li><b>ĐH KHTN · ĐHQG TP.HCM (2026)</b><span>Thạc sĩ Khoa học Máy tính · Multimodal AI</span></li>
-      <li><b>Con Cưng (10/2025–07/2026)</b><span>Address Autocomplete (-50% API) · E-Voucher</span></li>
+      <li><b>Con Cưng (10/2025–07/2026)</b><span>Gợi ý địa chỉ (-50% chi phí API) · E-Voucher</span></li>
       <li><b>FPT Telecom · ISC (2021–2025)</b><span>Fullstack · Python, .NET, gRPC &amp; Marketing</span></li>
       <li><b>NewAI &amp; ĐH Tôn Đức Thắng</b><span>Smart CV NLP · Cử nhân KHMT (2016–2020)</span></li>
     </ul>
@@ -608,64 +618,64 @@ h1 span+span{color:var(--rose)}
     <div class="w" style="width:100%">
       <div class="g">
         <div>
-          <h2>Kinh nghiệm &amp; Nghiên cứu nổi bật</h2>
+          <h2>Kinh nghiệm &amp; nghiên cứu</h2>
           <ul>
             <li class="on">
-              <h3><button type="button" aria-expanded="true">AI Engineer tại VinSmart Future</button></h3>
+              <h3><button type="button" aria-expanded="true">AI Engineer · VinSmart Future</button></h3>
               <div class="o">
-                <p>Từ tháng 08/2026, mình phát triển mô hình Reasoning Embedding &amp; Reranking cho truy xuất suy luận nhiều bước và mô hình LLM Tool Calling gọn nhẹ cho trợ lý giọng nói trên xe hơi.</p>
-                <span class="ex">Điểm nhấn kỹ thuật</span>
-                <p class="q">“Đạt ≤50 ms P90 embedding và ≤100 ms P90 reranking trên L40S/H100; thiết kế vehicle-control planner tiếng Việt đa ý định kèm lớp xác nhận an toàn.”</p>
-                <p class="r">Benchmark vLLM, TensorRT, TEI (FP16/FP8), xây pipeline sinh dữ liệu theo persona và đánh giá Tool Calling trên BFCL (v3/v4) &amp; τ²-bench.</p>
+                <p>Từ 08/2026. Mình làm mô hình reasoning embedding và reranking cho truy xuất nhiều bước, cùng một mô hình LLM tool calling cỡ nhỏ cho trợ lý giọng nói trên ô tô.</p>
+                <span class="ex">Kết quả</span>
+                <p class="q">Embedding ≤50 ms, reranking ≤100 ms (P90) trên L40S/H100. Bộ lập kế hoạch điều khiển xe hiểu câu tiếng Việt nhiều ý định và hỏi xác nhận trước thao tác nhạy cảm.</p>
+                <p class="r">Benchmark vLLM, TensorRT, TEI (FP16/FP8); sinh dữ liệu theo persona; đánh giá trên BFCL v3/v4 và τ²-bench.</p>
                 <div class="md">
                   <div>
                     <p><code>vLLM</code> <code>TensorRT</code> <code>TEI</code> <code>FP8</code> <code>Tool Calling</code> <code>BFCL</code> <code>τ²-bench</code></p>
-                    <p>Reasoning Retrieval, In-Car Voice Assistant &amp; High-Concurrency LLM Serving.</p>
+                    <p>Reasoning retrieval · Trợ lý giọng nói trên xe · LLM serving tải cao</p>
                   </div>
                 </div>
               </div>
             </li>
             <li>
-              <h3><button type="button" aria-expanded="false">Luận văn Thạc sĩ · Multimodal AI (2026)</button></h3>
+              <h3><button type="button" aria-expanded="false">Luận văn Thạc sĩ · Multimodal AI</button></h3>
               <div class="o">
-                <p>Bảo vệ năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM) với đề tài <strong>Multimodal Hate Speech Detection</strong>: thiết kế pipeline phân loại giải thích được từ ảnh sang mô tả VLM, suy luận Chain-of-Thought rồi phân loại.</p>
-                <span class="ex">Phương pháp huấn luyện</span>
-                <p class="q">“Tạo tập chưng cất CoT từ Claude Opus, fine-tune Qwen 2.5 qua SFT và căn chỉnh hậu huấn luyện bằng GRPO.”</p>
-                <p class="r">Nâng cao đồng thời chất lượng lập luận giải thích lẫn độ chính xác phát hiện nội dung đa phương thức.</p>
+                <p>Bảo vệ năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM). Đề tài <strong>Multimodal Hate Speech Detection</strong>: ảnh → VLM mô tả → LLM suy luận chain-of-thought → phân loại, để mô hình vừa đoán đúng vừa giải thích được vì sao.</p>
+                <span class="ex">Cách làm</span>
+                <p class="q">Chưng cất dữ liệu CoT từ Claude Opus, fine-tune Qwen 2.5 bằng SFT, sau đó căn chỉnh thêm bằng GRPO.</p>
+                <p class="r">Cải thiện cả độ chính xác lẫn chất lượng lời giải thích.</p>
                 <div class="md">
                   <div>
                     <p><code>Qwen 2.5</code> <code>Claude Opus</code> <code>VLM</code> <code>CoT Distillation</code> <code>SFT</code> <code>GRPO</code> <code>LoRA</code></p>
-                    <p>Thạc sĩ Khoa học Máy tính · ĐH Khoa học Tự nhiên, ĐHQG TP.HCM.</p>
+                    <p>Thạc sĩ KHMT · ĐH Khoa học Tự nhiên, ĐHQG TP.HCM</p>
                   </div>
                 </div>
               </div>
             </li>
             <li>
-              <h3><button type="button" aria-expanded="false">Software Developer tại Con Cưng</button></h3>
+              <h3><button type="button" aria-expanded="false">Software Developer · Con Cưng</button></h3>
               <div class="o">
-                <p>Giai đoạn 10/2025 – 07/2026, mình thiết kế và xây dựng dịch vụ gợi ý địa chỉ nội bộ thay thế Google Maps API, giảm 50% chi phí API bên thứ ba và mở rộng hệ thống ví E-Voucher.</p>
-                <span class="ex">Tác động thực tế</span>
-                <p class="q">“Nâng cấp dữ liệu sang mô hình đơn vị hành chính 2 cấp sau cải cách 2025 và tự động hoá luồng crawl – chuẩn hoá liên tục bằng n8n.”</p>
-                <p class="r">Hỗ trợ đồng thời voucher cá nhân và gói voucher theo hạng hội viên trên nền tảng bán lẻ.</p>
+                <p>10/2025 – 07/2026. Mình làm dịch vụ gợi ý địa chỉ nội bộ thay cho Google Maps API, giảm 50% chi phí API bên ngoài, và mở rộng hệ thống ví E-Voucher.</p>
+                <span class="ex">Chi tiết</span>
+                <p class="q">Chuyển dữ liệu sang mô hình hành chính 2 cấp sau cải cách 2025; crawl và chuẩn hoá tự động bằng n8n.</p>
+                <p class="r">Ví hỗ trợ cả voucher cá nhân lẫn gói voucher theo hạng thành viên.</p>
                 <div class="md">
                   <div>
                     <p><code>Address Autocomplete</code> <code>n8n</code> <code>E-Voucher Wallet</code> <code>Python</code> <code>.NET</code> <code>REST API</code></p>
-                    <p>Hệ thống dữ liệu địa chỉ nội bộ &amp; dịch vụ bán lẻ quy mô lớn.</p>
+                    <p>Dữ liệu địa chỉ nội bộ · Dịch vụ bán lẻ</p>
                   </div>
                 </div>
               </div>
             </li>
             <li>
-              <h3><button type="button" aria-expanded="false">Fullstack tại FPT Telecom (ISC) &amp; NewAI</button></h3>
+              <h3><button type="button" aria-expanded="false">Fullstack · FPT Telecom &amp; NewAI</button></h3>
               <div class="o">
-                <p>Gần 5 năm tại FPT Telecom (01/2021 – 09/2025) xây nền tảng quản lý tài chính (hoá đơn, thanh toán, ETL &amp; BI) và Marketing Automation tích hợp Facebook Ads &amp; Zalo OA; trước đó tại NewAI (2019–2020) làm Smart CV NLP &amp; Nuxt.js.</p>
-                <span class="ex">Nền tảng đầu cuối</span>
-                <p class="q">“Từ API Python, .NET, gRPC phục vụ kế toán và BI đến hệ thống NLP xếp hạng CV theo mô tả công việc.”</p>
-                <p class="r">Rèn nền móng vững vàng về Microservices, Apache Kafka, phân khúc chiến dịch đa kênh và tích hợp mô hình vào sản phẩm thật.</p>
+                <p>Ở FPT Telecom (01/2021 – 09/2025), mình làm nền tảng quản lý tài chính (hoá đơn, thanh toán, ETL, BI) và marketing automation nối với Facebook Ads, Zalo OA. Trước đó ở NewAI (2019 – 2020), làm Smart CV bằng NLP và Nuxt.js.</p>
+                <span class="ex">Những gì đã làm</span>
+                <p class="q">API Python, .NET, gRPC cho kế toán và BI; hệ thống NLP xếp hạng CV theo mô tả công việc.</p>
+                <p class="r">Nơi mình học microservices, Kafka và cách đưa một hệ thống từ bản nháp lên production.</p>
                 <div class="md">
                   <div>
                     <p><code>React</code> <code>Angular</code> <code>Nuxt.js</code> <code>Python</code> <code>.NET</code> <code>gRPC</code> <code>Kafka</code> <code>SQL</code></p>
-                    <p>Hơn 6 năm tích luỹ kinh nghiệm thực chiến từ tuyển dụng, viễn thông đến dữ liệu tài chính.</p>
+                    <p>Tuyển dụng · Viễn thông · Dữ liệu tài chính</p>
                   </div>
                 </div>
               </div>
@@ -681,19 +691,19 @@ h1 span+span{color:var(--rose)}
 <!-- ===== 6. DẤU ẤN & NĂNG LỰC (BENTO GRID) ===== -->
 <section class="rs" id="nang-luc">
   <div class="w">
-    <h2 class="rv">Vài con số thật và dấu ấn qua từng chặng đường</h2>
-    <p class="rv">Tóm lược những kết quả đo lường được từ công việc AI Engineer, kỹ sư Fullstack, nghiên cứu Thạc sĩ và nhịp sống hằng ngày.</p>
+    <h2 class="rv">Một vài con số</h2>
+    <p class="rv">Kết quả đo được từ công việc và luận văn, cộng thêm vài thứ không đo được.</p>
 
     <div class="bt">
       <div class="tp c6 r1">
         <canvas id="cx" aria-hidden="true"></canvas>
         <p class="n">5+ năm</p>
-        <p>kinh nghiệm production xây dựng hệ thống đầu cuối — từ Fullstack doanh nghiệp đến AI &amp; LLM thực chiến</p>
+        <p>làm sản phẩm chạy production, từ hệ thống doanh nghiệp đến AI &amp; LLM</p>
       </div>
 
       <div class="sco c5 r1">
         <p class="n">≤50 ms</p>
-        <p class="t">độ trễ P90 cho mô hình Reasoning Embedding (≤100 ms Reranking) dưới tải đồng thời cao</p>
+        <p class="t">độ trễ P90 của mô hình embedding (reranking ≤100 ms) khi tải đồng thời cao</p>
         <div class="br">
           <canvas data-bar="92,64" aria-hidden="true"></canvas>
           <em>vLLM · TensorRT · TEI · FP16 / FP8</em>
@@ -703,7 +713,7 @@ h1 span+span{color:var(--rose)}
 
       <div class="bl c7 r1">
         <p class="n">M.Sc. 2026</p>
-        <p class="t">Thạc sĩ Khoa học Máy tính, ĐH Khoa học Tự nhiên (ĐHQG TP.HCM) — Multimodal Hate Speech Detection</p>
+        <p class="t">Thạc sĩ KHMT, ĐH Khoa học Tự nhiên (ĐHQG TP.HCM). Luận văn về phát hiện hate speech đa phương thức.</p>
         <ul>
           <li><code>Qwen 2.5</code></li>
           <li><code>SFT · GRPO</code></li>
@@ -715,12 +725,12 @@ h1 span+span{color:var(--rose)}
       <div class="qt c6 r1 a">
         <canvas data-tone="0" aria-hidden="true"></canvas>
         <blockquote>“Nhìn đời tỉnh táo mà không cay nghiệt, tử tế mà không tự bỏ rơi mình.”</blockquote>
-        <span>Góc đọc yêu thích · My Blog</span>
+        <span>Trích từ một bài trên blog</span>
       </div>
 
       <div class="sco c4">
         <p class="n">-50%</p>
-        <p class="t">chi phí Google Maps API nhờ tự xây Address Autocomplete 2 cấp</p>
+        <p class="t">chi phí Google Maps API sau khi tự làm dịch vụ gợi ý địa chỉ</p>
         <div class="br">
           <canvas data-bar="86,50" aria-hidden="true"></canvas>
           <em>n8n · Crawl &amp; chuẩn hoá tự động</em>
@@ -730,17 +740,17 @@ h1 span+span{color:var(--rose)}
 
       <div class="sco c4">
         <p class="n">BFCL</p>
-        <p class="t">đánh giá v3/v4 &amp; τ²-bench cho LLM Tool Calling trên xe hơi</p>
+        <p class="t">v3/v4 và τ²-bench để đo tool calling của trợ lý trên xe</p>
         <div class="br">
           <canvas data-bar="90,66" aria-hidden="true"></canvas>
-          <em>Tiếng Việt đa ý định · Safety Gate</em>
+          <em>Tiếng Việt nhiều ý định · Xác nhận an toàn</em>
           <b>In-Car Voice Assistant</b>
         </div>
       </div>
 
       <div class="sco c4">
         <p class="n">4+</p>
-        <p class="t">lĩnh vực sản phẩm: AI, Bán lẻ, Viễn thông &amp; Tuyển dụng</p>
+        <p class="t">lĩnh vực đã làm: AI, bán lẻ, viễn thông, tuyển dụng</p>
         <div class="br">
           <canvas data-bar="88,62" aria-hidden="true"></canvas>
           <em>React · Python · .NET · gRPC · Kafka</em>
@@ -751,7 +761,7 @@ h1 span+span{color:var(--rose)}
       <div class="qt c6 b">
         <canvas data-tone="1" aria-hidden="true"></canvas>
         <blockquote>“M.I.N.H — Miraculous · Intelligent · Neurological · Horizontal.”</blockquote>
-        <span>Lời chào vui giữ lại từ ngày đầu lập ndnminh.com</span>
+        <span>Câu đùa từ bản đầu tiên của trang, giữ lại cho vui</span>
       </div>
 
       <div class="wx c6 b" aria-label="Thời tiết quê nhà Tuy An, Phú Yên">
@@ -760,14 +770,14 @@ h1 span+span{color:var(--rose)}
           <span class="wx-time" id="wxTime">--:--</span>
         </div>
         <p class="wx-temp" id="wxTemp">28°C</p>
-        <p class="wx-desc" id="wxCond">Nắng gió miền Trung · Quê nhà bình yên</p>
-        <p class="wx-foot">Chiếc đồng hồ thời tiết quen thuộc từ bản đầu tiên của trang.</p>
+        <p class="wx-desc" id="wxCond">Thời tiết ở quê lúc này</p>
+        <p class="wx-foot">Widget này có từ bản đầu tiên của trang.</p>
       </div>
     </div>
 
     <div class="fn">
       <p>Kỹ năng chính: Frontend (JavaScript, React, Angular, Nuxt.js) · Backend (Python, .NET, gRPC, REST API, Microservices, Apache Kafka) · LLM &amp; GenAI (SFT, GRPO, LoRA, RAG, Graph RAG, Tool Calling, MCP, vLLM, TensorRT, TEI) · ML/Data (PyTorch, TensorFlow, SQL, Pandas) · Workflow (Git, n8n, Playwright).</p>
-      <button class="k" type="button" data-open-modal="cv">Xem &amp; Tải CV mới nhất
+      <button class="k" type="button" data-open-modal="cv">Xem CV
         <svg width="11" height="11" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg>
       </button>
     </div>
@@ -778,8 +788,8 @@ h1 span+span{color:var(--rose)}
 <!-- ===== 7. CÁC GÓC NHỎ & SẢN PHẨM ===== -->
 <section class="pd" id="san-pham">
   <div class="w">
-    <h2 class="rv">Khám phá các góc nhỏ đang chạy trên ndnminh.com</h2>
-    <p class="l rv">Mỗi ô dưới đây dẫn tới một góc có thật trên trang — từ bài blog so sánh góc nhìn AI, trợ lý chatbot thử nghiệm đến công cụ tìm việc tự tay dựng.</p>
+    <h2 class="rv">Mấy thứ đang chạy trên ndnminh.com</h2>
+    <p class="l rv">Một blog, một chatbot thử nghiệm, một công cụ tìm việc và kệ paper mình hay đọc. Bấm vào ô nào cũng mở được.</p>
     <div class="tr">
       <canvas id="ct" aria-hidden="true"></canvas>
       <p>ndnminh.com</p>
@@ -791,7 +801,7 @@ h1 span+span{color:var(--rose)}
             </span>
             <h3>My Blog <span>2 bài viết</span></h3>
             <p class="q">“Thái độ sống đúng đắn ở cuộc đời này là gì?”</p>
-            <p>Đặt cùng một câu hỏi cho Claude Fable 5.1 và GPT-6 Astra, rồi lưu lại cả hai giọng điệu để đọc chậm.</p>
+            <p>Hỏi Claude Fable 5.1 và GPT-6 Astra cùng một câu, rồi đăng nguyên văn hai câu trả lời để so.</p>
           </a>
         </li>
         <li>
@@ -800,8 +810,8 @@ h1 span+span{color:var(--rose)}
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
             </span>
             <h3>Mimi Assistant <span>AI Lab</span></h3>
-            <p class="q">“Trợ lý nhỏ được tinh chỉnh để trả lời và hướng dẫn.”</p>
-            <p>Thử nghiệm fine-tune mô hình ngôn ngữ cá nhân trên giao diện trò chuyện tối giản.</p>
+            <p class="q">“Một chatbot nhỏ mình tự fine-tune.”</p>
+            <p>Thử tinh chỉnh một mô hình ngôn ngữ cá nhân, chạy trên giao diện chat đơn giản.</p>
           </a>
         </li>
         <li>
@@ -811,7 +821,7 @@ h1 span+span{color:var(--rose)}
             </span>
             <h3>HCMC Marketing Jobs <span>Công cụ</span></h3>
             <p class="q">“Lọc nhanh việc làm Marketing theo cấp bậc &amp; quận.”</p>
-            <p>Ứng dụng tổng hợp việc làm tại TP.HCM với tìm kiếm tức thì, bộ lọc đa tiêu chí và chế độ sáng/tối.</p>
+            <p>Tổng hợp việc làm Marketing ở TP.HCM: tìm kiếm tức thì, lọc theo nhiều tiêu chí, có chế độ sáng/tối.</p>
           </a>
         </li>
         <li>
@@ -821,12 +831,12 @@ h1 span+span{color:var(--rose)}
             </span>
             <h3>Kệ đọc Paper <span>Vision</span></h3>
             <p class="q">“Swin Transformer, ConvNeXt và ghi chú dữ liệu.”</p>
-            <p>Những bài báo nghiên cứu nền tảng về kiến trúc Thị giác máy tính mà mình hay mở lại khi học cao học.</p>
+            <p>Mấy paper thị giác máy tính mình hay mở lại từ hồi học cao học.</p>
           </a>
         </li>
       </ul>
     </div>
-    <a class="go" href="blog.html">Ghé đọc My Blog
+    <a class="go" href="blog.html">Đọc blog
       <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14M10.5 1.5L15 6l-4.5 4.5"/></svg>
     </a>
   </div>
@@ -835,23 +845,23 @@ h1 span+span{color:var(--rose)}
 <!-- ===== 8. HỎI ĐÁP NHANH ===== -->
 <section class="fq" id="hoi-dap">
   <div class="w">
-    <h2>Vài điều mọi người hay hỏi mình</h2>
+    <h2>Mấy câu hay được hỏi</h2>
     <div class="bx">
       <details open>
         <summary>Hiện tại Minh đang làm công việc gì?<i aria-hidden="true">+</i></summary>
-        <p>Từ tháng 08/2026, mình là AI Engineer tại VinSmart Future (tập trung vào Reasoning Embedding, Reranking và LLM Tool Calling cho trợ lý giọng nói trên xe hơi). Trước đó mình có hơn 5 năm làm Fullstack Software Engineer tại Con Cưng, FPT Telecom (ISC) và NewAI, đồng thời đã bảo vệ xong Luận văn Thạc sĩ Khoa học Máy tính năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM).</p>
+        <p>Từ 08/2026, mình là AI Engineer ở VinSmart Future, làm reasoning embedding, reranking và LLM tool calling cho trợ lý giọng nói trên ô tô. Trước đó là hơn 5 năm làm fullstack ở Con Cưng, FPT Telecom (ISC) và NewAI. Mình bảo vệ luận văn thạc sĩ KHMT năm 2026 tại ĐH Khoa học Tự nhiên (ĐHQG TP.HCM).</p>
       </details>
       <details>
         <summary>Luận văn Thạc sĩ của Minh nghiên cứu về chủ đề nào?<i aria-hidden="true">+</i></summary>
-        <p>Đề tài là <em>Multimodal Hate Speech Detection</em> — xây dựng pipeline phân loại có thể giải thích (Ảnh → VLM mô tả → LLM suy luận Chain-of-Thought → Bộ phân loại), chưng cất dữ liệu CoT từ Claude Opus sang Qwen 2.5 qua SFT và tinh chỉnh hậu huấn luyện bằng GRPO.</p>
+        <p>Đề tài là <em>Multimodal Hate Speech Detection</em>. Pipeline gồm: ảnh → VLM mô tả → LLM suy luận chain-of-thought → bộ phân loại, nên mỗi dự đoán đều kèm lời giải thích. Dữ liệu CoT được chưng cất từ Claude Opus sang Qwen 2.5 bằng SFT, rồi căn chỉnh thêm bằng GRPO.</p>
       </details>
       <details>
         <summary>Ngoài AI và lập trình, Minh thích làm gì?<i aria-hidden="true">+</i></summary>
-        <p>Mình thích tìm quán cà phê yên tĩnh, nghe nhạc, chụp ảnh, chơi game giải trí, đọc blog và thỉnh thoảng về lại quê biển Tuy An, Phú Yên để nạp lại năng lượng.</p>
+        <p>Đi cà phê, nghe nhạc, chụp ảnh, chơi game, đọc blog. Thỉnh thoảng về Tuy An thăm nhà.</p>
       </details>
       <details>
         <summary>Muốn xem CV hoặc trao đổi công việc thì liên hệ thế nào?<i aria-hidden="true">+</i></summary>
-        <p>Bạn có thể bấm nút “Tải CV” để tải thẳng bản CV mới nhất (.docx), quét mã QR, hoặc gửi email trực tiếp cho mình qua địa chỉ <strong>ndnminh2606@gmail.com</strong>.</p>
+        <p>Bấm “Tải CV” ở góc trên để tải bản mới nhất (.docx) hoặc quét mã QR. Muốn trao đổi thì email cho mình: <strong>ndnminh2606@gmail.com</strong>.</p>
       </details>
     </div>
   </div>
@@ -862,9 +872,9 @@ h1 span+span{color:var(--rose)}
   <div class="w">
     <div class="k">
       <canvas id="ck" aria-hidden="true"></canvas>
-      <h2>Muốn trò chuyện về phần mềm, AI hay một ly cà phê?</h2>
-      <p>Mình luôn vui khi được kết nối với những người cùng quan tâm đến kỹ thuật, nghiên cứu và những góc nhìn mới.</p>
-      <button class="ca-btn" type="button" data-open-modal="cv">Xem CV &amp; Kết nối với Minh
+      <h2>Có việc cần trao đổi, hay chỉ muốn nói chuyện về AI?</h2>
+      <p>Công việc, dự án phụ hay một câu hỏi về LLM, cứ nhắn cho mình.</p>
+      <button class="ca-btn" type="button" data-open-modal="cv">Xem CV &amp; liên hệ
         <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14M10.5 1.5L15 6l-4.5 4.5"/></svg>
       </button>
     </div>
@@ -887,7 +897,7 @@ h1 span+span{color:var(--rose)}
       </svg>
       <span class="brand-word">ndnminh<span>·corner</span></span>
     </a>
-    <p>Little Corner Of Minh — góc nhỏ lưu lại hành trình phần mềm, nghiên cứu Khoa học Máy tính, các công cụ tự làm và vài trang viết chậm của Nguyễn Đinh Nhật Minh.</p>
+    <p>Little Corner Of Minh — trang cá nhân của Nguyễn Đinh Nhật Minh: dự án, kinh nghiệm, ghi chép về AI và vài công cụ tự làm.</p>
     <div class="fg">
       <nav aria-label="Khám phá">
         <b>Khám phá</b>
@@ -938,7 +948,7 @@ h1 span+span{color:var(--rose)}
     </div>
     <div data-pane="cv">
       <h3 id="mdTitle">CV mới nhất của Nhật Minh</h3>
-      <p class="md-sub">Tải trực tiếp bản CV cập nhật (.docx), mở Google Drive hoặc gửi email về <strong>ndnminh2606@gmail.com</strong>.</p>
+      <p class="md-sub">Tải bản .docx, xem trên Google Drive, hoặc email cho mình ở <strong>ndnminh2606@gmail.com</strong>.</p>
       <div class="md-qr"><img src="grab.png" alt="Mã QR tải CV của Nguyễn Đinh Nhật Minh"></div>
       <div class="md-actions">
         <a class="md-cta" href="Nguyen_Dinh_Nhat_Minh_CV.docx" download>Tải CV (.docx) ↓</a>
@@ -947,7 +957,7 @@ h1 span+span{color:var(--rose)}
     </div>
     <div data-pane="coffee" hidden>
       <h3>Mời Minh một ly cà phê</h3>
-      <p class="md-sub">Cảm ơn bạn đã ghé thăm góc nhỏ của Nguyễn Đinh Nhật Minh!</p>
+      <p class="md-sub">Quét mã MoMo bên dưới. Cảm ơn bạn đã ghé!</p>
       <div class="md-qr"><img src="minh.jpg" alt="Mã QR MoMo của Nguyễn Đinh Nhật Minh"></div>
     </div>
     <div class="md-soc">
@@ -1079,12 +1089,12 @@ if (still) addEventListener('scroll', kick, { passive: true });
 
 /* ================= 1. HERO: 6 CHỮ GHÉP TỪ DẤU THANH ================= */
 const WORDS = [
-  { id: 'mimi', p: 0, w: 'mimi', d: 'Biệt danh thân quen và góc nhỏ trên mạng của Nhật Minh — nơi lưu dự án AI, phần mềm và những điều dễ thương.', k: 0, o: 1 },
-  { id: 'toiuu', p: 0, w: 'tối ưu', d: 'Từ vLLM, TensorRT, TEI dưới 50 ms P90 trên L40S/H100 đến dịch vụ địa chỉ cắt giảm một nửa chi phí Google Maps API.', k: 2 },
-  { id: 'suyluan', p: 1, w: 'suy luận', d: 'Từ Reasoning Embedding đến Luận văn Thạc sĩ Multimodal Hate Speech Detection dùng CoT Distillation & GRPO.', k: 3, o: 1 },
-  { id: 'thauhieu', p: 1, w: 'thấu hiểu', d: 'Xây trợ lý giọng nói trên xe hiểu tiếng Việt đa ý định kèm safety gate, và lắng nghe cách nhiều AI nhìn cuộc sống.', k: 4 },
-  { id: 'phuyen', p: 2, w: 'phú yên', d: 'Biển xanh Tuy An, nắng gió miền Trung và những mùa hè chẳng bao giờ vội.', k: 1, g: 1 },
-  { id: 'ghichep', p: 2, w: 'ghi chép', d: 'Một bài blog tâm đắc, vài công cụ web tự làm, một bản nhạc và những cột mốc muốn giữ lâu.', k: 0 }
+  { id: 'mimi', p: 0, w: 'mimi', d: 'Biệt danh của mình, cũng là tên trang này. Ở đây có dự án, ghi chép và vài công cụ tự làm.', k: 0, o: 1 },
+  { id: 'phuyen', p: 0, w: 'phú yên', d: 'Quê mình ở Tuy An. Học hết cấp ba ở đó rồi mới vào Sài Gòn.', k: 1, g: 1 },
+  { id: 'toiuu', p: 1, w: 'tối ưu', d: 'Embedding dưới 50 ms P90 trên L40S/H100 với vLLM, TensorRT, TEI. Và một dịch vụ địa chỉ giảm một nửa chi phí Google Maps API.', k: 2 },
+  { id: 'suyluan', p: 1, w: 'suy luận', d: 'Reasoning embedding ở chỗ làm, và luận văn về phát hiện hate speech đa phương thức bằng CoT distillation + GRPO.', k: 3, o: 1 },
+  { id: 'thauhieu', p: 2, w: 'thấu hiểu', d: 'Trợ lý giọng nói trên xe phải hiểu câu tiếng Việt có nhiều ý định cùng lúc, và biết hỏi lại trước khi làm việc nhạy cảm.', k: 4 },
+  { id: 'ghichep', p: 2, w: 'ghi chép', d: 'Blog, vài công cụ web tự làm, và ghi chú về những paper mình đọc.', k: 0 }
 ];
 const DUR = 5200;
 let cur = 0, prev = -1, tSwap = performance.now(), elapsed = 0, last = performance.now(), paused = still;
@@ -1208,11 +1218,11 @@ heroO = scene(cwEl, (c, w, h, t) => {
 const sl = $('#sl'), SB = 420, G = 12.1;
 const LB = [
   ['LLM & RAG', 'Tool Calling', 'Python · .NET', 'GRPO', 'Phú Yên', 'Sài Gòn', 'cà phê', 'nhiếp ảnh', 'blog nhỏ', 'mimi'].map(w => [w, 0, 0, 25, w === 'LLM & RAG' || w === 'mimi' || w === 'Phú Yên']),
-  [['Độ trễ ≤50 ms', 46, 54, 38], ['chạy êm dưới tải cao.', 52, 114, 34, 1]],
+  [['biển xanh', 124, 92, 35], ['nắng gió', 74, 202, 25], ['Tuy An', 194, 256, 38, 1], ['quê nhà', 112, 326, 29]],
+  [['P90 ≤50 ms', 46, 54, 38], ['kể cả khi tải cao.', 52, 114, 34, 1]],
   ['Qwen 2.5', 'GRPO', 'VLM', 'BFCL', 'MCP'].map(w => [w, 0, 0, 30, w === 'GRPO']),
   [['Claude Opus', 24, 56, 25], ['Qwen 2.5', 274, 348, 25], ['suy luận có căn cứ', 74, 264, 31, 1]],
-  [['biển xanh', 124, 92, 35], ['nắng gió', 74, 202, 25], ['Tuy An', 194, 256, 38, 1], ['quê nhà', 112, 326, 29]],
-  [['Lưu lại hôm nay', 42, 62, 40], ['để mai đọc chậm.', 74, 122, 37, 1]]
+  [['Viết ra hôm nay', 42, 62, 40], ['để mai đọc lại.', 74, 122, 37, 1]]
 ];
 let spans = [];
 function labels(i) {
@@ -1245,6 +1255,21 @@ const SC = [
       s.style.transform = `translate(${208 + Math.sin(th) * R}px,${215 - Math.sin(la) * 160}px) translate(-50%,-50%) scale(${k})`;
       s.style.opacity = a * mix(.28, 1, (z + 1) / 2);
     });
+  },
+  (c, t, a) => { /* phú yên: trời xanh trên, sóng biển đồi cỏ dưới */
+    const hole = [[120, 96, 286, 138], [68, 204, 182, 236], [188, 260, 326, 304], [106, 328, 224, 362]];
+    for (let gy = 14; gy < 420; gy += G) for (let gx = 14; gx < 410; gx += G) {
+      const r = Math.hypot(gx - 210, gy - 215);
+      if (r > 198 || hole.some(q => gx > q[0] - 6 && gx < q[2] + 2 && gy > q[1] && gy < q[3])) continue;
+      const hill = 196 + Math.sin(gx / 74 + .4) * 24 - gx * .07, ed = clamp((200 - r) / 26);
+      if (gy < hill) {
+        const cl = Math.sin(gx / 46 - t * .5 + gy / 31) + Math.sin(gy / 23 + gx / 120);
+        pen.put(cl > 1.05 ? 4 : 0, gx, gy, 12, 0, .04 + gy / 900, a * ed * (cl > 1.05 ? .85 : .3 + .18 * cl), 2.2);
+      } else {
+        const d = (gy - hill) / 220, sway = Math.sin(t * 1.5 - gx / 48 + gy / 60);
+        pen.put(1, gx, gy, 13.5, .12 + sway * .24, .55 + d * .45, a * ed * clamp(.5 + d * .4 + sway * .14), 2.5);
+      }
+    }
   },
   (c, t, a) => { /* tỉ mỉ: khung kiến trúc gọn gàng có vệt sáng quét qua */
     const head = (t * .38) % 1 * 5.6;
@@ -1297,21 +1322,6 @@ const SC = [
       for (let k = 0; k < 2; k++) { const [x, y] = pt[k](go1); c.fillStyle = k ? '#ef3658' : '#ff8e61'; c.beginPath(); c.arc(x, y, 8, 0, PI * 2); c.fill(); }
       c.globalAlpha = 1;
     });
-  },
-  (c, t, a) => { /* phú yên: trời xanh trên, sóng biển đồi cỏ dưới */
-    const hole = [[120, 96, 286, 138], [68, 204, 182, 236], [188, 260, 326, 304], [106, 328, 224, 362]];
-    for (let gy = 14; gy < 420; gy += G) for (let gx = 14; gx < 410; gx += G) {
-      const r = Math.hypot(gx - 210, gy - 215);
-      if (r > 198 || hole.some(q => gx > q[0] - 6 && gx < q[2] + 2 && gy > q[1] && gy < q[3])) continue;
-      const hill = 196 + Math.sin(gx / 74 + .4) * 24 - gx * .07, ed = clamp((200 - r) / 26);
-      if (gy < hill) {
-        const cl = Math.sin(gx / 46 - t * .5 + gy / 31) + Math.sin(gy / 23 + gx / 120);
-        pen.put(cl > 1.05 ? 4 : 0, gx, gy, 12, 0, .04 + gy / 900, a * ed * (cl > 1.05 ? .85 : .3 + .18 * cl), 2.2);
-      } else {
-        const d = (gy - hill) / 220, sway = Math.sin(t * 1.5 - gx / 48 + gy / 60);
-        pen.put(1, gx, gy, 13.5, .12 + sway * .24, .55 + d * .45, a * ed * clamp(.5 + d * .4 + sway * .14), 2.5);
-      }
-    }
   },
   (c, t, a, age) => { /* ghi chép: nét mực lượn mềm mại */
     const n = Math.floor(clamp(age / 1.6) * (TAIL.length - 1)) + 1;
@@ -1784,8 +1794,8 @@ if (navigator.onLine) {
       const temp = (d.main.temp - 273.15).toFixed(1);
       $('#wxTemp').textContent = `${temp}°C`;
       const cond = d.weather && d.weather[0] ? d.weather[0].main : '';
-      const mapCond = { Clear: 'Trời quang đãng', Clouds: 'Có mây nhẹ', Rain: 'Có mưa nhẹ', Drizzle: 'Mưa phùn', Thunderstorm: 'Có dông' };
-      $('#wxCond').textContent = `${mapCond[cond] || cond || 'Dễ chịu'} · Gió biển Tuy An`;
+      const mapCond = { Clear: 'Trời quang', Clouds: 'Nhiều mây', Rain: 'Có mưa', Drizzle: 'Mưa phùn', Thunderstorm: 'Có dông' };
+      $('#wxCond').textContent = `${mapCond[cond] || cond || 'Dễ chịu'} · Tuy An lúc này`;
     }).catch(() => {});
 }
 
